@@ -39,7 +39,7 @@
     const dl = parseDate(c.deadline);
     const e = parseDate(c.end);
     const finalDate = e || dl;
-    if (!s && !dl && !e) return "tbd";
+    if (!s && !dl && !e) return c.signup === "open" ? "open" : "tbd";
     if ((finalDate && TODAY > finalDate) || c.signup === "ended") return "ended";
     if (c.signup === "closed" || (dl && TODAY > dl)) return "closed";
     if (s && TODAY < s) return "upcoming";
@@ -193,7 +193,7 @@
   const typeItems = [{ value: "all", label: "全部" }].concat(
     Object.keys(typeCounts)
       .sort((a, b) => typeCounts[b] - typeCounts[a])
-      .slice(0, 6)
+      .slice(0, 8)
       .map((t) => ({ value: t, label: t, count: typeCounts[t] }))
   );
 
@@ -368,6 +368,7 @@
   }
 
   function dateLine(c) {
+    if (!c.start && !c.deadline && !c.end && c.signup === "open") return "常驻开放 · 长期打榜";
     const tail = c.deadline ? `截止 ${fmtDate(c.deadline)}` : c.end ? `结束 ${fmtDate(c.end)}` : "待定";
     return c.start ? `${fmtDate(c.start)} → ${tail}` : tail;
   }

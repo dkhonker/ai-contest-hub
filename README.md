@@ -4,11 +4,11 @@
 
 # 加速科学 · 算法空间站
 
-**全球 AI 赛事与算力观测台 — 聚合国内外 13 个主流竞赛与黑客松平台，自动拆解分名次奖金明细与算力供给门槛，每日自动同步。**
+**全球 AI 赛事观测台 — 聚合国内外 14 个主流竞赛、黑客松与华为昇腾算子优化平台，自动拆解分名次奖金明细与算力供给门槛，每日自动同步。**
 
 [![Live Demo](https://img.shields.io/badge/在线访问-算法空间站-2563EB?style=flat-square)](https://nhdztvlxb.github.io/ai-contest-hub/)
 [![Auto Sync](https://img.shields.io/github/actions/workflow/status/nhdzTVlxb/ai-contest-hub/update-data.yml?label=每日自动同步&style=flat-square)](https://github.com/nhdzTVlxb/ai-contest-hub/actions/workflows/update-data.yml)
-[![Sources](https://img.shields.io/badge/采集节点-13%20大平台-0F172A?style=flat-square)](#覆盖采集平台)
+[![Sources](https://img.shields.io/badge/采集节点-14%20大平台-0F172A?style=flat-square)](#覆盖采集平台)
 [![Zero Deps](https://img.shields.io/badge/采集引擎-纯%20Python%20标准库-059669?style=flat-square)](#本地运行)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
@@ -40,6 +40,7 @@
 
 | 区域 | 平台 | 覆盖赛道与特色 | 采集方式 |
 | :--- | :--- | :--- | :--- |
+| **国内** | **华为昇腾 CANNJudge** | Ascend C 算子挑战赛多赛季（S1/S2/S10）、CANN 算子天梯赛月赛、HCCL 通信库大赛、电力/制造/石化行业算子专场、华为 ICT 大赛等 | 公开 JSON API |
 | **国内** | **阿里云天池** | 企业 AI 算法赛 / 大模型赛 / 黑客松（含报名截止与奖金） | 公开 JSON API |
 | **国内** | **DataFountain (CCF/DF)** | 政企与高校数据科学 / 智能算法大赛 | 公开 JSON API |
 | **国内** | **魔搭社区 ModelScope** | 魔搭官方及生态大模型 / 应用创新赛（提供免费 GPU 额度） | 公开 JSON API |

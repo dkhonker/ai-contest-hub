@@ -36,6 +36,7 @@ CHINESE_RE = re.compile(r"[\u4e00-\u9fff]")
 SECONDARY_SOURCES = ("modelscope", "competehub")
 
 SOURCE_LABELS = {
+    "cannjudge": "华为 CANNJudge",
     "tianchi": "阿里云天池",
     "datafountain": "DataFountain",
     "modelscope": "魔搭社区",
@@ -165,6 +166,8 @@ def main():
     cutoff = (date.today() - timedelta(days=14)).isoformat()
 
     def alive(c: dict) -> bool:
+        if c.get("keep_season"):
+            return True
         final = c.get("end") or c.get("deadline")
         return not final or final >= cutoff
 

@@ -10,6 +10,7 @@ from pathlib import Path
 SCRIPTS_DIR = Path(__file__).resolve().parent
 
 FETCHERS = [
+    ("cannjudge", ["fetch_cannjudge.py"]),
     ("tianchi", ["fetch_tianchi.py"]),
     ("datafountain", ["fetch_datafountain.py"]),
     ("modelscope", ["fetch_modelscope.py"]),

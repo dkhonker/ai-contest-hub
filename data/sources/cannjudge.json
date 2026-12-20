@@ -1,0 +1,1918 @@
+{
+ "updated": "2026-12-20",
+ "source": "cannjudge",
+ "count": 46,
+ "competitions": [
+  {
+   "id": "cannjudge-2026_cann_final",
+   "name": "2026 CANN挑战赛（全国总决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/2026_cann_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-11-20",
+   "deadline": "2026-12-05",
+   "end": "2026-12-05",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道，围绕昇腾 AI 算子的功能实现与性能优化设置竞赛任务。全国总决赛采用邀请制，由六个赛区的优秀队伍同场竞技：各队先在线上完成赛题，再到现场调试并提交最新代码。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/2026_cann_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道，围绕昇腾 AI 算子的功能实现与性能优化设置竞赛任务。全国总决赛采用邀请制，由六个赛区的优秀队伍同场竞技：各队先在线上完成赛题，再到现场调试并提交最新代码。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/2026_cann_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-2026_electronic",
+   "name": "昇腾AI行业创新大赛——2026电力行业算子专场（预赛）",
+   "organizer": "国家人工智能应用中试基地（电力）、南方电网超高压输电公司、华为技术有限公司、全球计算联盟",
+   "official_url": "https://competition.gitcode.com/competition/2097551679805423618/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "行业算子专场",
+    "10道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖池 ¥190,000（含税）；决赛一等奖2万元、二等奖1.5万元（2队）、三等奖1万元（3队）；预赛每题一等奖5000元",
+   "start": "2026-09-21",
+   "deadline": "2026-11-06",
+   "end": "2026-11-06",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "主办：国家人工智能应用中试基地（能源领域电力方向）、中国南方电网有限责任公司超高压输电公司、华为技术有限公司、全球计算联盟、杭州天宽科技有限公司 协办：魔乐社区、北京神州鲲泰信息技术有限公司  随着人工智能技术在电力行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。为推动 AI 技术与电力行业应用深度融合，本次大赛基于电力行业典型场景的实际需求设计赛题，组织开展昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、应用，不断产生并积累实用算子、实际开发经验、优秀",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/2026_electronic`)\n- 算子题目数：10 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n主办：国家人工智能应用中试基地（能源领域电力方向）、中国南方电网有限责任公司超高压输电公司、华为技术有限公司、全球计算联盟、杭州天宽科技有限公司\n协办：魔乐社区、北京神州鲲泰信息技术有限公司\n\n随着人工智能技术在电力行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。为推动 AI 技术与电力行业应用深度融合，本次大赛基于电力行业典型场景的实际需求设计赛题，组织开展昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、应用，不断产生并积累实用算子、实际开发经验、优秀开发者，基于CANN开源社区电力SIG和国家人工智能应用中试基地（能源领域电力方向）共创平台构建有行业影响力的算子技术社区。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "提供昇腾 NPU 云算力支持与 CANNJudge 在线精度/性能判题评测。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/2026_electronic"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2097551679805423618/intro"
+    }
+   ],
+   "prize_tiers": [
+    {
+     "rank": "决赛一等奖",
+     "amount": "¥20,000",
+     "slots": "1队"
+    },
+    {
+     "rank": "决赛二等奖",
+     "amount": "¥15,000",
+     "slots": "2队"
+    },
+    {
+     "rank": "决赛三等奖",
+     "amount": "¥10,000",
+     "slots": "3队"
+    },
+    {
+     "rank": "预赛单题一等奖",
+     "amount": "¥5,000",
+     "slots": "10题各1队"
+    }
+   ],
+   "prize_tiers_manual": true
+  },
+  {
+   "id": "cannjudge-2026_electronic_final",
+   "name": "昇腾AI行业创新大赛——2026电力行业算子专场（决赛）",
+   "organizer": "国家人工智能应用中试基地（电力）、南方电网超高压输电公司、华为技术有限公司、全球计算联盟",
+   "official_url": "https://competition.gitcode.com/competition/2097551679805423618/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "行业算子专场",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖池 ¥190,000（含税）；决赛一等奖2万元、二等奖1.5万元（2队）、三等奖1万元（3队）；预赛每题一等奖5000元",
+   "start": "2026-11-15",
+   "deadline": "2026-11-15",
+   "end": "2026-11-15",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "主办：国家人工智能应用中试基地（能源领域电力方向）、中国南方电网有限责任公司超高压输电公司、华为技术有限公司、全球计算联盟、杭州天宽科技有限公司 协办：魔乐社区、北京神州鲲泰信息技术有限公司  随着人工智能技术在电力行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。为推动 AI 技术与电力行业应用深度融合，本次大赛基于电力行业典型场景的实际需求设计赛题，组织开展昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、应用，不断产生并积累实用算子、实际开发经验、优秀",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/2026_electronic_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n主办：国家人工智能应用中试基地（能源领域电力方向）、中国南方电网有限责任公司超高压输电公司、华为技术有限公司、全球计算联盟、杭州天宽科技有限公司\n协办：魔乐社区、北京神州鲲泰信息技术有限公司\n\n随着人工智能技术在电力行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。为推动 AI 技术与电力行业应用深度融合，本次大赛基于电力行业典型场景的实际需求设计赛题，组织开展昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、应用，不断产生并积累实用算子、实际开发经验、优秀开发者，基于CANN开源社区电力SIG和国家人工智能应用中试基地（能源领域电力方向）共创平台构建有行业影响力的算子技术社区。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "提供昇腾 NPU 云算力支持与 CANNJudge 在线精度/性能判题评测。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/2026_electronic_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2097551679805423618/intro"
+    }
+   ],
+   "prize_tiers": [
+    {
+     "rank": "决赛一等奖",
+     "amount": "¥20,000",
+     "slots": "1队"
+    },
+    {
+     "rank": "决赛二等奖",
+     "amount": "¥15,000",
+     "slots": "2队"
+    },
+    {
+     "rank": "决赛三等奖",
+     "amount": "¥10,000",
+     "slots": "3队"
+    },
+    {
+     "rank": "预赛单题一等奖",
+     "amount": "¥5,000",
+     "slots": "10题各1队"
+    }
+   ],
+   "prize_tiers_manual": true
+  },
+  {
+   "id": "cannjudge-asic-op-practice",
+   "name": "昇腾AI创新大赛-算子挑战赛（练习赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://www.hiascend.com/developer/contests/details/0bdb8bf112724e44b7ffe7787b05a1bd?channelCode=S23",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "算子挑战赛",
+    "3道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-08",
+   "deadline": "2026-09-22",
+   "end": "2026-09-22",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "华为昇腾 CANNJudge 公开算子评测赛场（含 3 道 Ascend C 算子优化赛题，支持实时功能与性能打榜）。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/asic-op-practice`)\n- 算子题目数：3 道\n- 赛季属性：赛季限时挑战\n\n",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/asic-op-practice"
+    },
+    {
+     "name": "昇腾社区",
+     "url": "https://www.hiascend.com/developer/contests/details/0bdb8bf112724e44b7ffe7787b05a1bd?channelCode=S23"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-asic-op-s10",
+   "name": "昇腾AI创新大赛-算子挑战赛（S10赛季）",
+   "organizer": "华为技术有限公司、人工智能与数字经济广东省实验室（深圳）",
+   "official_url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e?channelCode=S5",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "算子挑战赛",
+    "5道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖池 ¥120,000（含税）；一等奖5名各1万元、二等奖5名各5000元、三等奖5名各2000元、优秀奖35名各1000元",
+   "start": "2026-10-27",
+   "deadline": "2027-02-01",
+   "end": "2027-02-01",
+   "signup": "open",
+   "featured": true,
+   "keep_season": true,
+   "description": "昇腾AI创新大赛-算子挑战赛是面向AI开发者打造的赛事，旨在培养一批精通Ascend C算子开发的开发者，鼓励开发者基于昇腾AI云上算力、CANN的基础能力进行深度创新与实践，加速AI与行业融合，促进开发者能力提升。本次赛事使用Ascend C编程语言开发大模型常用算子，挑战算子极致性能。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/asic-op-s10`)\n- 算子题目数：5 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n昇腾AI创新大赛-算子挑战赛是面向AI开发者打造的赛事，旨在培养一批精通Ascend C算子开发的开发者，鼓励开发者基于昇腾AI云上算力、CANN的基础能力进行深度创新与实践，加速AI与行业融合，促进开发者能力提升。本次赛事使用Ascend C编程语言开发大模型常用算子，挑战算子极致性能。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "官方提供昇腾云算力代金券（每队最多申请 5 次 × 300 元华为云代金券）及 CANNJudge 在线 NPU 评测（Atlas A2 / CANN 9.1.0）。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/asic-op-s10"
+    },
+    {
+     "name": "昇腾社区",
+     "url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e?channelCode=S5"
+    }
+   ],
+   "prize_tiers": [
+    {
+     "rank": "一等奖",
+     "amount": "¥10,000",
+     "slots": "5名"
+    },
+    {
+     "rank": "二等奖",
+     "amount": "¥5,000",
+     "slots": "5名"
+    },
+    {
+     "rank": "三等奖",
+     "amount": "¥2,000",
+     "slots": "5名"
+    },
+    {
+     "rank": "优秀奖",
+     "amount": "¥1,000",
+     "slots": "35名"
+    }
+   ],
+   "prize_tiers_manual": true
+  },
+  {
+   "id": "cannjudge-cann_additional",
+   "name": "CANN挑战赛_全国挑战赛（附加赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2123350498095194114/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-12-03",
+   "deadline": "2026-12-04",
+   "end": "2026-12-04",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道，围绕昇腾 AI 算子的功能实现与性能优化设置竞赛任务。全国总决赛采用邀请制，由六个赛区的优秀队伍同场竞技：各队先在线上完成赛题，再到现场调试并提交最新代码。本次附加赛评选CANNBot 最佳应用作品。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/cann_additional`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道，围绕昇腾 AI 算子的功能实现与性能优化设置竞赛任务。全国总决赛采用邀请制，由六个赛区的优秀队伍同场竞技：各队先在线上完成赛题，再到现场调试并提交最新代码。本次附加赛评选CANNBot 最佳应用作品。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/cann_additional"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2123350498095194114/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ct_starcup_aiop_final",
+   "name": "中国电信星辰杯高校AI算子开发挑战赛-决赛",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2085193638126485505/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-09",
+   "deadline": "2026-10-31",
+   "end": "2026-10-31",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技（北京）有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ct_starcup_aiop_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技（北京）有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ct_starcup_aiop_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2085193638126485505/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ct_starcup_aiop_g1",
+   "name": "中国电信星辰杯高校AI算子开发挑战赛（A组）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/ct_starcup_aiop_g1",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "3道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-08-12",
+   "deadline": "2026-09-29",
+   "end": "2026-09-29",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "「中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ct_starcup_aiop_g1`)\n- 算子题目数：3 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n「中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g1"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ct_starcup_aiop_g2",
+   "name": "中国电信星辰杯高校AI算子开发挑战赛（B组）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/ct_starcup_aiop_g2",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "3道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-08-12",
+   "deadline": "2026-09-28",
+   "end": "2026-09-28",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "「中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ct_starcup_aiop_g2`)\n- 算子题目数：3 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n「中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g2"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ct_starcup_aiop_g3",
+   "name": "中国电信星辰杯高校AI算子开发挑战赛（C组）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/ct_starcup_aiop_g3",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "3道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-08-12",
+   "deadline": "2026-09-28",
+   "end": "2026-09-28",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "「中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ct_starcup_aiop_g3`)\n- 算子题目数：3 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n「中国电信星辰杯·高校 AI 算子开发挑战赛」是由中电信人工智能科技有限公司与华为技术有限公司共同发起的高校算子赛事，以赛为媒，搭建一个面向全国高校学子的算子开发实战平台，推动 Ascend C 算子生态在高校的技术普及与人才储备。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g3"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-cube",
+   "name": "Cube类型算子题目",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/cube",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "长期题库",
+    "4道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": "open",
+   "featured": false,
+   "keep_season": true,
+   "description": "Cube类型算子题目",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/cube`)\n- 算子题目数：4 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\nCube类型算子题目",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/cube"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-fusion",
+   "name": "Fusion算子题目",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/fusion",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "长期题库",
+    "5道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": "open",
+   "featured": false,
+   "keep_season": true,
+   "description": "华为昇腾 CANNJudge 公开算子评测赛场（含 5 道 Ascend C 算子优化赛题，支持实时功能与性能打榜）。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/fusion`)\n- 算子题目数：5 道\n- 赛季属性：常驻开放算子题库\n\n",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/fusion"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-gcc_2026_mfg",
+   "name": "昇腾AI行业创新大赛——2026制造行业算子专场（预赛）",
+   "organizer": "粤港澳大湾区国家技术创新中心、华为技术有限公司、全球计算联盟（GCC）",
+   "official_url": "https://competition.gitcode.com/competition/2118537324714082306/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "行业算子专场",
+    "15道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖池 ¥250,000（含税）；决赛一等奖2.5万元（1队）、二等奖1.5万元（2队）、三等奖1万元（3队）；预赛单题最高4000元",
+   "start": "2026-11-09",
+   "deadline": "2026-12-07",
+   "end": "2026-12-07",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "主办: 粤港澳大湾区国家技术创新中心、华为技术有限公司、全球计算联盟 协办：AtomGit AI  随着人工智能技术在制造行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。本次赛事以国家人工智能自主可控战略为导向，搭建技术交流、创意碰撞与人才对接的平台，聚焦智能制造领域AI真实需求，打造可落地、有价值的行业基础算子，推动国产算力底座规模化普及。大赛从智能制造工业软件生产场景出发，基于行业实际项目和需求设计赛题，组织昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/gcc_2026_mfg`)\n- 算子题目数：15 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n主办: 粤港澳大湾区国家技术创新中心、华为技术有限公司、全球计算联盟\n协办：AtomGit AI\n\n随着人工智能技术在制造行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。本次赛事以国家人工智能自主可控战略为导向，搭建技术交流、创意碰撞与人才对接的平台，聚焦智能制造领域AI真实需求，打造可落地、有价值的行业基础算子，推动国产算力底座规模化普及。大赛从智能制造工业软件生产场景出发，基于行业实际项目和需求设计赛题，组织昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、应用，不断产生并积累实用算子、实际开发经验、优秀开发者，基于CANN开源社区制造SIG构建有行业影响力的算子生态社区。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "基于昇腾 910B 算力与 CANN 开源社区，官方提供云端算力环境及 CANNJudge 在线性能评测。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/gcc_2026_mfg"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2118537324714082306/intro"
+    }
+   ],
+   "prize_tiers": [
+    {
+     "rank": "决赛一等奖",
+     "amount": "¥25,000",
+     "slots": "1队"
+    },
+    {
+     "rank": "决赛二等奖",
+     "amount": "¥15,000",
+     "slots": "2队"
+    },
+    {
+     "rank": "决赛三等奖",
+     "amount": "¥10,000",
+     "slots": "3队"
+    },
+    {
+     "rank": "预赛单题冠军",
+     "amount": "¥4,000",
+     "slots": "每题1队"
+    }
+   ],
+   "prize_tiers_manual": true
+  },
+  {
+   "id": "cannjudge-gcc_2026_mfg_final",
+   "name": "昇腾AI行业创新大赛——2026制造行业算子专场（决赛）",
+   "organizer": "粤港澳大湾区国家技术创新中心、华为技术有限公司、全球计算联盟（GCC）",
+   "official_url": "https://competition.gitcode.com/competition/2118537324714082306/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "行业算子专场",
+    "2道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖池 ¥250,000（含税）；决赛一等奖2.5万元（1队）、二等奖1.5万元（2队）、三等奖1万元（3队）；预赛单题最高4000元",
+   "start": "2026-12-20",
+   "deadline": "2026-12-20",
+   "end": "2026-12-20",
+   "signup": "open",
+   "featured": true,
+   "keep_season": true,
+   "description": "主办: 粤港澳大湾区国家技术创新中心、华为技术有限公司、全球计算联盟 协办：AtomGit  随着人工智能技术在制造行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。本次赛事以国家人工智能自主可控战略为导向，搭建技术交流、创意碰撞与人才对接的平台，聚焦智能制造领域AI真实需求，打造可落地、有价值的行业基础算子，推动国产算力底座规模化普及。大赛从智能制造工业软件生产场景出发，基于行业实际项目和需求设计赛题，组织昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/gcc_2026_mfg_final`)\n- 算子题目数：2 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n主办: 粤港澳大湾区国家技术创新中心、华为技术有限公司、全球计算联盟\n协办：AtomGit\n\n随着人工智能技术在制造行业的深入应用，行业智能化对 AI 计算性能、效率以及算力适配能力提出了更高要求。本次赛事以国家人工智能自主可控战略为导向，搭建技术交流、创意碰撞与人才对接的平台，聚焦智能制造领域AI真实需求，打造可落地、有价值的行业基础算子，推动国产算力底座规模化普及。大赛从智能制造工业软件生产场景出发，基于行业实际项目和需求设计赛题，组织昇腾行业算子开发与性能优化实践，探索高效、高质量的行业算力优化方案。赛事将联合产业伙伴，共同推动优秀成果开源、共享、应用，不断产生并积累实用算子、实际开发经验、优秀开发者，基于CANN开源社区制造SIG构建有行业影响力的算子生态社区。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "基于昇腾 910B 算力与 CANN 开源社区，官方提供云端算力环境及 CANNJudge 在线性能评测。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/gcc_2026_mfg_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2118537324714082306/intro"
+    }
+   ],
+   "prize_tiers": [
+    {
+     "rank": "决赛一等奖",
+     "amount": "¥25,000",
+     "slots": "1队"
+    },
+    {
+     "rank": "决赛二等奖",
+     "amount": "¥15,000",
+     "slots": "2队"
+    },
+    {
+     "rank": "决赛三等奖",
+     "amount": "¥10,000",
+     "slots": "3队"
+    },
+    {
+     "rank": "预赛单题冠军",
+     "amount": "¥4,000",
+     "slots": "每题1队"
+    }
+   ],
+   "prize_tiers_manual": true
+  },
+  {
+   "id": "cannjudge-ghm_final",
+   "name": "2026年HCCL通信库创新大赛_粤港澳赛区（决赛）",
+   "organizer": "香港科技大学（广州）、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2071411693909905410/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-27",
+   "deadline": "2026-07-31",
+   "end": "2026-07-31",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由香港科技大学（广州）主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ghm_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由香港科技大学（广州）主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ghm_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2071411693909905410/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ghm_preliminary",
+   "name": "2026年HCCL通信库创新大赛_粤港澳赛区（初赛）",
+   "organizer": "香港科技大学（广州）、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2071411693909905410/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-20",
+   "deadline": "2026-07-24",
+   "end": "2026-07-24",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由香港科技大学（广州）主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ghm_preliminary`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由香港科技大学（广州）主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ghm_preliminary"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2071411693909905410/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ictcompetition",
+   "name": "第十一届华为ICT大赛｜昇腾AI算子开发赛道（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/ictcompetition",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "华为ICT大赛",
+    "10道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-11-02",
+   "deadline": "2027-03-04",
+   "end": "2027-03-04",
+   "signup": "open",
+   "featured": true,
+   "keep_season": true,
+   "description": "昇腾AI算子开发赛道决赛火热进行中！🚀本赛道依托昇腾异构计算架构 CANN 设立，主要考察 Ascend C 算子开发、调试与优化能力。三级赛制：资格赛 (2026.07.24~2026.10.26)→决赛 (2026.11~2027.03)→全球总决赛 (2027.05)。免费双认证 + 专属算力 + 丰厚奖品，等你来战！",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ictcompetition`)\n- 算子题目数：10 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n昇腾AI算子开发赛道决赛火热进行中！🚀本赛道依托昇腾异构计算架构 CANN 设立，主要考察 Ascend C 算子开发、调试与优化能力。三级赛制：资格赛 (2026.07.24~2026.10.26)→决赛 (2026.11~2027.03)→全球总决赛 (2027.05)。免费双认证 + 专属算力 + 丰厚奖品，等你来战！",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ictcompetition"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ladder",
+   "name": "CANN 算子天梯赛",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2057085957316272129/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "月度天梯赛",
+    "12道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "月度结算奖励性能榜首（具体激励及年度总决赛奖项见 GitCode 官方页面）",
+   "start": "2026-05-20",
+   "deadline": "2026-07-31",
+   "end": "2026-07-31",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。 报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ladder`)\n- 算子题目数：12 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。\n报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 提供昇腾 NPU 实时在线编译评测与性能打榜，配合 CANNLab 云端开发环境即可参赛。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ladder"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2057085957316272129/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ladder_august",
+   "name": "CANN 算子天梯赛（8月赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2057085957316272129",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "月度天梯赛",
+    "14道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "月度结算奖励性能榜首（具体激励及年度总决赛奖项见 GitCode 官方页面）",
+   "start": "2026-08-01",
+   "deadline": "2026-08-31",
+   "end": "2026-08-31",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。 报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ladder_august`)\n- 算子题目数：14 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。\n报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 提供昇腾 NPU 实时在线编译评测与性能打榜，配合 CANNLab 云端开发环境即可参赛。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ladder_august"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2057085957316272129"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ladder_december",
+   "name": "CANN 算子天梯赛（12月赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2057085957316272129/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "月度天梯赛",
+    "25道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "月度结算奖励性能榜首（具体激励及年度总决赛奖项见 GitCode 官方页面）",
+   "start": "2026-12-04",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "signup": "open",
+   "featured": true,
+   "keep_season": true,
+   "description": "CANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。 报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ladder_december`)\n- 算子题目数：25 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。\n报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 提供昇腾 NPU 实时在线编译评测与性能打榜，配合 CANNLab 云端开发环境即可参赛。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ladder_december"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2057085957316272129/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ladder_october",
+   "name": "CANN算子天梯赛（10-11月赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2057085957316272129",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "月度天梯赛",
+    "20道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "月度结算奖励性能榜首（具体激励及年度总决赛奖项见 GitCode 官方页面）",
+   "start": "2026-10-14",
+   "deadline": "2026-11-30",
+   "end": "2026-11-30",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。 报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ladder_october`)\n- 算子题目数：20 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。\n报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 提供昇腾 NPU 实时在线编译评测与性能打榜，配合 CANNLab 云端开发环境即可参赛。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ladder_october"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2057085957316272129"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-ladder_september",
+   "name": "CANN 算子天梯赛（9月赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2057085957316272129",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "月度天梯赛",
+    "12道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "月度结算奖励性能榜首（具体激励及年度总决赛奖项见 GitCode 官方页面）",
+   "start": "2026-09-01",
+   "deadline": "2026-09-30",
+   "end": "2026-09-30",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。 报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ladder_september`)\n- 算子题目数：12 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。\n报名地址：https://competition.gitcode.com/competition/2057085957316272129",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 提供昇腾 NPU 实时在线编译评测与性能打榜，配合 CANNLab 云端开发环境即可参赛。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/ladder_september"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2057085957316272129"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-mat-chem-sim-pred",
+   "name": "第二届石油和化工行业人工智能创新大赛-算子赛道",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/mat-chem-sim-pred",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "行业算子专场",
+    "14道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-11-11",
+   "deadline": "2026-12-05",
+   "end": "2026-12-08",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "“化工焕新，智创未来”——以昇腾为算力底座，依托国家人工智能应用中试基地（制造领域石化化工方向）提供的工业物联数据采集管理平台、可视化应用设计器，面向化工行业真实应用场景，征集算子创新成果，推动成果进入企业试用。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/mat-chem-sim-pred`)\n- 算子题目数：14 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n“化工焕新，智创未来”——以昇腾为算力底座，依托国家人工智能应用中试基地（制造领域石化化工方向）提供的工业物联数据采集管理平台、可视化应用设计器，面向化工行业真实应用场景，征集算子创新成果，推动成果进入企业试用。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/mat-chem-sim-pred"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-north_china_final",
+   "name": "2026年HCCL通信库创新大赛_华北赛区（决赛）",
+   "organizer": "北京理工大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2071411775170351105/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-27",
+   "deadline": "2026-07-31",
+   "end": "2026-07-31",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由北京理工大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/north_china_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由北京理工大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/north_china_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2071411775170351105/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-north_china_preliminary",
+   "name": "2026年HCCL通信库创新大赛_华北赛区（初赛）",
+   "organizer": "北京理工大学、华为技术有限公司",
+   "official_url": "https://cannjudge.cn/contests/north_china_preliminary",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-20",
+   "deadline": "2026-07-24",
+   "end": "2026-07-24",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由北京理工大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/north_china_preliminary`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由北京理工大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/north_china_preliminary"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-northeast_final",
+   "name": "2026年HCCL通信库创新大赛_东北赛区（决赛）",
+   "organizer": "哈尔滨工业大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2088153935645716481/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-14",
+   "deadline": "2026-09-19",
+   "end": "2026-09-19",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，东北赛区由哈尔滨工业大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/northeast_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，东北赛区由哈尔滨工业大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/northeast_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2088153935645716481/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-northeast_preliminary",
+   "name": "2026年HCCL通信库创新大赛_东北赛区（初赛）",
+   "organizer": "哈尔滨工业大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2088153935645716481/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-07",
+   "deadline": "2026-09-12",
+   "end": "2026-09-12",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，东北赛区由哈尔滨工业大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/northeast_preliminary`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，东北赛区由哈尔滨工业大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/northeast_preliminary"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2088153935645716481/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_hangxia_final",
+   "name": "2026年CANN挑战赛_杭厦赛区（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_hangxia_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-30",
+   "deadline": "2026-11-14",
+   "end": "2026-11-14",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "大赛简介 CANN 挑战赛是华为算法挑战赛的子赛道。杭厦赛区主要面向浙江、福建、江西等区域高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_hangxia_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n大赛简介 CANN 挑战赛是华为算法挑战赛的子赛道。杭厦赛区主要面向浙江、福建、江西等区域高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_hangxia_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_hangxia_prelim",
+   "name": "2026年CANN挑战赛_杭厦赛区（初赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2094721134930419714/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-05",
+   "deadline": "2026-10-17",
+   "end": "2026-10-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "大赛简介 CANN 挑战赛是华为算法挑战赛的子赛道。杭厦赛区主要面向浙江、福建、江西等区域高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_hangxia_prelim`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n大赛简介 CANN 挑战赛是华为算法挑战赛的子赛道。杭厦赛区主要面向浙江、福建、江西等区域高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_hangxia_prelim"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2094721134930419714/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_jiangshan_final",
+   "name": "2026年CANN算子挑战赛_江山赛区（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_jiangshan_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "算子挑战赛",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-05-27",
+   "deadline": "2026-06-06",
+   "end": "2026-06-06",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN算子挑战赛是华为算法挑战赛的子赛道，江山赛区面向江苏山东区域高校，本场赛事为该赛区决赛阶段，赛题对应决赛考核内容。 报名地址：https://competition.gitcode.com/competition/2041798845710389249/intro",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_jiangshan_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN算子挑战赛是华为算法挑战赛的子赛道，江山赛区面向江苏山东区域高校，本场赛事为该赛区决赛阶段，赛题对应决赛考核内容。\n报名地址：https://competition.gitcode.com/competition/2041798845710389249/intro",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_jiangshan_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_jiangshan_prelim",
+   "name": "2026年CANN算子挑战赛_江山赛区（初赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_jiangshan_prelim",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "算子挑战赛",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-04-27",
+   "deadline": "2026-05-23",
+   "end": "2026-05-23",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN算子挑战赛是华为算法挑战赛的子赛道，江山赛区面向江苏山东区域高校，本场赛事为该赛区初赛阶段，赛题对应初赛考核内容。 报名地址：https://competition.gitcode.com/competition/2041798845710389249/intro",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_jiangshan_prelim`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN算子挑战赛是华为算法挑战赛的子赛道，江山赛区面向江苏山东区域高校，本场赛事为该赛区初赛阶段，赛题对应初赛考核内容。\n报名地址：https://competition.gitcode.com/competition/2041798845710389249/intro",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_jiangshan_prelim"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_jingdong_final",
+   "name": "2026年CANN挑战赛_京津东北赛区（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_jingdong_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-23",
+   "deadline": "2026-11-07",
+   "end": "2026-11-07",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。京津东北赛区主要面向北京、天津、河北、黑龙江、辽宁、吉林、内蒙古地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_jingdong_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。京津东北赛区主要面向北京、天津、河北、黑龙江、辽宁、吉林、内蒙古地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_jingdong_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_jingdong_prelim",
+   "name": "2026年CANN挑战赛_京津东北赛区（初赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2094720514798379009/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-05",
+   "deadline": "2026-10-17",
+   "end": "2026-10-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。京津东北赛区主要面向北京、天津、河北、黑龙江、辽宁、吉林、内蒙古地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_jingdong_prelim`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。京津东北赛区主要面向北京、天津、河北、黑龙江、辽宁、吉林、内蒙古地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_jingdong_prelim"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2094720514798379009/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_shanghe_final",
+   "name": "2026年CANN挑战赛_上合赛区（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_shanghe_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-30",
+   "deadline": "2026-11-14",
+   "end": "2026-11-14",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。上合赛区主要面向上海、安徽地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_shanghe_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。上合赛区主要面向上海、安徽地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_shanghe_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_shanghe_prelim",
+   "name": "2026年CANN挑战赛_上合赛区（初赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2094688057034268674/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-05",
+   "deadline": "2026-10-17",
+   "end": "2026-10-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。上合赛区主要面向上海、安徽地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_shanghe_prelim`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。上合赛区主要面向上海、安徽地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_shanghe_prelim"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2094688057034268674/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_xibei_final",
+   "name": "2026年CANN挑战赛_西北赛区（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_xibei_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-23",
+   "deadline": "2026-11-07",
+   "end": "2026-11-07",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。西北赛区主要面向陕西、甘肃、河南、山西、新疆、青海、宁夏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_xibei_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。西北赛区主要面向陕西、甘肃、河南、山西、新疆、青海、宁夏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_xibei_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_xibei_prelim",
+   "name": "2026年CANN挑战赛_西北赛区（初赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2094722369343447042/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-05",
+   "deadline": "2026-10-17",
+   "end": "2026-10-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。西北赛区主要面向陕西、甘肃、河南、山西、新疆、青海、宁夏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_xibei_prelim`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。西北赛区主要面向陕西、甘肃、河南、山西、新疆、青海、宁夏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_xibei_prelim"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2094722369343447042/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_xinan_final",
+   "name": "2026年CANN挑战赛_西南赛区（决赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/op_challenge_xinan_final",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-23",
+   "deadline": "2026-11-07",
+   "end": "2026-11-07",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。西南赛区主要面向四川、重庆、云南、贵州、西藏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_xinan_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。西南赛区主要面向四川、重庆、云南、贵州、西藏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_xinan_final"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-op_challenge_xinan_prelim",
+   "name": "2026年CANN挑战赛_西南赛区（初赛）",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://competition.gitcode.com/competition/2094722165106008066/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-09-05",
+   "deadline": "2026-10-17",
+   "end": "2026-10-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "CANN 挑战赛是华为算法挑战赛的子赛道。西南赛区主要面向四川、重庆、云南、贵州、西藏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/op_challenge_xinan_prelim`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nCANN 挑战赛是华为算法挑战赛的子赛道。西南赛区主要面向四川、重庆、云南、贵州、西藏地区高校在校学生。大赛围绕昇腾 AI 算子开发、功能实现与性能优化设置竞赛任务，并提供配套学习资料和在线实践环境，帮助参赛选手了解算子开发流程，提升编程实践和性能优化能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/op_challenge_xinan_prelim"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2094722165106008066/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-s1",
+   "name": "算子挑战赛S1题目",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/s1",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "算子挑战赛",
+    "长期题库",
+    "23道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": "open",
+   "featured": false,
+   "keep_season": true,
+   "description": "昇腾算子挑战赛S1赛季题目练习",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/s1`)\n- 算子题目数：23 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\n昇腾算子挑战赛S1赛季题目练习",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/s1"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-s2",
+   "name": "算子挑战赛S2题目",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/s2",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "算子挑战赛",
+    "长期题库",
+    "26道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": "open",
+   "featured": false,
+   "keep_season": true,
+   "description": "昇腾算子挑战赛S2题目练习",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/s2`)\n- 算子题目数：26 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\n昇腾算子挑战赛S2题目练习",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/s2"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-vector",
+   "name": "Vector算子题目",
+   "organizer": "华为昇腾 · CANN 开源社区",
+   "official_url": "https://cannjudge.cn/contests/vector",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "长期题库",
+    "149道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": "open",
+   "featured": false,
+   "keep_season": true,
+   "description": "vector算子题目",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/vector`)\n- 算子题目数：149 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\nvector算子题目",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/vector"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-western_final",
+   "name": "2026年HCCL通信库创新大赛_西部赛区（决赛）",
+   "organizer": "西安电子科技大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2066850206835970049/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-20",
+   "deadline": "2026-07-24",
+   "end": "2026-07-24",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由西安电子科技大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/western_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由西安电子科技大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/western_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2066850206835970049/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-western_preliminary",
+   "name": "2026年HCCL通信库创新大赛_西部赛区（初赛）",
+   "organizer": "西安电子科技大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2066850206835970049/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-13",
+   "deadline": "2026-07-17",
+   "end": "2026-07-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由西安电子科技大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/western_preliminary`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由西安电子科技大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/western_preliminary"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2066850206835970049/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-yangtzeriverdelta_final",
+   "name": "2026年HCCL通信库创新大赛_长三角赛区（决赛）",
+   "organizer": "上海交通大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2067168832223379458/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-20",
+   "deadline": "2026-07-24",
+   "end": "2026-07-24",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由上海交通大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/yangtzeriverdelta_final`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由上海交通大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/yangtzeriverdelta_final"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2067168832223379458/intro"
+    }
+   ]
+  },
+  {
+   "id": "cannjudge-yangtzeriverdelta_preliminary",
+   "name": "2026年HCCL通信库创新大赛_长三角赛区（初赛）",
+   "organizer": "上海交通大学、华为技术有限公司",
+   "official_url": "https://competition.gitcode.com/competition/2067168832223379458/intro",
+   "type": "算子优化赛",
+   "tags": [
+    "华为昇腾",
+    "CANNJudge",
+    "Ascend C",
+    "HCCL通信库",
+    "1道算子题"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-07-13",
+   "deadline": "2026-07-17",
+   "end": "2026-07-17",
+   "signup": "ended",
+   "featured": false,
+   "keep_season": true,
+   "description": "HCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由上海交通大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/yangtzeriverdelta_preliminary`)\n- 算子题目数：1 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\nHCCL通信库创新大赛是针对计算机网络领域的专项科技竞赛，由上海交通大学主办，华为技术有限公司提供赞助支持。大赛旨在构建高校CANN集合通信人才生态，以赛促学，培养计算网络领域优秀人才，锻炼创新思维，提升解决难题的能力。",
+   "compute": {
+    "status": "provided",
+    "label": "官方提供算力",
+    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
+   },
+   "compute_manual": true,
+   "sources": [
+    {
+     "name": "华为 CANNJudge",
+     "url": "https://cannjudge.cn/contests/yangtzeriverdelta_preliminary"
+    },
+    {
+     "name": "GitCode 大赛",
+     "url": "https://competition.gitcode.com/competition/2067168832223379458/intro"
+    }
+   ]
+  }
+ ]
+}

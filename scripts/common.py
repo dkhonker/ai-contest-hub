@@ -189,6 +189,8 @@ def is_ai_related(*texts: str | None) -> bool:
 def classify_type(name: str, raw_type: str | None = None, tags: list[str] | None = None, desc: str | None = None) -> str:
     """Normalize diverse platform competition types into unified tracks."""
     blob = " ".join([name or "", raw_type or "", " ".join(tags or []), (desc or "")[:200]])
+    if raw_type == "算子优化赛" or re.search(r"算子|Ascend\s*C|CANNJudge|\bCANN\b|\bHCCL\b|\bCUDA\b|Triton|Kernel优化|FlagOS|异构计算", blob, re.I):
+        return "算子优化赛"
     if raw_type in ("黑客松", "数据算法赛", "AI大模型赛", "AI Agent赛", "创意应用赛", "AI创作赛"):
         if raw_type == "黑客松" and re.search(r"agent|智能体|mcp", name, re.I):
             return "黑客松"
