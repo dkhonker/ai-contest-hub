@@ -34,7 +34,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/2026_cann_final"
     }
    ]
@@ -71,7 +71,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/2026_electronic"
     },
     {
@@ -135,7 +135,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/2026_electronic_final"
     },
     {
@@ -199,7 +199,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/asic-op-practice"
     },
     {
@@ -240,7 +240,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/asic-op-s10"
     },
     {
@@ -303,7 +303,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/cann_additional"
     },
     {
@@ -343,7 +343,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ct_starcup_aiop_final"
     },
     {
@@ -383,7 +383,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g1"
     }
    ]
@@ -419,7 +419,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g2"
     }
    ]
@@ -455,7 +455,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g3"
     }
    ]
@@ -492,7 +492,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/cube"
     }
    ]
@@ -529,7 +529,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/fusion"
     }
    ]
@@ -566,7 +566,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/gcc_2026_mfg"
     },
     {
@@ -630,7 +630,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/gcc_2026_mfg_final"
     },
     {
@@ -694,7 +694,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ghm_final"
     },
     {
@@ -735,7 +735,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ghm_preliminary"
     },
     {
@@ -776,7 +776,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ictcompetition"
     }
    ]
@@ -813,7 +813,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ladder"
     },
     {
@@ -854,7 +854,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ladder_august"
     },
     {
@@ -895,7 +895,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ladder_december"
     },
     {
@@ -936,7 +936,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ladder_october"
     },
     {
@@ -977,7 +977,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ladder_september"
     },
     {
@@ -1018,7 +1018,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/mat-chem-sim-pred"
     }
    ]
@@ -1055,7 +1055,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/north_china_final"
     },
     {
@@ -1096,7 +1096,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/north_china_preliminary"
     }
    ]
@@ -1133,7 +1133,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/northeast_final"
     },
     {
@@ -1174,7 +1174,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/northeast_preliminary"
     },
     {
@@ -1214,7 +1214,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_hangxia_final"
     }
    ]
@@ -1250,7 +1250,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_hangxia_prelim"
     },
     {
@@ -1291,7 +1291,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_jiangshan_final"
     }
    ]
@@ -1328,7 +1328,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_jiangshan_prelim"
     }
    ]
@@ -1364,7 +1364,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_jingdong_final"
     }
    ]
@@ -1400,7 +1400,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_jingdong_prelim"
     },
     {
@@ -1440,7 +1440,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_shanghe_final"
     }
    ]
@@ -1476,7 +1476,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_shanghe_prelim"
     },
     {
@@ -1516,7 +1516,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_xibei_final"
     }
    ]
@@ -1552,7 +1552,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_xibei_prelim"
     },
     {
@@ -1592,7 +1592,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_xinan_final"
     }
    ]
@@ -1628,7 +1628,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/op_challenge_xinan_prelim"
     },
     {
@@ -1670,7 +1670,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/s1"
     }
    ]
@@ -1708,7 +1708,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/s2"
     }
    ]
@@ -1745,7 +1745,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/vector"
     }
    ]
@@ -1782,7 +1782,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/western_final"
     },
     {
@@ -1823,7 +1823,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/western_preliminary"
     },
     {
@@ -1864,7 +1864,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/yangtzeriverdelta_final"
     },
     {
@@ -1905,7 +1905,7 @@
    "compute_manual": true,
    "sources": [
     {
-     "name": "华为 CANNJudge",
+     "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/yangtzeriverdelta_preliminary"
     },
     {

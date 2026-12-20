@@ -1,1 +1,192 @@
-[]
+[
+  {
+    "id": "flagship-taac-kddcup-2026",
+    "name": "TAAC × KDD Cup 2026 · 腾讯广告算法大赛 (UNI-REC Challenge)",
+    "organizer": "腾讯广告、ACM SIGKDD",
+    "official_url": "https://algo.qq.com/",
+    "type": "数据算法赛",
+    "tags": ["TAAC", "KDD Cup", "推荐算法", "大模型"],
+    "city": "线上 + 国际总决赛",
+    "region": "国内",
+    "prize": "总奖池 $885,000（约 ¥600万元）；学术赛道冠军 $300,000、工业赛道冠军 $150,000、专项技术创新奖 $45,000",
+    "prize_tiers": [
+      {"rank": "学术赛道冠军", "amount": "$300,000", "slots": "1队"},
+      {"rank": "工业赛道冠军", "amount": "$150,000", "slots": "1队"},
+      {"rank": "Scaling Law 创新奖", "amount": "$45,000", "slots": "专项"},
+      {"rank": "统一架构创新奖", "amount": "$45,000", "slots": "专项"}
+    ],
+    "prize_tiers_manual": true,
+    "compute": {
+      "status": "self",
+      "label": "需自备算力",
+      "note": "大规模序列建模与统一推荐架构训练通常需要多卡 GPU 算力（如 A100/H800 级别），复赛阶段官方视赛制提供部分评测/云资源支持。"
+    },
+    "compute_manual": true,
+    "start": "2026-04-01",
+    "deadline": "2026-07-01",
+    "end": "2026-08-13",
+    "signup": "ended",
+    "keep_season": true,
+    "description": "腾讯广告算法大赛（TAAC）联合 KDD Cup 2026 举办的全球旗舰推荐算法挑战赛，设学术赛道与工业赛道，聚焦统一序列建模与特征交互。",
+    "sources": [{"name": "TAAC 官网", "url": "https://algo.qq.com/"}]
+  },
+  {
+    "id": "flagship-kddcup-2026-data-agents",
+    "name": "KDD Cup 2026 · Data Agents for Complex Data Analysis",
+    "organizer": "ACM SIGKDD",
+    "official_url": "https://dataagent.top/",
+    "type": "AI Agent赛",
+    "tags": ["KDD Cup", "Data Agent", "国际顶会"],
+    "city": "线上 + 韩国济州岛颁奖",
+    "region": "国际",
+    "prize": "Leaderboard Track 冠军 $6,000、亚军 $4,000（前10名设奖）+ Creative Track 奖项",
+    "prize_tiers": [
+      {"rank": "Leaderboard 冠军", "amount": "$6,000", "slots": "1队"},
+      {"rank": "Leaderboard 亚军", "amount": "$4,000", "slots": "1队"}
+    ],
+    "prize_tiers_manual": true,
+    "compute": {
+      "status": "low",
+      "label": "轻量 / API 即可",
+      "note": "聚焦多步自主数据分析 Agent 编排（SQL / 文档 / 图像异构数据源），以大模型 API 调用与 Agent 工程为主。"
+    },
+    "compute_manual": true,
+    "start": "2026-04-15",
+    "deadline": "2026-07-10",
+    "end": "2026-08-13",
+    "signup": "ended",
+    "keep_season": true,
+    "description": "KDD Cup 2026 官方主赛道，考察自主 AI Agent 在跨 SQL、文档与图像等多模态数据源下的复杂数据分析能力。",
+    "sources": [{"name": "KDD Cup", "url": "https://dataagent.top/"}]
+  },
+  {
+    "id": "flagship-kddcup-2027-upcoming",
+    "name": "KDD Cup 2027（ACM SIGKDD 年度全球数据挖掘与 AI 挑战赛）",
+    "organizer": "ACM SIGKDD",
+    "official_url": "https://kdd2027.kdd.org/",
+    "type": "数据算法赛",
+    "tags": ["KDD Cup", "国际顶会", "年度旗舰"],
+    "city": "线上 + 美国圣何塞颁奖",
+    "region": "国际",
+    "prize": "历届总奖池 $50,000 - $885,000+（2027 赛题与奖池预计 2027 年 2–3 月公布）",
+    "compute": {
+      "status": "self",
+      "label": "建议自备算力",
+      "note": "KDD Cup 含多条算法与 Agent 赛道，具体算力配额视 2027 年各合作主办方赛题细则而定。"
+    },
+    "compute_manual": true,
+    "start": "2027-03-01",
+    "deadline": "2027-06-30",
+    "end": "2027-08-05",
+    "signup": "upcoming",
+    "featured": true,
+    "keep_season": true,
+    "description": "全球数据挖掘与人工智能顶级会议 ACM SIGKDD 2027 官方竞赛，预计 2027 年初发布各赛道任务与奖金细则，2027 年 8 月于圣何塞举行颁奖与研讨。",
+    "sources": [{"name": "KDD 2027 官网", "url": "https://kdd2027.kdd.org/"}]
+  },
+  {
+    "id": "flagship-kuaishou-llmrec-2026",
+    "name": "快手探索者 LLM-Rec 挑战赛 × ACM SIGIR 2026",
+    "organizer": "快手科技、ACM SIGIR",
+    "official_url": "https://ks-llmrec.streamlake.com/",
+    "type": "数据算法赛",
+    "tags": ["快手", "SIGIR", "大模型推荐", "Offer直通"],
+    "city": "线上",
+    "region": "国内",
+    "prize": "总奖池 ¥1,000,000 + 快手 K-Star Offer 直通车（前20名免笔试直达终面）",
+    "compute": {
+      "status": "self",
+      "label": "需自备算力",
+      "note": "聚焦大模型 × 推荐系统融合与生成式推荐建模，大规模数据训练通常需自备多卡 GPU 算力。"
+    },
+    "compute_manual": true,
+    "start": "2026-03-15",
+    "deadline": "2026-06-15",
+    "end": "2026-07-20",
+    "signup": "ended",
+    "keep_season": true,
+    "description": "快手联合 ACM SIGIR 2026 发起的百万级大模型推荐算法挑战赛，基于真实脱敏业务场景考察物料语义理解与生成式推荐建模能力。",
+    "sources": [{"name": "快手技术竞赛", "url": "https://ks-llmrec.streamlake.com/"}]
+  },
+  {
+    "id": "flagship-xiaohongshu-hackathon-2026",
+    "name": "小红书黑客松巅峰赛（AI 软硬件创造挑战）",
+    "organizer": "小红书",
+    "official_url": "https://www.xiaohongshu.com/",
+    "type": "黑客松",
+    "tags": ["小红书", "黑客松", "Build in Public", "AI产品"],
+    "city": "上海线下 48h",
+    "region": "国内",
+    "prize": "总奖池 ¥500,000；全场大奖 ¥200,000 + 五大特别单元奖",
+    "prize_tiers": [
+      {"rank": "全场大奖", "amount": "¥200,000", "slots": "1队"}
+    ],
+    "prize_tiers_manual": true,
+    "compute": {
+      "status": "low",
+      "label": "轻量 / API 即可",
+      "note": "48 小时软硬件与 AI 应用原型黑客松，侧重产品创意与大模型 API 集成，普通开发设备即可参与。"
+    },
+    "compute_manual": true,
+    "start": "2026-07-01",
+    "deadline": "2026-08-01",
+    "end": "2026-08-30",
+    "signup": "ended",
+    "keep_season": true,
+    "description": "小红书面向年轻 AI 创造者举办的 48 小时软硬件极限创造黑客松，强调 Build in Public 公开构建与真实社区场景表达。",
+    "sources": [{"name": "官方公告", "url": "https://www.xiaohongshu.com/"}]
+  },
+  {
+    "id": "flagship-bytedance-trae-2026",
+    "name": "TRAE AI 创造力大赛（字节跳动）",
+    "organizer": "字节跳动 TRAE",
+    "official_url": "https://www.trae.cn/ai-creativity",
+    "type": "创意应用赛",
+    "tags": ["字节跳动", "TRAE", "AI编程", "Agent"],
+    "city": "线上 + 线下决赛",
+    "region": "国内",
+    "prize": "总奖池超 ¥1,000,000；决赛现金奖 ¥100,000 - ¥300,000",
+    "prize_tiers": [
+      {"rank": "决赛最高现金奖", "amount": "¥300,000", "slots": "决赛优胜"},
+      {"rank": "决赛现金奖", "amount": "¥100,000", "slots": "决赛晋级"}
+    ],
+    "prize_tiers_manual": true,
+    "compute": {
+      "status": "provided",
+      "label": "官方提供算力",
+      "note": "参赛提供 TRAE 平台 Token 资源与 Pro 会员额度支持，无需自备本地 GPU。"
+    },
+    "compute_manual": true,
+    "start": "2026-06-16",
+    "deadline": "2026-07-15",
+    "end": "2026-08-22",
+    "signup": "ended",
+    "keep_season": true,
+    "description": "字节跳动 TRAE 官方发起的百万级 AI 应用创造大赛，借助 TRAE IDE / TraeWork 快速构建 Web 应用、工具与智能体解决方案。",
+    "sources": [{"name": "TRAE 官网", "url": "https://www.trae.cn/ai-creativity"}]
+  },
+  {
+    "id": "flagship-volcengine-agent-2026",
+    "name": "火山杯 Agent 创新大赛（豆包大模型 & 扣子 Coze）",
+    "organizer": "火山引擎",
+    "official_url": "https://www.volcengine.com/activity",
+    "type": "AI Agent赛",
+    "tags": ["火山引擎", "豆包大模型", "扣子 Coze", "Agent"],
+    "city": "线上 + 路演决赛",
+    "region": "国内",
+    "prize": "万元级现金奖 + 火山引擎商用资源包 + 创投基金对接",
+    "compute": {
+      "status": "provided",
+      "label": "官方提供算力",
+      "note": "依托火山引擎豆包大模型、扣子专业版与 AgentKit 云平台，提供官方模型调用与开发环境资源。"
+    },
+    "compute_manual": true,
+    "start": "2026-08-01",
+    "deadline": "2026-10-15",
+    "end": "2026-11-30",
+    "signup": "ended",
+    "keep_season": true,
+    "description": "火山引擎联合产业生态伙伴举办的行业级 AI 智能体创新大赛，覆盖智能座舱、营销、城市治理与内容创作等真实落地场景。",
+    "sources": [{"name": "火山引擎", "url": "https://www.volcengine.com/activity"}]
+  }
+]

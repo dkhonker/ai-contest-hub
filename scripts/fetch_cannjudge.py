@@ -192,7 +192,7 @@ def normalize(c: dict, featured_ids: set[str]) -> dict:
         },
         "compute_manual": True,
         "sources": [
-            {"name": "华为 CANNJudge", "url": contest_url},
+            {"name": "CANNJudge", "url": contest_url},
         ],
     }
 

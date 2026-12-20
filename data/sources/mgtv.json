@@ -1,0 +1,277 @@
+{
+ "updated": "2026-12-20",
+ "source": "mgtv",
+ "count": 10,
+ "competitions": [
+  {
+   "id": "mgtv-55",
+   "name": "马栏山杯 · 咕噜比奇幻冒险短片",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/55",
+   "type": "数据算法赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥300,000",
+   "start": "2026-03-06",
+   "deadline": "2026-06-20",
+   "end": "2026-06-20",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "本赛题以【Cluebie咕噜比】的奇幻冒险为核心，聚焦“情绪陪伴”与“跨世界探索”的主题，诚邀全球创作者以AIGC视频技术为核心工具，打造富有叙事张力、视觉感染力与情感共鸣的奇幻冒险短片。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-56",
+   "name": "马栏山杯 · 毛绒IP设计",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/56",
+   "type": "数据算法赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥200,000",
+   "start": "2026-03-06",
+   "deadline": "2026-06-20",
+   "end": "2026-06-20",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "毛绒IP设计和世界观设定；服务于影视动画片的全套设定。要有多种角色，情绪、人设、关系。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-57",
+   "name": "马栏山杯 · AIGC衍生剧",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/57",
+   "type": "AI创作赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥500,000",
+   "start": "2026-03-26",
+   "deadline": "2026-06-20",
+   "end": "2026-06-20",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "开放芒果TV的官方IP库作为赛事选题，诚邀全球创作者运用AIGC技术为核心工具，创作具有强传播力、高完成度与年轻审美的AIGC衍生剧。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-58",
+   "name": "马栏山杯 · AI MV——李斯丹妮新歌",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/58",
+   "type": "AI创作赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥200,000",
+   "start": "2026-03-26",
+   "deadline": "2026-06-20",
+   "end": "2026-06-20",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "李斯丹妮新歌《Last Night》、《What's Your Name》、《ICONIC》AI MV 创作火热招募中！最高奖项获得者的作品将有机会获得授权，成为官方 MV。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-59",
+   "name": "马栏山杯 · AI MV——《乘风2026》主题曲",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/59",
+   "type": "AI创作赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥200,000",
+   "start": "2026-04-02",
+   "deadline": "2026-05-19",
+   "end": "2026-05-19",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "当AI遇见乘风，未来由你定调。《乘风2026》再度开启想象力的新篇章，正式启动主题曲MV AI创作大赛！",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-60",
+   "name": "马栏山杯 · 星芒算法挑战活动2026",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/60",
+   "type": "数据算法赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥220,000",
+   "start": "2026-04-19",
+   "deadline": "2026-08-26",
+   "end": "2026-08-26",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "本挑战将考验选手的编程能力，以闯关的形式进行竞赛。参赛选手编辑代码控制角色采集太空资源，途中会遇到不同地形和迷宫。快和芒果仔出发星际太空进行挑战吧！",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-61",
+   "name": "芒果TV「浪漫疯长」AI影像创作大赛",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/61",
+   "type": "AI创作赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥800,000",
+   "start": "2026-04-30",
+   "deadline": "2026-07-26",
+   "end": "2026-07-26",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "重磅现金大奖+强势资源扶持！现偶、古偶、奇幻爱情等全品类言情题材创作，芒果TV助你AI意生花！",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-62",
+   "name": "芒果TV「AI奇遇·童心无界」青少年AIGC内容征集",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/62",
+   "type": "AI创作赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥200,000",
+   "start": "2026-05-31",
+   "deadline": "2026-07-31",
+   "end": "2026-07-31",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "用AI接住童心，让创意无界生长！把天马行空的童真奇想，创作成有趣的作品，芒果TV让AI更有温度。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-64",
+   "name": "马栏山杯 · 影视级视频镜头语言细粒度分析",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/64",
+   "type": "数据算法赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥460,000",
+   "start": "2026-06-10",
+   "deadline": "2026-08-10",
+   "end": "2026-08-10",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "本赛题面向影视级视频片段，聚焦镜头语言的细粒度结构化理解，围绕景别、运镜、构图、节奏与叙事功能等维度，构建镜头级语义表征体系，推动多模态视频理解从通用语义识别迈向影视创作场景中的专业化应用，支撑可控 AIGC 视频生成、素材检索、影视分析与智能制作辅助。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  },
+  {
+   "id": "mgtv-65",
+   "name": "马栏山杯 · 多视角生成",
+   "organizer": "芒果TV、湖南马栏山集团",
+   "official_url": "https://challenge.ai.mgtv.com/contest/65",
+   "type": "数据算法赛",
+   "tags": [
+    "马栏山杯",
+    "芒果TV",
+    "音视频AI"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥380,000",
+   "start": "2026-06-10",
+   "deadline": "2026-07-25",
+   "end": "2026-07-25",
+   "signup": "ended",
+   "keep_season": true,
+   "description": "本赛题聚焦单视角输入驱动的多维度视角生成技术，核心目标是探索并挖掘能够精准还原三维场景空间几何逻辑、严格保证跨视角内容语义与视觉一致性的先进算法方案。",
+   "sources": [
+    {
+     "name": "芒果TV算法大赛",
+     "url": "https://challenge.ai.mgtv.com"
+    }
+   ]
+  }
+ ]
+}

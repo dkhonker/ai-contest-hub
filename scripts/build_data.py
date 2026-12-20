@@ -36,7 +36,9 @@ CHINESE_RE = re.compile(r"[\u4e00-\u9fff]")
 SECONDARY_SOURCES = ("modelscope", "competehub")
 
 SOURCE_LABELS = {
-    "cannjudge": "华为 CANNJudge",
+    "cannjudge": "CANNJudge",
+    "aicomp": "全球校园AI算法精英大赛",
+    "mgtv": "芒果TV算法大赛",
     "tianchi": "阿里云天池",
     "datafountain": "DataFountain",
     "modelscope": "魔搭社区",
