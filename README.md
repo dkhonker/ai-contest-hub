@@ -1,6 +1,12 @@
 <div align="center">
 
-<p><img src="assets/brand-square.png" alt="加速科学 Accelerated Science" width="160"></p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand-square-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand-square.png">
+    <img src="assets/brand-square.png" alt="加速科学 Accelerated Science" width="160">
+  </picture>
+</p>
 
 # 加速科学 · 算法空间站
 
