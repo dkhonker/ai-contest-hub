@@ -1,0 +1,319 @@
+{
+ "updated": "2026-12-20",
+ "source": "mlcontests",
+ "count": 12,
+ "competitions": [
+  {
+   "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
+   "name": "Predict Cross-sectional Equity Returns",
+   "organizer": "Crunch Capital",
+   "official_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+   "type": "数据算法赛",
+   "tags": [
+    "CrunchDAO",
+    "supervised",
+    "tabular",
+    "timeseries"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$52,000",
+   "start": "2026-01-05",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "description": "CrunchDAO 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-aphp-data-challenges-org-en-myocardia",
+   "name": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+   "organizer": "MIRACL.ai (AP-HP), Health Data Hub",
+   "official_url": "https://www.aphp-data-challenges.org/en/myocardia/",
+   "type": "数据算法赛",
+   "tags": [
+    "Independent",
+    "medical",
+    "cardiology",
+    "vision"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$27,000",
+   "start": "2027-01-11",
+   "deadline": "2027-03-31",
+   "end": "2027-03-31",
+   "description": "Independent 平台赛事 Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-generalist-gaming-agent",
+   "name": "Build an Agent That Plays New Browser Games",
+   "organizer": "GARC (Generalist Agent Research Collective)",
+   "official_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "agents",
+    "measurable",
+    "control"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$50,000",
+   "start": "2026-11-23",
+   "deadline": "2027-02-22",
+   "end": "2027-03-01",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-google-verifiable-quantum-circuit-compilation",
+   "name": "Optimise Quantum Circuits",
+   "organizer": "Google Quantum AI",
+   "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "computer science",
+    "agents",
+    "code"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$150,000",
+   "start": "2026-10-22",
+   "deadline": "2027-01-13",
+   "end": "2027-01-20",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-name-that-llm",
+   "name": "Identify Which LLM Generated Text Samples",
+   "organizer": "Kaggle",
+   "official_url": "https://www.kaggle.com/competitions/name-that-llm",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "classification",
+    "measurable",
+    "llm"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$50,000",
+   "start": "2026-10-14",
+   "deadline": "2027-01-07",
+   "end": "2027-01-13",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-nfl-big-data-bowl-2027",
+   "name": "NFL Big Data Bowl 2027",
+   "organizer": "The National Football League",
+   "official_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "sports",
+    "analysis",
+    "subjective"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$100,000",
+   "start": "2026-10-06",
+   "deadline": "2027-01-06",
+   "end": "2027-01-06",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-novartis-breastcancer",
+   "name": "Predict Cancer Risk from Clinical and Biomarker Factors",
+   "organizer": "Novartis ",
+   "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "healthcare",
+    "medicine",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$50,000",
+   "start": "2026-12-17",
+   "deadline": "2027-03-11",
+   "end": "2027-03-18",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-petfinder-ai-fur-good",
+   "name": "Build a Fundraising System for Pet Shelters",
+   "organizer": "PetFinder.my",
+   "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "hackathon",
+    "subjective"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$50,000",
+   "start": "2026-12-15",
+   "deadline": null,
+   "end": "2027-02-28",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-physical-engineerings-last-exam",
+   "name": "Build Autonomous Agent Harnesses for Physical Engineering",
+   "organizer": "Google",
+   "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "engineering",
+    "nlp",
+    "llm"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$400,000",
+   "start": "2026-11-09",
+   "deadline": null,
+   "end": "2027-01-05",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-santa-2026",
+   "name": "Santa 2026: Write Short Programs To Solve Arithmetic Puzzles",
+   "organizer": "Kaggle",
+   "official_url": "https://www.kaggle.com/competitions/santa-2026",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "optimisation",
+    "efficiency",
+    "programming"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$50,000",
+   "start": "2026-11-18",
+   "deadline": "2027-01-21",
+   "end": "2027-01-28",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-squares-in-squares",
+   "name": "Optimal Square Packing",
+   "organizer": "Kaggle",
+   "official_url": "https://www.kaggle.com/competitions/squares-in-squares",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "optimisation",
+    "mathematics",
+    "measurable"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "$50,000",
+   "start": "2026-10-21",
+   "deadline": "2027-07-11",
+   "end": "2027-07-18",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-synapse-org-Synapse-syn68634259-wiki-633407",
+   "name": "Predict Cognitive Outcomes from Digital Clock Drawings",
+   "organizer": "Sage Bionetworks",
+   "official_url": "https://www.synapse.org/Synapse:syn68634259/wiki/633407",
+   "type": "数据算法赛",
+   "tags": [
+    "Synapse",
+    "ISMB",
+    "medical",
+    "science",
+    "timeseries"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-11-06",
+   "deadline": null,
+   "end": "2027-02-17",
+   "description": "Synapse 平台赛事 （ISMB 竞赛赛道）",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  }
+ ]
+}

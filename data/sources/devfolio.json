@@ -1,0 +1,199 @@
+{
+ "updated": "2026-12-20",
+ "source": "devfolio",
+ "count": 7,
+ "competitions": [
+  {
+   "id": "devfolio-chiangmai",
+   "name": "ETHChiangmai & Longevity Hackathon 2026",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://chiangmai.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "Blockchain",
+    "AI",
+    "HealthTech"
+   ],
+   "city": "海外线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-26",
+   "deadline": "2026-12-26",
+   "end": "2026-12-27",
+   "signup": "open",
+   "participants": 468,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-hack-mas",
+   "name": "hack-mas",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://hack-mas.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "No Restrictions"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-29",
+   "deadline": "2026-12-29",
+   "end": "2026-12-30",
+   "signup": "open",
+   "participants": 13,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-hackpulse-the-heist",
+   "name": "Hackpulse : The heist",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://hackpulse-the-heist.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "FinTech",
+    "AI",
+    "HealthTech"
+   ],
+   "city": "海外线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-29",
+   "deadline": "2027-01-29",
+   "end": "2027-01-30",
+   "signup": "open",
+   "participants": 58,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-haxfinity",
+   "name": "haxfinity",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://haxfinity.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "FinTech",
+    "AI",
+    "HealthTech"
+   ],
+   "city": "海外线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-02-04",
+   "deadline": "2027-02-04",
+   "end": "2027-02-05",
+   "signup": "open",
+   "participants": 836,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-minefesto2k27",
+   "name": "Minefesto 2K27",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://minefesto2k27.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "Blockchain",
+    "AI"
+   ],
+   "city": "海外线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-02-13",
+   "deadline": "2027-02-13",
+   "end": "2027-02-14",
+   "signup": "open",
+   "participants": 473,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-skyvex",
+   "name": "SKYVEX'27",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://skyvex.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "AI",
+    "HealthTech"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-15",
+   "deadline": "2026-12-15",
+   "end": "2027-01-09",
+   "signup": "open",
+   "participants": 79,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-techacks05",
+   "name": "Techacks 5.0",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://techacks05.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "AI",
+    "HealthTech",
+    "Hardware"
+   ],
+   "city": "海外线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": "2027-01-15",
+   "end": "2027-01-16",
+   "signup": "open",
+   "participants": 637,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  }
+ ]
+}

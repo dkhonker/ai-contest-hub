@@ -1,0 +1,43 @@
+name: Update AI Contest Data
+
+on:
+  schedule:
+    - cron: "17 23 * * *" # 每天北京时间 07:17 自动抓取
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run all fetchers and build dataset
+        run: python3 scripts/run_all.py
+
+      - name: Send deadline reminders (optional)
+        run: python3 scripts/notify.py || echo "::warning::notify failed"
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || {
+            git commit -m "chore(data): daily contest sync $(date -u +%F)"
+            git push
+          }
+
+      - name: Failure alert (optional)
+        if: failure()
+        run: python3 scripts/notify.py --fail "AI 赛事雷达每日自动抓取失败，请检查 GitHub Actions 日志。"

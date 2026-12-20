@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-20",
+ "source": "hack2skill",
+ "count": 7,
+ "competitions": [
+  {
+   "id": "h2s-6991a6b1f55c0f157226ed0b",
+   "name": "Build with AI: PromptWars",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/promptwarsdelhincr",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill",
+    "企业旗舰赛",
+    "免费参赛"
+   ],
+   "city": "线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-02-15",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线下，参赛方式：Individual）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  },
+  {
+   "id": "h2s-6acdd86333dcbd6a9ae92b88",
+   "name": "NEST 3.0",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/nest3",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill",
+    "企业旗舰赛",
+    "免费参赛"
+   ],
+   "city": "线上 + 线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-15",
+   "deadline": "2027-01-24",
+   "end": "2027-01-31",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线上 + 线下，参赛方式：Individual）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  },
+  {
+   "id": "h2s-6aed817f31468ea8310e45e5",
+   "name": "IRYS Presents Prove & Build",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/irys_hackathon",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill",
+    "企业旗舰赛",
+    "免费参赛"
+   ],
+   "city": "线上 + 线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-11-17",
+   "deadline": "2027-01-01",
+   "end": "2027-01-01",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线上 + 线下，参赛方式：Individual）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  },
+  {
+   "id": "h2s-6afbdfdcdffa09e082d44636",
+   "name": "HACKNOVATE 8.0",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/hacknovate8",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill",
+    "免费参赛"
+   ],
+   "city": "线上 + 线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-11-20",
+   "deadline": "2027-01-20",
+   "end": "2027-01-20",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线上 + 线下，参赛方式：Team）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  },
+  {
+   "id": "h2s-6b005935dffa09e082e06bb3",
+   "name": "HACK CITY",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/hackcity",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill",
+    "免费参赛"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-11-20",
+   "deadline": "2027-01-10",
+   "end": "2027-01-17",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  },
+  {
+   "id": "h2s-6b058af431468ea8315334fb",
+   "name": "Agentic Architect Accelerator India",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/agentic-architect-accelerator-in",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill",
+    "企业旗舰赛",
+    "免费参赛"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-07",
+   "deadline": "2027-01-31",
+   "end": "2027-01-31",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Individual）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  },
+  {
+   "id": "h2s-6b16b5bfd8cf5756cebba777",
+   "name": "A&T Ownlython 2027",
+   "organizer": "Hack2Skill 合作企业",
+   "official_url": "https://vision.hack2skill.com/event/atownlython2027",
+   "type": "黑客松",
+   "tags": [
+    "Hack2Skill"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-07",
+   "deadline": "2026-12-25",
+   "end": "2026-12-25",
+   "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
+   "sources": [
+    {
+     "name": "Hack2Skill",
+     "url": "https://vision.hack2skill.com/hackathons-listing"
+    }
+   ]
+  }
+ ]
+}

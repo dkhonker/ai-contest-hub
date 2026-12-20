@@ -1,0 +1,557 @@
+{
+ "updated": "2026-12-20",
+ "source": "aibetas",
+ "count": 22,
+ "competitions": [
+  {
+   "id": "aibetas-103",
+   "name": "粤港澳大湾区AIGC短剧制作征集大赛",
+   "organizer": "广州妙笔华章文化传媒有限公司、广州广播电视大学",
+   "official_url": "https://docs.qq.com/form/page/DUktrRENKakxsbHBm",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "大赛主题 大赛简介 大赛以国家网络视听领域最新政策为指引，立足AI技术与文艺创作的深度融合，聚焦粤港澳大湾区（ […]",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/103"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-631",
+   "name": "B站AI创造公开赛S2",
+   "organizer": "哔哩哔哩",
+   "official_url": "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html",
+   "type": "创意应用赛",
+   "tags": [
+    "AI应用",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "按公布名额合计220万元税前奖金；一等奖100万元",
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "B站AI创造公开赛S2面向哔哩哔哩全体用户，征集以AI工具为核心创造的可运行、可交互产品及原创展示视频。一等奖税前奖金100万元，活动自2026年10月24日开始持续进行，截止时间将由官方至少提前30个自然日另行公告。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-641",
+   "name": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
+   "organizer": "河北广播电视台新闻广播、河北省红十字会",
+   "official_url": "https://mp.weixin.qq.com/s/ATRO2zjd-ScZIJ_NrdBXHQ",
+   "type": "AI创作赛",
+   "tags": [
+    "综合创作",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "大赛设最佳奖项若干名",
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "用AI传递温度，以创意致敬生命。 为弘扬“人道、博爱、奉献”的红十字精神，深入挖掘燕赵大地上的感人故事，河北广 […]",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/641"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-661",
+   "name": "“用AI讲好潍坊故事”潍坊AIGC创意视频大赛",
+   "organizer": "潍坊市融媒体中心、潍坊银行",
+   "official_url": "https://www.wfcmw.cn/334165/2026/11/45559397.html",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "一等奖1名、二等奖3名、三等奖5名，均含奖金；具体金额及税务口径未公布",
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "潍坊AIGC创意视频大赛面向社会征集30—180秒原创AI视频，个人、团队和单位均可参加，设文脉潍坊、活力潍坊、山海潍坊、温暖潍坊四个创作方向。大赛设一、二、三等奖等多个奖项，奖金金额尚未公布，作品征集截至2026年12月底。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-669",
+   "name": "腾讯设计Ardot「救救我的AI味儿」改造大赛",
+   "organizer": "腾讯云计算（北京）有限责任公司",
+   "official_url": "https://activity.ardot.tencent.com/ai-flavor/",
+   "type": "AI创作赛",
+   "tags": [
+    "综合创作",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总计42,000元奖金+100,000 AI积分，最高单项奖金10,000元",
+   "start": null,
+   "deadline": "2026-12-20",
+   "end": null,
+   "description": "活动简介与参赛对象 活动围绕“AI×审美×设计”开展创意改造，欢迎设计师、产品经理、开发者、学生、AI和设计爱 […]",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-671",
+   "name": "TRAE AI全国大学生创造力大赛",
+   "organizer": "TRAE",
+   "official_url": "https://bytedance.larkoffice.com/share/base/form/shrcn539jr8IZzvnPwMQbMTXYlb",
+   "type": "创意应用赛",
+   "tags": [
+    "AI应用",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "近20万元奖池（含现金与京东卡），个人最高3万元税前比赛奖金",
+   "start": null,
+   "deadline": "2026-12-25",
+   "end": null,
+   "description": "TRAE AI全国大学生创造力大赛面向全日制高校在校生，仅限个人参赛，须使用TRAE从零完成作品。设学习科研、校园生活、社会公益、AI硬件四赛道，近20万元奖池（含现金和京东卡），个人最高3万元税前奖金，2026年12月25日截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-673",
+   "name": "一等奖10万！微博短剧年度AI创作大赛【微博AI片场】重磅启幕",
+   "organizer": "微博",
+   "official_url": "http://t.cn/AXYaeQSu",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "一等奖10万",
+   "start": null,
+   "deadline": "2027-01-10",
+   "end": null,
+   "description": "让每个好故事，都有下一集。11月20日，由微博视频、微博短剧主办的#微博AI片场#AI短剧创作大赛正式启动，面 […]",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/weibo-short-drama-ai-creation-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-680",
+   "name": "2026镇江首届AIGC视频创作大赛",
+   "organizer": "镇江高新技术产业开发区管委会、镇江市文化广电和旅游局、镇江市人力资源和社会保障局、镇江市总工会、共青团镇江市委员会、镇江市中国电信股份有限公司镇江分公司",
+   "official_url": "https://www.actiontv.cn/event/26fb4cbacba3495b88b8188f98c26f4f",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "最高单项15,000元（税前）＋200,000积分，奖项不重复",
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "“创新视界·心宜镇江”2026镇江首届AIGC视频创作大赛面向个人及团队，征集至少1分钟的原创AI视频，内容不少于60%须通过Action平台创作并公开画布。最高单项15,000元税前现金奖励，投稿截至2026年12月31日23:59（北京时间）。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-684",
+   "name": "“AI北京”城市公共品牌IP共创大赛",
+   "organizer": "北京国际设计周组委会、北京反侵权假冒联盟",
+   "official_url": "https://aibj.caasa.org.cn/#detail-2357",
+   "type": "AI创作赛",
+   "tags": [
+    "综合创作",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "赛道金奖5万元、银奖1万元、铜奖3500元；专项奖2000元（税前税后未说明）",
+   "start": null,
+   "deadline": "2027-04-15",
+   "end": null,
+   "description": "“AI北京”城市公共品牌IP共创大赛面向机构、个人、市民、青少年与家庭创作者征集北京公共文化IP作品，设设计创意、定向主题两大赛道，涵盖图文、影像、文创方案等形式。赛道金奖现金5万元，征集至2027年4月15日24时，全程不收取参赛费用。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-686",
+   "name": "2026 AIGC和氏璧奖短视频创作大赛",
+   "organizer": "邯郸市文化广电和旅游局、邯郸市文化投资集团有限公司",
+   "official_url": "https://docs.qq.com/form/page/DQkxLcWVNb21Fa2FI",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "作品类奖金合计45万元；一等奖10万元（税费与发放安排待公告）",
+   "start": null,
+   "deadline": "2026-12-28",
+   "end": null,
+   "description": "2026 AIGC和氏璧奖短视频创作大赛面向全国机构、团队和个人征集邯郸主题AI短视频，作品时长1—10分钟，公开通道不收报名费、评审费。作品类奖金合计45万元，一等奖10万元，2026年12月28日23:59截止；当前投稿表要求微信视频号作品链接，每人最多3部。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-688",
+   "name": "2026—2027紫金奖·AIGC创意大赛",
+   "organizer": "江苏省广播电视总台、南京江北新区管委会、抖音集团",
+   "official_url": "https://hd3.jstv.com/zijinaigc/register.html",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "黑客松组委会特别大奖100万元（全场1个）；征集类单项奖各5万元（税前税后未说明）",
+   "start": null,
+   "deadline": "2027-03-31",
+   "end": null,
+   "description": "2026—2027紫金奖·AIGC创意大赛面向全球创作者，设参赛类AI短视频、AI中长视频及征集类AI短剧，两类可同时参加、分别提交。参赛类黑客松组委会特别大奖100万元、全场1个，报名与作品提交截止2027年3月31日24时；AI生成内容占比原则上不低于80%。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/zijin-aigc-creative-competition-2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-690",
+   "name": "周深《生如歌》AIMV创作大赛",
+   "organizer": "可灵AI（官方主办）；WaytoAGI（深度AI合作伙伴、社区联合发起）",
+   "official_url": "https://hackathon.waytoagi.com/c/kling-aimv",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "官方最高现金奖18,888元＋12,000灵感值；WaytoAGI另设2万元社区专项奖池，可叠加",
+   "start": null,
+   "deadline": "2026-12-25",
+   "end": null,
+   "description": "周深《生如歌》AIMV创作大赛征集不少于60秒、1080P及以上的AI音乐影像，至少70%内容须由可灵AI生成。官方最高现金奖18,888元，WaytoAGI另设2万元社区专项奖池，作品征集于2026年12月25日截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-694",
+   "name": "圣城杯·“Hi邹城”文旅AI创意大赛",
+   "organizer": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",
+   "official_url": "https://app-h5.litenews.cn/topic/MjAwNTc6YTY0NzA.htm?orgid=181",
+   "type": "AI创作赛",
+   "tags": [
+    "综合创作",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "文旅短视频金奖5000元；文创产品设计最佳创意奖2000元；另有证书及部分奖项配套文旅畅玩卡",
+   "start": null,
+   "deadline": "2027-01-10",
+   "end": null,
+   "description": "圣城杯·“Hi邹城”文旅AI创意大赛面向社会公开征集文旅短视频、文创产品及IP设计，个人或不超过5人的团队均可参加，不限年龄和专业。短视频金奖5000元，报名时间为2026年12月10日至2027年1月10日。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/zoucheng-hi-cultural-ai-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-696",
+   "name": "创意无界·AI影视创作大赛",
+   "organizer": "奇想AI、火山引擎",
+   "official_url": "https://www.qixiangai.com.cn/film",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "剧情叙事一等奖5万元现金＋500万奇想AI积分；创意影像一等奖2万元现金＋200万积分",
+   "start": null,
+   "deadline": "2026-12-24",
+   "end": null,
+   "description": "奇想AI与火山引擎联合举办“创意无界”AI影视创作大赛，面向全球创作者征集剧情叙事和创意影像作品，最高奖5万元现金＋500万奇想AI积分。作品须双端发布并提交投稿表，征集于2026年12月24日23:59截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-697",
+   "name": "大众创享·诗意读城",
+   "organizer": "镇江文广集团",
+   "official_url": "https://mp.weixin.qq.com/s/7CUArJK3V4ptvMKe_SCqLQ",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "一等奖2名：各3000元",
+   "start": null,
+   "deadline": "2026-12-30",
+   "end": null,
+   "description": "大赛简介 镇江，地处长江和京杭大运河交汇处，是一座因江而名、随“运”而兴的国家历史文化名城，是长江、大运河两大 […]",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/697"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-701",
+   "name": "FlovaAI×HappyWan×阿里云AI视频创作大赛",
+   "organizer": "FlovaAI、HappyWan、阿里云（联合发起）",
+   "official_url": "https://flova-team.feishu.cn/share/base/form/shrcnMJ2D4JPZS8VVSLc7ph2tWg",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "现金总奖池50万元（税前）；全场大奖50万元×1，须达100万有效赞；仅大奖空缺时启动5万元×最多10人优质作品奖",
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "FlovaAI、HappyWan与阿里云联合发起AI视频创作大赛，征集不少于3分钟的原创视频，题材不限。现金总奖池50万元税前，全场大奖须达到100万有效点赞；仅大奖空缺时启动优质作品奖。投稿及数据统计于2026年12月31日23:59截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-703",
+   "name": "首届江苏省消防宣传AIGC短视频创作大赛",
+   "organizer": "中共江苏省委宣传部、中共江苏省委网络安全和信息化委员会办公室、江苏省人力资源和社会保障厅、江苏省数据局、江苏省广播电视局、江苏省消防救援总队",
+   "official_url": "https://mp.weixin.qq.com/s/zELDZd-TxUtO84KPkaTe5g",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "设奖金（具体金额未公布），并颁发证书、奖杯、奖牌",
+   "start": null,
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "首届江苏省消防宣传AIGC短视频创作大赛围绕“AI赋新能 安全入人心”，面向个人、团队和单位征集五类消防主题短视频及系列短剧，不限创作平台、不收费用。设奖金及证书等奖励，具体金额未公布，作品于2026年12月31日24时截止征集。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/jiangsu-fire-aigc-video-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-705",
+   "name": "2027文博会·国际AI短片大会",
+   "organizer": "中寰会展（深圳）有限公司（活动主办及执行单位）",
+   "official_url": "https://prod.cnicif.com/news.html#/details?newsId=d7efcdbdb3c24522875ab56d7c879b0e",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "设学生组、专业组及城市单元奖项，提供展映与产业对接机会；未公布现金奖金",
+   "start": null,
+   "deadline": "2027-03-20",
+   "end": null,
+   "description": "2027文博会·国际AI短片大会面向全球征集AI短片、短剧，设置六大赛道及学生组、专业商业组，征集截止日为2027年3月20日。活动由中寰会展（深圳）有限公司独立主办运营，属第二十三届文博会配套主题活动，未公布现金奖金及费用标准。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/cnicif-international-ai-shortfilm-2027"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-707",
+   "name": "“数生光影”数智AI短剧大赛",
+   "organizer": "贵州大数据产业集团有限公司、贵州广电网络传媒集团有限责任公司",
+   "official_url": "https://gasdc.gzdex.com.cn/",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖金34万元；一等奖10万元（1名），共16个获奖名额；未注明税费口径",
+   "start": null,
+   "deadline": "2027-02-27",
+   "end": null,
+   "description": "“数生光影”数智AI短剧大赛面向全国个人、团体及机构征集融入贵州元素的AI短剧，设置文化根脉、时代风采、山水黔韵三大主题，总奖金34万元，一等奖10万元。报名与作品提交均于2027年2月27日截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-709",
+   "name": "宜春AIGC创作大赛正式开启",
+   "organizer": "中共宜春市委宣传部、中共宜春市委统战部、宜春市科学技术协会",
+   "official_url": "https://mp.weixin.qq.com/s/rhy4Z3L5b2MvtLehFQzcLA",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "获奖者将获得相应的奖金奖励，并颁发官方联合署名荣誉证书",
+   "start": null,
+   "deadline": "2027-01-03",
+   "end": null,
+   "description": "一、征集时间 2026年12月8日—2027年1月3日 二、征集赛道 1. 城市文明类（海报/短视频）（命题单 […]",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-712",
+   "name": "2027全球高校AIGC创作大赛",
+   "organizer": "AIGC ASIA",
+   "official_url": "https://www.aigcasia.org/apply?competition=world-university-aigc-2027&intent=register",
+   "type": "AI创作赛",
+   "tags": [
+    "综合创作",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "双赛道总奖金HK$110,000；每赛道金奖HK$20,000，奖金按获奖作品或团队发放",
+   "start": null,
+   "deadline": "2027-03-31",
+   "end": null,
+   "description": "2027全球高校AIGC创作大赛以“历史建筑”为主题，面向全球高校在读学生，个人或2—5人团队免费参赛，设海报、影片两条赛道，总奖金11万港元。优先报名至2026年12月31日，作品最终提交截止为2027年3月31日23:59:59（Asia/Shanghai）。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/aigcasia-world-university-aigc-2027"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-715",
+   "name": "可灵AI Kling 4.5 Preview 动作大片创作赛",
+   "organizer": "可灵AI",
+   "official_url": "https://klingai.com/app/activity-zone/brand-activity?id=961114415074906138",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC",
+    "AIBetas"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "金奖1万美元及20万灵感值，银奖每位5000美元及10万灵感值，铜奖每位2万灵感值",
+   "start": null,
+   "deadline": "2026-12-28",
+   "end": null,
+   "description": "可灵AI面向全球AI视频创作者征集以动作场面为核心的原创短片，个人或团队均可参赛。作品须主要使用 Kling 4.5 Preview 生成，时长至少45秒。金奖奖励1万美元及20万灵感值，征集截至2026年12月28日。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/kling-45-action-2026"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "updated": "2026-12-20",
+ "source": "mlh",
+ "count": 24,
+ "competitions": [
+  {
+   "id": "mlh-2027-uottahack-ca",
+   "name": "uOttaHack 9",
+   "organizer": "MLH 认证",
+   "official_url": "https://2027.uottahack.ca/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Ottawa, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-boilermake-org",
+   "name": "Boilermake XIV",
+   "organizer": "MLH 认证",
+   "official_url": "https://boilermake.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "West Lafayette, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-22",
+   "deadline": null,
+   "end": "2027-01-24",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-cruzhacks-com",
+   "name": "Cruzhacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://cruzhacks.com",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Santa Cruz, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-datahacks-ds3ucsd-com",
+   "name": "DataHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://datahacks.ds3ucsd.com",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "La Jolla, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-16",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-defy-daocommunity-in",
+   "name": "DeFy&#x27;27",
+   "organizer": "MLH 认证",
+   "official_url": "https://defy.daocommunity.in",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Chennai, IN",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": null,
+   "end": "2027-01-10",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-ellehacks-com",
+   "name": "ElleHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://ellehacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "North York, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-29",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-hackbi-org",
+   "name": "HackBI X",
+   "organizer": "MLH 认证",
+   "official_url": "https://hackbi.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Alexandria, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-16",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-hackcanada-org",
+   "name": "Hack Canada 2027",
+   "organizer": "MLH 认证",
+   "official_url": "https://hackcanada.org",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Toronto, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-08",
+   "deadline": null,
+   "end": "2027-01-10",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-itstechnova-org",
+   "name": "TechNova",
+   "organizer": "MLH 认证",
+   "official_url": "https://itstechnova.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Waterloo, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-22",
+   "deadline": null,
+   "end": "2027-01-24",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-makeathon9-mlsctiet-com",
+   "name": "Makeathon 9.0",
+   "organizer": "MLH 认证",
+   "official_url": "https://makeathon9.mlsctiet.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Patiala, IN",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-mchacks-ca",
+   "name": "McHacks 14",
+   "organizer": "MLH 认证",
+   "official_url": "https://mchacks.ca/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Montreal, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-16",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-nwhacks-io",
+   "name": "nwHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://nwhacks.io/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Vancouver, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-16",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-polyhacks-io",
+   "name": "PolyHacks 2027",
+   "organizer": "MLH 认证",
+   "official_url": "https://polyhacks.io",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Montreal, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-qhacks-io",
+   "name": "QHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://qhacks.io",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Kingston, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-29",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-rosehackucr-com",
+   "name": "RoseHack",
+   "organizer": "MLH 认证",
+   "official_url": "https://rosehackucr.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Riverside, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-sbhacks-com",
+   "name": "SB Hacks XIII",
+   "organizer": "MLH 认证",
+   "official_url": "https://sbhacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Isla Vista, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": null,
+   "end": "2027-01-10",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-techacks-tech",
+   "name": "Techacks 5.0",
+   "organizer": "MLH 认证",
+   "official_url": "https://techacks.tech",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Rajpura, IN",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": null,
+   "end": "2027-01-16",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-th27-tamuhack-org",
+   "name": "TAMUhack 2027",
+   "organizer": "MLH 认证",
+   "official_url": "https://th27.tamuhack.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "College Station, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-uofthacks-com",
+   "name": "UofTHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://uofthacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Toronto, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-deltahacks-com",
+   "name": "DeltaHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.deltahacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Hamilton, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": null,
+   "end": "2027-01-10",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-hackhive-ca",
+   "name": "HackHive",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.hackhive.ca/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Oshawa, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-29",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-hoyahacks-com",
+   "name": "Hoya Hacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.hoyahacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Washington, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-22",
+   "deadline": null,
+   "end": "2027-01-24",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-qwerhacks-com",
+   "name": "QWER Hacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.qwerhacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "Los Angeles, US",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-16",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-shehacks-ca",
+   "name": "SheHacks+ 11",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.shehacks.ca/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "黑客松"
+   ],
+   "city": "London, CA",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-08",
+   "deadline": null,
+   "end": "2027-01-10",
+   "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.mlh.com/seasons/2027/events"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "updated": "2026-12-20",
+ "source": "aistudio",
+ "count": 2,
+ "competitions": [
+  {
+   "id": "aistudio-1407",
+   "name": "野生动物目标检测挑战赛",
+   "organizer": "百度飞桨 AI Studio",
+   "official_url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
+   "type": "数据算法赛",
+   "tags": [
+    "飞桨 AI Studio",
+    "CV",
+    "目标检测"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "神秘礼品",
+   "start": "2025-10-14",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "signup": "open",
+   "participants": 429,
+   "description": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。",
+   "sources": [
+    {
+     "name": "百度 AI Studio",
+     "url": "https://aistudio.baidu.com/competition"
+    }
+   ]
+  },
+  {
+   "id": "aistudio-550",
+   "name": "千言数据集：对话共指消解评测",
+   "organizer": "百度飞桨 AI Studio",
+   "official_url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
+   "type": "AI大模型赛",
+   "tags": [
+    "飞桨 AI Studio",
+    "对话共指消解"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "千言定制大礼包",
+   "start": "2022-10-13",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "signup": "open",
+   "participants": 215,
+   "description": "本评测重要关注任务型对话系统中的对话共指消解，即预测对话中所有提及同一槽值的指代。",
+   "sources": [
+    {
+     "name": "百度 AI Studio",
+     "url": "https://aistudio.baidu.com/competition"
+    }
+   ]
+  }
+ ]
+}

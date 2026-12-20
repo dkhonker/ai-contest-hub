@@ -1,0 +1,559 @@
+{
+ "updated": "2026-12-20",
+ "source": "competehub",
+ "count": 22,
+ "competitions": [
+  {
+   "id": "ch-baidu778",
+   "name": "基于文心CV大模型的智慧城市视觉多任务识别",
+   "organizer": "百度AI STUDIO",
+   "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/778/0/introduction",
+   "type": "AI大模型赛",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "DevOps"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2023-02-16",
+   "deadline": null,
+   "end": "2030-12-31",
+   "signup": "open",
+   "description": "",
+   "detail": "$19",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/baidu778"
+    }
+   ]
+  },
+  {
+   "id": "ch-baidu782",
+   "name": "飞桨学习赛：能源AI挑战赛——异常检测赛",
+   "organizer": "百度AI STUDIO",
+   "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/782/0/introduction",
+   "type": "AI大模型赛",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "区块链"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2023-02-17",
+   "deadline": null,
+   "end": "2030-12-31",
+   "signup": "open",
+   "description": "",
+   "detail": "# 学习赛简介\n\n🚀 飞桨（PaddlePaddle）学习赛由百度飞桨于2019年发起，面向全球AI开发者。赛题范围广，涵盖多个领域，旨在通过长期发布的经典比赛项目，为开发者提供学习锻炼机会，助力大家在飞桨大赛中获得骄人成绩。\n\n## 赛题背景\n\n🌍 汽车产业正在经历巨大变革，新能源汽车市场规模持续扩大，电池安全问题日益引发重视。电池异常检测面临着汽车数据质量差、检出率低、误报率高、大量无效报警无法直接自动化运维等问题。\n\n## 比赛任务\n\n💡 本次赛题任务为“挑选出异常的电池数据”，选手在训练集对数据进行分析，选取特征，训练并优化模型等，最终需要检出测试集中的异常充电数据，保证较高的检出和较低的误报，评分会使用综合指标AUC。\n\n## 评测指标\n\n📈 评价指标：AUC（area under curve），用于分类任务，取值范围在0.5和1之间。AUC越接近1.0，检测方法真实性越高；等于0.5时，则真实性最低，无应用价值。\n\n## 参赛方式\n\n👨‍💻 参赛对象：本次比赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等学校、科研机构、企业单位、初创团队等人员均可报名参赛。\n\n## 参赛要求\n\n✅ 参赛选手报名必须保证提供的个人信息真实、准确、有效。\n\n✅ 本次比赛要求选手使用飞桨 PaddlePaddle 2.0 及以上版本生成端到端深度学习模型。\n\n✅ 参赛队伍命名中不可出现“飞桨官方”、“Paddle官方”、“官方baseline”等字样。\n\n## 时间安排\n\n（未提供时间安排信息）\n\n## 奖金\n\n（未提供奖金信息）\n\n## 重要细节\n\n📚 百度飞桨学习赛不收取任何报名费用。\n\n🤝 百度在法律法规许可范围内对本比赛规程享有解释权。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/baidu782"
+    }
+   ]
+  },
+  {
+   "id": "ch-baidu797",
+   "name": "飞桨学习赛：英雄联盟大师预测",
+   "organizer": "百度AI STUDIO",
+   "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/797/0/introduction",
+   "type": "数据算法赛",
+   "tags": [
+    "机器学习/AI",
+    "游戏",
+    "计算机视觉"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2023-02-17",
+   "deadline": null,
+   "end": "2030-12-31",
+   "signup": "open",
+   "description": "",
+   "detail": "$19",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/baidu797"
+    }
+   ]
+  },
+  {
+   "id": "ch-baidu803",
+   "name": "飞桨学习赛：个贷违约预测",
+   "organizer": "百度AI STUDIO",
+   "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/803/0/introduction",
+   "type": "数据算法赛",
+   "tags": [
+    "机器学习/AI",
+    "金融科技",
+    "区块链"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2023-02-17",
+   "deadline": null,
+   "end": "2030-12-31",
+   "signup": "open",
+   "description": "",
+   "detail": "# 飞桨学习赛简介\n\n🚀 飞桨（PaddlePaddle）是中国首个开源开放、技术领先、功能完备的产业级深度学习平台，由百度多年深度学习技术研究和业务应用积累而成。飞桨学习赛由百度飞桨于2019年发起，旨在为全球AI开发者提供学习锻炼机会，助力大家在飞桨大赛中获得优异成绩。\n\n## 赛程赛制\n\n🎯 飞桨学习赛面向全社会公开报名，无初赛、复赛，每月评比一次。每月竞赛周期为当月1日至最后1日，选手每天最多可提交5次作品，系统自动选取最高成绩作为榜单记录。\n\n## 参赛方式\n\n🤝 本次比赛面向全社会开放，不限年龄、身份、国籍，个人、高校、科研机构、企业单位、初创团队等均可报名参赛。\n\n## 参赛要求\n\n✅ 参赛选手需使用飞桨PaddlePaddle 2.0及以上版本生成端到端深度学习模型，所有参赛选手可无限使用AI Studio平台提供的训练资源。\n\n## 数据集介绍\n\n📚 训练数据包括个人贷款违约记录数据（train_public.csv）和网络信用贷产品违约记录数据（train_internet_public.csv），测试数据为test_public.csv。\n\n## 评价指标\n\n📈 本次挑战以AUC作为衡量标准，AUC值越大，预测越准确。\n\n## 其他\n\n🛠️ 百度飞桨学习赛不收取任何报名费用，百度在法律法规许可范围内对本比赛规程享有解释权。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/baidu803"
+    }
+   ]
+  },
+  {
+   "id": "ch-devpost31572",
+   "name": "代码精神2026：以情境构建，自信交付。",
+   "organizer": "ATLASSIAN",
+   "official_url": "https://codegeist2026.devpost.com/",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥864,000",
+   "start": "2026-10-27",
+   "deadline": null,
+   "end": "2026-12-22",
+   "signup": "open",
+   "description": "",
+   "detail": "暂无内容",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devpost31572"
+    }
+   ]
+  },
+  {
+   "id": "ch-hackculture_hackathons_adaptive_intelligence_challenge",
+   "name": "自适应智能挑战",
+   "organizer": "ADAPTION、HACKCULTURE",
+   "official_url": "https://hackculture.io/hackathons/adaptive-intelligence-challenge",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "线上",
+   "prize": "¥26,000",
+   "start": "2026-11-19",
+   "deadline": null,
+   "end": "2026-12-21",
+   "signup": "open",
+   "description": "",
+   "detail": "# 自适应智能挑战\n\n## 比赛简介\n🚀 **自适应智能挑战** 是由 Adaption 公司举办的全球黑客马拉松，旨在鼓励构建者、研究人员、工程师和领域专家通过 Adaption 的自适应智能系统构建自定义模型。该挑战的目标是设定新的最先进基准，并公开发布权重。\n\n**背景**：今天的 AI 系统通常昂贵、静态且难以改变。Adaption 致力于构建一个全栈平台，用于自定义模型训练、数据优化和推理时的持续学习。\n\n**目的**：通过这个挑战，Adaption 希望激发参与者创新，构建能够适应特定用例的自定义模型。\n\n**主要内容**：\n- **构建自定义模型**：从数据到发布，使用 Adaption 的自适应智能系统从头开始构建。\n- **数据准备**：使用自适应数据将原始文档转换为训练数据，并支持多语言数据集。\n- **模型定制**：使用 AutoScientist 定义结果，并优化训练数据和配方。\n- **分析和可视化**：使用可视化工具深入挖掘数据，识别模式。\n- **发布**：将开放权重发布到 Hugging Face 和 Kaggle。\n\n## 时间安排\n📅 **注册**：2026年11月19日 - 2026年12月21日\n📅 **构建 & 最终提交**：2026年12月10日至17日\n📅 **评估与评审**：2026年12月18日至19日\n📅 **公布前10名表现者**：2026年12月19日\n📅 **公布获胜者**：2026年12月20日至21日\n\n## 奖金\n💳 **总奖金**：₹ 3,00,000（现金和积分）\n\n## 要求\n✅ **个人参与**：每个参与者单独注册和提交。\n✅ **注册**：在 HackCulture 平台上注册，并在 Adaption 上创建账户。\n✅ **提交**：提交想法描述、Kaggle 和 Hugging Face 链接、项目存储库等。\n\n## 重要细节\n- **主题**：构建并发布您的模型。\n- **合作伙伴**：Adaption 和 HackCulture。\n- **资格**：全球开放，面向在职专业人士。\n- **规则**：包括资格与注册、原创作品、提交指南、评审标准、行为准则、技术要求、验证与取消资格、主办方权利等。\n- **支持**：HackCulture 团队提供支持。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_adaptive_intelligence_challenge"
+    }
+   ]
+  },
+  {
+   "id": "ch-hackculture_hackathons_tech4bharat_gavs_hackathon",
+   "name": "GAVS黑客马拉松",
+   "organizer": "AN INITIATIVE OF KARNATAKA ARYA VYSYA MAHASABHA、HACKCULTURE",
+   "official_url": "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "社会公益",
+    "区块链"
+   ],
+   "city": "班加罗尔宫殿，2026年12月27日",
+   "prize": "¥130,100",
+   "start": "2026-10-12",
+   "deadline": null,
+   "end": "2026-12-27",
+   "signup": "open",
+   "description": "",
+   "detail": "# GAVS Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Tech4Bharat GAVS Hackathon** 是一个由卡纳塔克邦阿约维萨马哈萨巴哈倡议举办的技术黑客马拉松，旨在为印度农村社区、企业家和小企业面临的现实挑战构建解决方案。该活动是2026年全球加速器愿景峰会（GAVS）的一部分，汇集了学生团队，利用代理人工智能和适用人工智能系统开发实用、可扩展的解决方案。\n\n**背景**： \n- 活动由卡纳塔克邦阿约维萨马哈萨巴哈倡议，旨在解决印度农村社区和小企业面临的挑战。\n- 全球加速器愿景峰会（GAVS）旨在促进创业、领导力和包容性增长。\n\n**目的**：\n- 鼓励学生创新者开发实用和可扩展的技术解决方案。\n- 解决印度农村社区和小企业面临的现实挑战。\n\n**主要内容**：\n- 围绕农村商业、农业、金融、就业、住房和物流等领域的问题构建解决方案。\n- 解决方案需适用于低学历、有限连接和低成本手机的人群。\n- 活动将在班加罗尔宫殿举行，决赛将在2026年12月27日进行。\n\n## 2. 时间安排\n📅 **注册和团队组建**： 2026年10月12日 - 2026年11月10日\n📅 **灵感提交**： 2026年10月12日 - 2026年11月15日\n📅 **原型开发**： 2026年11月23日 - 2026年12月15日\n📅 **决赛和展示**： 2026年12月27日\n\n## 3. 奖金\n💳 **奖金池**： 总计150万卢比\n- 冠军：30万卢比\n- 一等奖：10万卢比\n- 二等奖：5万卢比\n\n## 4. 要求\n✅ **团队要求**： 1-4名成员\n✅ **参与者要求**： 来自印度的STEM学生\n✅ **技术要求**： 使用代理人工智能或适用人工智能系统开发解决方案\n\n## 5. 重要细节\n- **地点**： 班加罗尔宫殿\n- **合作伙伴**： GAVS、Karnataka Arya Vysya Mahasabha、RV College of Engineering、JanAI、Lyzr、HackCulture\n- **联系方式**： tech4bharath@rvce.edu.in、support@hackculture.in",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_tech4bharat_gavs_hackathon"
+    }
+   ]
+  },
+  {
+   "id": "ch-innocentive8357837bcac442cb9d54c82c8545694b",
+   "name": "InoCrowd挑战——提升中高压电缆联合敷设",
+   "organizer": null,
+   "official_url": "https://challenge-center.community.innocentive.com/challenge/8357837bcac442cb9d54c82c8545694b",
+   "type": "数据算法赛",
+   "tags": [
+    "工程开发",
+    "机器学习/AI"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-14",
+   "deadline": null,
+   "end": "2027-02-28",
+   "signup": "open",
+   "description": "",
+   "detail": "# 比赛内容概括\n\n## 1. 比赛简介\n🚀 **背景**：EDP，欧洲领先的能源公司之一，在葡萄牙、西班牙和巴西管理超过39万公里的电力网络。地下电网占当前网络的20%以上，重点在于增长，包括密集城市地区和作为应对极端天气事件的弹性措施。\n\n🎯 **目的**：寻找自动化和工业化中高压地下电力电缆接头安装的解决方案，以减少对高度专业化的手工劳动的依赖，提高安装质量和效率。\n\n**主要内容**：\n- **挑战**：EDP寻求创新解决方案，以自动化、简化和工业化中高压地下电力电缆接头的准备和执行。\n- **关键操作**：识别和测量电缆层、移除外护套、准备和完成绝缘表面、切割、清洁和准备导体、电气连接、安装电场控制系统、重建绝缘、密封、验证和记录最终质量。\n- **环境条件**：在沟渠、人孔、技术画廊和其他封闭空间中进行，在困难的环境条件下，在有限的停机窗口内。\n- **评估标准**：电气、机械和尺寸质量、安全性和人体工程学、安装性能。\n\n## 2. 时间安排\n📅 **截止日期**：2027年2月28日晚上10:59（伦敦/里斯本时间）。\n\n## 3. 奖金\n💳 **奖金信息**：未提供。\n\n## 4. 要求\n📚 **解决方案要求**：\n- 技术成熟度水平（TRL）6-9。\n- 提供详细的技术描述、自动化或简化的工艺阶段、适用电压范围、兼容的电缆类型、材料和横截面积等。\n\n## 5. 重要细节\n⚙️ **重要细节**：\n- 概念验证应与EDP团队和/或承包商合作执行。\n- 提交的提案必须用英语书写。\n- 每位申请人应提供解决方案的技术描述、适用电压范围、兼容的电缆类型、材料和横截面积等。\n- 了解更多关于解决方案要求和排除标准，请访问InoCrowd挑战页面。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/innocentive8357837bcac442cb9d54c82c8545694b"
+    }
+   ]
+  },
+  {
+   "id": "ch-luma5bc01b356f7279d9752fe82be8f8ba8f",
+   "name": "被YC拒绝？好。赢得Hackyard House座位",
+   "organizer": "HACKYARD",
+   "official_url": "https://luma.com/m991q792",
+   "type": "AI大模型赛",
+   "tags": [
+    "机器学习/AI"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-16",
+   "deadline": null,
+   "end": "2026-12-27",
+   "signup": "open",
+   "description": "",
+   "detail": "# 比赛简介\n\n🚀 **Hackyard Hackathon** 是一个专为印度创始人举办的黑客马拉松活动，旨在为那些致力于构建全球人工智能和深度技术公司的创始人提供一个展示自己才华的平台。该活动由Hackyard主办，旨在鼓励创新思维，推动技术发展。\n\n**背景**：随着全球科技行业的快速发展，人工智能和深度技术成为了热门领域。Hackyard Hackathon希望通过这个活动，激发印度创始人的创新潜力，推动他们在全球科技舞台上崭露头角。\n\n**目的**：\n- 鼓励印度创始人探索人工智能和深度技术领域。\n- 为参与者提供一个展示自己才华和项目的平台。\n- 促进全球科技交流与合作。\n\n**主要内容**：\n- 参与者将有机会开发基于人工智能和深度技术的创新项目。\n- 活动将提供丰富的资源和支持，包括技术指导、导师辅导和资金支持。\n- 最终，优秀项目将有机会在Hackyard Demo Day上进行展示，并赢得Hackyard House座位和福利。\n\n# 要求\n\n✅ 参赛者需为印度创始人，致力于构建全球人工智能和深度技术公司。\n✅ 参赛者需在申请截止日期前提交项目提案。\n✅ 参赛者需参加Hackathon活动，并完成项目开发。\n\n# 重要细节\n\n- **申请截止**：12月27日\n- **报名费**：₹30K\n- **奖金**：获奖者将获得Hackyard House座位、Demo Day展示机会和福利。\n- **更多详情**：请访问 [hackyard.org/events](https://hackyard.org/events) 了解更多信息。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/luma5bc01b356f7279d9752fe82be8f8ba8f"
+    }
+   ]
+  },
+  {
+   "id": "ch-luma64e36bd8071c38c5ebb367b995970710",
+   "name": "暗工厂黑客马拉松与BAND",
+   "organizer": "STARFIELD LABS",
+   "official_url": "https://luma.com/4fw5le2e",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "DevOps"
+   ],
+   "city": "线上",
+   "prize": "¥25,200",
+   "start": "2026-12-14",
+   "deadline": null,
+   "end": "2026-12-21",
+   "signup": "open",
+   "description": "",
+   "detail": "$19",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/luma64e36bd8071c38c5ebb367b995970710"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-0A5NEDC6uU24lao",
+   "name": "任务控制黑客马拉松",
+   "organizer": "SPACEFAST、AUTOMATTIC EVENTS、NATALIE ROSTON",
+   "official_url": "https://luma.com/z93jj7oa",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "新手友好",
+    "开放式"
+   ],
+   "city": "旧金山，加州",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": null,
+   "end": "2027-01-10",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Mission Control Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：Mission Control Hackathon 是一场由 Automattic Events 主办，与 Spacefast、Linq 和 Anthropic 合作的大型黑客马拉松活动。该活动旨在提供一个平台，让参与者从零开始，在一天内将一个想法转化为可分享的网站或应用。\n\n🌍 **背景**：随着人工智能技术的飞速发展，越来越多的创新项目涌现。Mission Control Hackathon 正是为了鼓励创新，激发开发者们的潜能，共同探索人工智能的无限可能。\n\n🎯 **目的**：通过这次黑客马拉松，主办方希望参与者能够：\n\n- **提升技能**：在短时间内学习并应用新的技术和工具。\n- **团队合作**：与来自不同背景的开发者合作，共同解决问题。\n- **展示成果**：将创意转化为实际可用的项目。\n\n## 2. 时间安排\n📅 **日期**：2027年1月9日（星期六）\n🕒 **时间**：上午10点至下午5点（PT）\n\n## 3. 奖金\n💳 **奖金信息**：本次活动不提供现金奖金，但参与者将有机会获得以下奖励：\n\n- **Claude代币**：由 Anthropic 提供。\n- **周边产品**：来自 Spacefast、Linq 和 Anthropic。\n- **指导**：遇到困难时提供专业指导。\n- **展示机会**：在活动结束时展示所建项目。\n\n## 4. 要求\n📚 **参与者要求**：\n\n- **无需编程经验**：无论是否具备编程背景，均可参与。\n- **笔记本电脑**：参与者需自备笔记本电脑。\n- **想法**：可自带想法，或现场寻找合作伙伴共同构思。\n\n## 5. 重要细节\n🤝 **合作机构**：Spacefast、Linq 和 Anthropic\n⚙️ **活动地点**：Automattic SF办公室，旧金山（批准后共享具体地址）\n👨‍💻 **远程参与**：无法前往旧金山？Discord 将提供远程通道，可在任何地方与我们同步构建。\n🛠️ **所需物品**：笔记本电脑和想法（可选）",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-0A5NEDC6uU24lao"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-6JqxxX7a4KjRUAf",
+   "name": "每月黑客松：AI代理黑客松系列",
+   "organizer": "TECHEQUITY AI - SILICON VALLEY、TECHEQUITY AI、SHEENA TU、MAHAN SOLTANZADEH、DAVE NIELSEN、SILICON VALLEY AI HUB",
+   "official_url": "https://luma.com/equitech-hackathon-01-12-27",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "135宪法大道，门洛帕克，加州，94025，美国",
+   "prize": null,
+   "start": "2027-01-12",
+   "deadline": null,
+   "end": "2027-01-13",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "$14",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-6JqxxX7a4KjRUAf"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-DNjFqSlp7i7fMUH",
+   "name": "人工智能安全与加密破解",
+   "organizer": "CAPGEMINI APPLIED INNOVATION EXCHANGE、SAN FRANCISCO、SOHEIL SARMADI、TOKENS&、JACOPO PIAZZA、EMAN ALEEM",
+   "official_url": "https://luma.com/securityhack",
+   "type": "黑客松",
+   "tags": [
+    "网络安全",
+    "机器学习/AI",
+    "区块链"
+   ],
+   "city": "旧金山，加州",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": null,
+   "end": "2027-01-16",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# AI Security & Encryption Hack 比赛内容概括\n\n## 1. 比赛简介\n🚀 **AI Security & Encryption Hack** 是一场专注于人工智能和加密技术的黑客马拉松，旨在探索和解决数字安全领域的挑战。比赛由 Capgemini Applied Innovation Exchange 主办，于 2027 年 1 月 15 日在旧金山举行。\n\n该比赛背景是随着人工智能技术的快速发展，数字安全领域面临着新的挑战。密码学突破推动行业重新思考加密标准，加速采用后量子安全。然而，更强的加密只是挑战之一。随着 AI 越来越自主，我们需要更好的方式来保护敏感数据、建立数字信任和确保代理交互的系统安全。\n\n**比赛目的**：\n- 探索 AI 在安全领域的应用。\n- 鼓励创新，解决数字安全领域的挑战。\n- 促进 AI 和加密技术领域的交流与合作。\n\n**主要内容**：\n- **AI 安全**：开发安全代理、漏洞检测和威胁预防系统。\n- **密码学与后量子安全**：研究更强的加密技术和安全的通信方式。\n- **代理安全和身份**：实现代理认证、权限和安全的交互。\n- **隐私和数据保护**：开发私有 AI 应用和敏感数据保护方案。\n\n## 2. 时间安排\n📅 2027年1月15日星期五\n- 9:00 AM - 开门 + 开场致辞\n- 11:00 AM - 开幕式 & 黑客马拉松\n- 1:30 PM - 午餐\n- 4:30 PM - 项目提交\n- 5:00 PM - 决赛演示 + 评判\n- 7:00 PM - 结束\n\n## 3. 要求\n🤝 参赛者需以 2-4 人团队形式参加，单独参赛者可在活动前在 Discord 寻找队友。参与者必须年满 18 岁。\n\n## 4. 重要细节\n- **评委**：[Raj Lad](https://www.linkedin.com/?utm_source=luma) - Infinite 联合创始人/CTO (YC W25)\n- **地点**：请注册以查看此活动的具体地点。\n- **报名**：需要审核，欢迎注册参加。\n- **注意事项**：本活动在 SF 完全现场。名额有限。所有参会者必须申请并获得批准。未经批准或待批准的申请人将不会在门口被允许进入。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-DNjFqSlp7i7fMUH"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-E7jy1KFGDI23ObH",
+   "name": "ShipIt 2027 — 构建与发射黑客松",
+   "organizer": "PERSONAL、SEIYA NAKAMURA",
+   "official_url": "https://luma.com/kw7wsqax",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "开放式",
+    "新手友好"
+   ],
+   "city": "加州伯克利",
+   "prize": null,
+   "start": "2027-01-10",
+   "deadline": null,
+   "end": "2027-01-15",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# ShipIt 2027 — Build & Launch Hackathon\n\n## 比赛简介\n🚀 **ShipIt 2027 — Build & Launch Hackathon** 是一场由Seiya Nakamura主办的创新挑战赛，旨在鼓励开发者、设计师和创业者在短时间内创造出具有实际应用价值的创新项目。比赛背景源于对技术创新和创业精神的推崇，目的是激发参赛者的创造力和团队协作能力，推动科技领域的创新与发展。\n\n比赛的主要内容涵盖以下几个方面：\n- **项目开发**：参赛者需要在规定时间内开发一个具有创新性的项目。\n- **团队协作**：鼓励个人或团队形式参赛，强调团队合作的重要性。\n- **实际应用**：项目需具有实际应用价值，能够解决现实问题或提供新的解决方案。\n- **展示与评审**：比赛结束后，参赛者需向评审团展示他们的项目，并接受评审。\n\n## 时间安排\n📅 **比赛时间**：1月10日星期日 0:00 - 1月15日 0:00\n📍 **地点**：Berkeley, CA\n\n## 要求\n✅ **参赛资格**：报名需审核，确保参赛者具备一定的技术背景和创新能力。\n✅ **参赛形式**：个人或团队形式参赛，团队人数不限。\n✅ **项目要求**：项目需具有创新性、实际应用价值，且在规定时间内完成。\n\n## 重要细节\n- **评审标准**：评审团将根据项目的创新性、技术实现、实际应用价值等方面进行评分。\n- **奖项设置**：比赛将设置多个奖项，包括最佳创新奖、最佳技术实现奖、最佳团队奖等。\n- **后续支持**：获奖项目将获得一定的资金支持和资源对接，助力项目进一步发展。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-E7jy1KFGDI23ObH"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-Lx5sFsxC7cBSG3i",
+   "name": "自由度：具身AI建造者之夜 @ 使命机器人",
+   "organizer": "MISSION ROBOTICS、MATTIE FAIRCHILD",
+   "official_url": "https://luma.com/mission-915y",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "机器人",
+    "计算机视觉"
+   ],
+   "city": "旧金山，加州",
+   "prize": null,
+   "start": "2026-12-22",
+   "deadline": null,
+   "end": "2026-12-22",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics\n\n## 1. 比赛简介\n🚀 **Degrees of Freedom** 是每月第二个周一举办的 Embodied AI 社区建造者之夜活动。该活动旨在为对实体人工智能（Embodied AI）感兴趣的参与者提供一个互动的平台，共同探讨、构建和展示他们的项目。活动背景是实体人工智能领域的快速发展，以及社区成员对这一领域的热情和参与度。活动目的是促进参与者之间的知识分享、技能提升和项目合作，共同推动实体人工智能技术的发展。\n\n活动主要内容包括：\n- **项目展示**：参与者可以展示他们在厨房桌上制作的夹爪、运行良好的模拟或笔记本电脑上训练的政策等。\n- **互动交流**：活动期间，参与者可以互相介绍、交流心得，共同解决问题。\n- **技能提升**：通过与其他参与者的互动，参与者可以学习到新的技能和知识。\n- **合作机会**：活动为参与者提供了合作的机会，共同推进项目的发展。\n\n## 2. 时间安排\n📅 12月21日星期一，下午6-9点\n\n## 4. 要求\n✅ 参与者需具备一定的实体人工智能知识或兴趣。\n✅ 参与者需准备好自己的项目或问题，以便与其他参与者交流。\n\n## 5. 重要细节\n- **地点**：请注册以查看此活动的具体地点。\n- **免费参加**：活动免费，无需报名费。\n- **主办人**：Mattie Fairchild\n- **参与人数**：72人\n- **联系方式**：[联系主办人](https://luma.com/user/scav)",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-Lx5sFsxC7cBSG3i"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-dFyp5Ua9355VoAR",
+   "name": "2027 DVC破解",
+   "organizer": "PERSONAL、PRESTON S",
+   "official_url": "https://luma.com/010cwf0h",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "新手友好",
+    "计算机视觉"
+   ],
+   "city": "迪拜谷学院，321 高尔夫俱乐部路，皮茨堡，加州 94523，美国",
+   "prize": "¥14,400",
+   "start": "2027-03-06",
+   "deadline": null,
+   "end": "2027-03-07",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# DVC Hacks 2027 比赛内容概括\n\n## 1. 比赛简介\n🚀 **DVC Hacks 2027** 是一场由 Diablo Valley College 主办，旨在激发学生创新思维和编程技能的年度黑客马拉松活动。该比赛背景是鼓励学生跨学科合作，解决实际问题，并展示他们的技术才能。比赛的主要目的是提供一个平台，让学生们能够自由探索技术，开发新的项目，并从经验丰富的导师和行业专家那里学习。\n\n**比赛内容**包括：\n- **编程挑战**：参赛者需要解决一系列编程问题，这些问题的难度从初学者到高级不等。\n- **项目开发**：参赛者可以自由选择项目主题，利用编程、设计、数据分析等技能开发创新项目。\n- **团队协作**：鼓励学生组成团队，共同完成挑战。\n\n## 2. 时间安排\n📅 **日期**：2027年3月6日\n🕒 **时间**：9:00 - 21:00\n\n## 3. 奖金\n💳 **奖金丰厚**：虽然具体奖金数额未明确公布，但比赛承诺提供丰厚的奖品以奖励优秀参赛者。\n\n## 4. 要求\n🤝 **参赛资格**：所有对编程和黑客马拉松感兴趣的学生均可报名参加。\n📚 **技能要求**：参赛者应具备一定的编程基础，熟悉至少一种编程语言。\n\n## 5. 重要细节\n🏥 **地点**：Diablo Valley College\n👨‍💻 **组织者**：DVC女性计算机科学协会等\n🛠️ **规则**：参赛者需遵循MLH行为准则，确保比赛公平、安全。\n🎯 **报名**：免费参加，请通过活动页面进行报名。\n✅ **探索更多**：可通过活动页面了解更多详情和活动信息。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-dFyp5Ua9355VoAR"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-iOKzO5QEKBA1yjI",
+   "name": "每月黑客松：AI代理黑客松系列",
+   "organizer": "TECHEQUITY AI - SILICON VALLEY、TECHEQUITY AI、SHEENA TU、MAHAN SOLTANZADEH、DAVE NIELSEN、SILICON VALLEY AI HUB",
+   "official_url": "https://luma.com/equitech-hackathon-27-0209",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "智能体"
+   ],
+   "city": "135宪法大道，门洛帕克，加利福尼亚州，94025，美国",
+   "prize": null,
+   "start": "2027-02-09",
+   "deadline": null,
+   "end": "2027-02-10",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Monthly Hackathon: AI Agent Hackathon Series\n\n## 1. 比赛简介\nEquitech AI每月Hackathon系列是硅谷AI月度论坛、研讨会和峰会的一部分。该活动旨在结合行业领导者的战略见解和实际案例，以及技术研讨会和现场演示，为参与者提供一个探索和开发人工智能（AI）工具和应用的平台。\n\n**背景**：Equitech AI是一个致力于普及人工智能（AI）知识和应用的非营利组织。他们每月在硅谷举办研讨会、Hackathon和论坛，以及一年一度的峰会。\n\n**目的**：通过Hackathon，Equitech AI旨在促进AI技术的创新和应用，为AI开发者、初创公司创始人、学生和职业转型专业人士提供一个实践和交流的平台。\n\n**主要内容**：\n- **演讲者**：包括社区负责人Dave Nielsen等业界领袖。\n- **活动流程**：包括注册与交流、Hackathon构建时间、现场演示与评审、交流等环节。\n- **参会对象**：AI工具和应用的开发者和工程师、AI产品初创公司创始人、AI实践经验的学生和职业转型专业人士等。\n\n## 2. 时间安排\n- **日期**：2027年2月9日（星期二）\n- **时间**：13:30 - 17:00\n- **地点**：135 Constitution Dr, Menlo Park, CA 94025, USA\n\n## 3. 要求\n- **格式**：现场；动手Hackathon\n- **所需物品**：请携带笔记本电脑参加现场活动\n- **行为准则**：本活动遵循TechEquity Ai社区行为准则，确保所有参与者都能在一个尊重、包容的环境中参与\n\n## 4. 重要细节\n- **报名**：需RSVP（名额有限）\n- **餐饮和座位**：有限零食，餐饮先到先得。午餐不包括在内。\n- **场地**：Snowflake硅谷AI中心（SVAI）\n- **停车**：在135大楼旁边的车库自停\n- **到达指南**：请下载指南[bit.ly/SVAI-Arrival-Guide](https://bit.ly/SVAI-Arrival-Guide?utm_source=luma)",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-iOKzO5QEKBA1yjI"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaevt-ycJOyyLeDCDrmgG",
+   "name": "搜索黑客2.0",
+   "organizer": "TELEM AI EVENTS、TALIYAH HUANG、MOHAN ZHANG、VADIM VOZMITSEL",
+   "official_url": "https://luma.com/telem-prtl",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "旧金山，加州",
+   "prize": "¥10,800",
+   "start": "2027-01-24",
+   "deadline": null,
+   "end": "2027-01-25",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# SearchHack 2.0 比赛内容概括\n\n## 1. 比赛简介\nSearchHack 2.0 是一场由 Telem AI Events 主办的技术挑战赛。该比赛旨在鼓励全球开发者利用人工智能技术，特别是搜索和推荐算法，来创造创新的应用和解决方案。比赛背景是当前互联网搜索和推荐系统在效率和用户体验方面的挑战，目的在于激发创新思维，推动人工智能技术在搜索领域的应用。\n\n**主要内容**:\n- **挑战主题**: 参赛者需要开发一个基于人工智能的搜索或推荐系统，该系统可以解决现实世界中的搜索和推荐问题。\n- **技术要求**: 参赛者可以使用任何编程语言和工具，但必须使用人工智能技术，如机器学习、深度学习等。\n- **提交形式**: 参赛者需提交一个可运行的系统或应用程序，并附上详细的文档说明其设计、实现和测试过程。\n\n## 2. 时间安排\n（此部分内容未提供，故不输出）\n\n## 3. 奖金\n（此部分内容未提供，故不输出）\n\n## 4. 要求\n- **参赛资格**: 全球任何年龄和背景的开发者均可参加。\n- **参赛方式**: 通过 Telem AI Events 的官方网站注册并提交参赛作品。\n- **截止日期**: 参赛作品需在规定时间内提交，具体截止日期未提供。\n\n## 5. 重要细节\n- **技术支持**: Telem AI Events 将提供技术支持，帮助参赛者解决开发过程中遇到的问题。\n- **评审标准**: 评审团将根据创新性、技术实现、用户体验和文档完整性等方面进行评分。\n- **后续活动**: 比赛结束后，优秀作品将有机会在 Telem AI Events 的平台上展示，并可能获得进一步的合作机会。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-ycJOyyLeDCDrmgG"
+    }
+   ]
+  },
+  {
+   "id": "ch-modelscope437",
+   "name": "2026魔搭开发者大会",
+   "organizer": "魔搭社区",
+   "official_url": "https://modelscope.cn/events/437",
+   "type": "AI Agent赛",
+   "tags": [],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-11-20",
+   "deadline": null,
+   "end": "2027-01-09",
+   "signup": "open",
+   "description": "",
+   "detail": "暂无内容",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/modelscope437"
+    }
+   ]
+  },
+  {
+   "id": "ch-urls270ee819c5966f4197a5b6e057343299",
+   "name": "京东杯OPC大学生创新创业大赛",
+   "organizer": "京东（重庆）数字经济产业园",
+   "official_url": "https://mp.weixin.qq.com/s/U7ePdJIv4t9A4A5nMrLA6A",
+   "type": "创意应用赛",
+   "tags": [
+    "教育"
+   ],
+   "city": "重庆·京东（重庆）数字经济产业园",
+   "prize": null,
+   "start": "2026-12-01",
+   "deadline": "2026-12-18",
+   "end": "2026-12-29",
+   "signup": "open",
+   "description": "",
+   "detail": "# 京东杯OPC大学生创新创业大赛项目招募正式启动！\n\n## 1. 比赛简介\n京东（重庆）数字经济产业园联合重庆各大高校举办的“京东杯OPC大学生创新创业大赛”旨在激发大学生创新创业活力，推动校地企协同育人、协同创新，促进优质大学生创业项目在渝落地发展。大赛以“开放·共创·落地”为主题，聚焦大学生创新创业项目展示、评比与孵化对接。\n\n## 2. 时间安排\n- 12月1日：大赛启动\n- 12月1日-12月20日：项目征集\n- 12月21日-12月24日：资格审查与筛选\n- 12月25日-12月28日：赛前准备\n- 12月29日：决赛路演\n\n## 3. 奖金\n- 一等奖1名 2000元\n- 二等奖1名 1500元\n- 三等奖1名 1000元\n- 优秀奖7名各 500元（奖金以京东E卡的形式发放）\n\n## 4. 要求\n- 重庆高校在校大学生，以及毕业五年内的创业团队，个人、团队形式均可。\n- 每队限报1个项目，团队人数原则上不超过5人。\n- 项目应具备创新性、商业可行性和可落地性，有意向落地重庆或入驻园区的团队优先。\n\n## 5. 重要细节\n- 初选项目由合作院校推荐，园区征集约20—30个项目，组委会从中遴选8—10个入围决赛。\n- 决赛采用“现场路演+评委问答”形式，每个项目路演8分钟、评委问答4分钟。\n- 评审重点看四个方面：创新性30%、商业模式与市场前景30%、团队执行力20%、落地可行性20%。\n- 报名材料：报名表、商业计划书PPT。\n- 报名截止时间：12月18日。\n- 联系人：孔老师，QQ邮箱：475758941@qq.com，微信号：18580510501（手机同号）。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/urls270ee819c5966f4197a5b6e057343299"
+    }
+   ]
+  },
+  {
+   "id": "ch-urls32a1116f2ac967074e60a54e8ea024a6",
+   "name": "OPC超级个体大赛全国报名开启！",
+   "organizer": "华是学院",
+   "official_url": "https://mp.weixin.qq.com/s/xP6E0AxHMMUinFO3BV9H1Q",
+   "type": "数据算法赛",
+   "tags": [
+    "机器学习/AI",
+    "社会公益",
+    "教育"
+   ],
+   "city": "上海",
+   "prize": null,
+   "start": "2026-12-01",
+   "deadline": null,
+   "end": "2027-01-10",
+   "signup": "open",
+   "description": "",
+   "detail": "# OPC超级个体创新创业大赛\n\n## 1. 比赛简介\n为响应国家“人工智能+”行动和工信部支持一人公司、超级个体发展的部署，落实上海市“十五五”规划打造OPC创新创业生态的要求，华是学院MBA联合多方资源举办OPC超级个体创新创业大赛。该大赛旨在发现、培育和孵化具有原创性、AI实质贡献和发展潜力的创新项目，为参赛者提供全链条支持，包括市场合作、落地培育和持续成长。\n\n## 2. 时间安排\n- **全国报名**：即日起至2027年1月10日\n- **线上初赛**：2027年1月上旬\n- **线下复赛**：2027年1月下旬\n- **60强公示与尽调**：复赛后\n- **总决赛**：2027年\n\n## 3. 奖金\n- **一等奖**：每赛道1名，奖金50,000元\n- **二等奖**：每赛道2名，奖金20,000元\n- **三等奖**：每赛道3名，奖金10,000元\n\n## 4. 要求\n- **参赛范围**：一人公司（OPC）、独立开发者、设计与内容创作者、高校师生、开源贡献者、创新创业团队\n- **团队规模**：以团队名义参赛的，项目核心参赛成员原则上不超过5人；以企业名义参赛的，企业全职人员不超过10人。\n- **项目要求**：项目须具有明确的目标用户、应用场景或产业合作方向，并已形成可运行或可演示的产品原型、内容作品、工具流程、实验成果或可核验的服务案例。\n\n## 5. 重要细节\n- **赛道设置**：AI软件创新与应用服务、AIGC内容创作、AI智能硬件及设计\n- **奖项与权益**：现金奖励、算力支持、Token补贴、创业支持、展示通道、Token普惠支持、市场拓展支持、投资机构对接、品牌传播支持、OPC成长服务\n- **组织架构**：主办单位包括上海市经济和信息化委员会、上海市徐汇区人民政府等，承办单位为上海市中小企业发展服务中心等。\n- **合作伙伴**：上海银行股份有限公司、上海国投赋能、SSCILF、上海科创SHA、上海国投先导、孚腾资本等。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/urls32a1116f2ac967074e60a54e8ea024a6"
+    }
+   ]
+  },
+  {
+   "id": "ch-urls9862decb65174335c40302d0585b0e00",
+   "name": "上海市青年OPC创新创业大赛",
+   "organizer": "上海市青年创业就业基金会",
+   "official_url": "https://mp.weixin.qq.com/s/nfH-tw7cIAAwK37hM45hjw",
+   "type": "AI大模型赛",
+   "tags": [],
+   "city": "上海",
+   "prize": null,
+   "start": "2026-12-01",
+   "deadline": null,
+   "end": "2026-12-20",
+   "signup": "open",
+   "description": "",
+   "detail": "$19",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/urls9862decb65174335c40302d0585b0e00"
+    }
+   ]
+  }
+ ]
+}

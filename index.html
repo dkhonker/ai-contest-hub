@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 赛事雷达 · 国内外 AI 竞赛与黑客松全景聚合</title>
+  <meta name="description" content="每日自动聚合国内外 13 大平台 AI 竞赛、黑客松、大模型赛、AIGC 创作赛与企业挑战赛，支持奖金排序、多维筛选、三视图切换与日历导出。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23191612'/><circle cx='32' cy='32' r='20' fill='none' stroke='%23d9381e' stroke-width='3' opacity='.5'/><circle cx='32' cy='32' r='11' fill='none' stroke='%23d9381e' stroke-width='3'/><circle cx='32' cy='32' r='4' fill='%23d9381e'/><line x1='32' y1='32' x2='48' y2='18' stroke='%23f6f2e9' stroke-width='3' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!-- 顶部报头 -->
+  <header class="masthead">
+    <div class="masthead-rule"></div>
+    <div class="masthead-inner">
+      <div class="masthead-meta">
+        <div class="meta-left">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="today-line"></span>
+          <span class="meta-sep">·</span>
+          <span id="meta-sources-hint">13 大国内外平台每日自动更新</span>
+        </div>
+        <div class="meta-actions">
+          <button id="sources-btn" class="meta-btn" type="button" title="查看数据源状态">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            <span id="sources-btn-label">数据源</span>
+          </button>
+          <button id="theme-btn" class="meta-btn" type="button" title="切换深色/浅色主题" aria-label="切换主题">
+            <span id="theme-icon">🌙</span>
+            <span id="theme-label">深色</span>
+          </button>
+          <a id="repo-link" class="meta-btn" href="https://github.com/nhdzTVlxb/ai-contest-hub" target="_blank" rel="noopener" title="GitHub 仓库">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="masthead-hero">
+        <div class="hero-brand">
+          <h1 class="masthead-title">AI 赛事<em>雷达</em></h1>
+          <p class="masthead-sub">聚合全网国内外 AI 竞赛 · 黑客松 · 企业挑战赛 · 大模型与 AIGC 创作赛</p>
+        </div>
+        <div class="kpi-grid" id="stats"></div>
+      </div>
+    </div>
+    <div class="masthead-rule thin"></div>
+  </header>
+
+  <!-- 粘性筛选工具栏 -->
+  <nav class="toolbar" id="toolbar" aria-label="赛事筛选">
+    <div class="toolbar-inner">
+      <div class="toolbar-row toolbar-primary">
+        <div class="search-wrap">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="q" class="search" placeholder="搜索赛事、主办方、标签、城市…" autocomplete="off">
+          <kbd class="search-kbd">/</kbd>
+          <button type="button" id="search-clear" class="search-clear" hidden aria-label="清除搜索">×</button>
+        </div>
+
+        <div class="quick-toggles">
+          <button type="button" id="prize-toggle" class="pill-toggle">💰 有奖金</button>
+          <button type="button" id="highprize-toggle" class="pill-toggle">🏆 ≥5万高奖</button>
+          <button type="button" id="fav-toggle" class="pill-toggle fav-filter">★ 收藏 <span id="fav-count">0</span></button>
+        </div>
+
+        <div class="toolbar-controls">
+          <select id="source-select" class="select" aria-label="按数据源筛选">
+            <option value="all">全部数据源</option>
+          </select>
+          <select id="sort" class="select" aria-label="排序方式">
+            <option value="deadline">临近截止优先</option>
+            <option value="prize">奖金从高到低</option>
+            <option value="start">最新开赛</option>
+            <option value="name">按名称排序</option>
+          </select>
+          <div class="view-toggle" id="view-toggle" role="tablist" aria-label="切换视图">
+            <button type="button" data-view="cards" class="active" role="tab" aria-selected="true">卡片</button>
+            <button type="button" data-view="table" role="tab" aria-selected="false">表格</button>
+            <button type="button" data-view="calendar" role="tab" aria-selected="false">日历</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar-row toolbar-filters">
+        <div class="filter-cluster">
+          <span class="cluster-label">状态</span>
+          <div class="chip-group" id="status-chips"></div>
+        </div>
+        <div class="filter-cluster">
+          <span class="cluster-label">赛道</span>
+          <div class="chip-group" id="type-chips"></div>
+        </div>
+        <div class="filter-cluster">
+          <span class="cluster-label">地区/形式</span>
+          <div class="chip-group" id="region-chips"></div>
+        </div>
+        <button type="button" id="active-tag" class="chip active tag-chip-active" hidden></button>
+        <button type="button" id="reset-filters" class="reset-btn" hidden>重置筛选</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 主内容区 -->
+  <main class="content">
+    <!-- 重点 / 高额奖池精选 -->
+    <section id="spotlight-section" class="section" hidden>
+      <div class="section-head">
+        <h2 class="section-title"><span class="tick"></span>高额奖池 & 重点推荐</h2>
+        <span class="section-sub">优先展示开放报名中的百万级/高额现金奖池及官方精选赛事</span>
+      </div>
+      <div class="spotlight-grid" id="spotlight-grid"></div>
+    </section>
+
+    <!-- 卡片列表视图 -->
+    <section id="cards-view" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="tick"></span>全部赛事
+          <span class="count" id="list-count"></span>
+        </h2>
+        <span class="section-sub" id="filter-summary"></span>
+      </div>
+      <div class="card-grid" id="card-grid"></div>
+      <div class="load-more-wrap" id="load-more-wrap" hidden>
+        <button type="button" id="load-more-btn" class="btn">加载更多赛事</button>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <div class="empty-icon">◎</div>
+        <p class="empty-title">没有符合当前条件的赛事</p>
+        <p class="empty-sub">可以放宽筛选条件、切换地区或清空搜索词再试试</p>
+        <button type="button" id="empty-reset" class="btn primary">重置所有筛选</button>
+      </div>
+    </section>
+
+    <!-- 紧凑表格视图 -->
+    <section id="table-view" class="section" hidden>
+      <div class="section-head">
+        <h2 class="section-title">
+          <span class="tick"></span>赛事数据表
+          <span class="count" id="table-count"></span>
+        </h2>
+        <span class="section-sub">点击任意行查看赛程详情与官方直达链接</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>状态 / 倒计时</th>
+              <th>赛事名称 & 主办方</th>
+              <th>赛道 / 地区</th>
+              <th>奖金池</th>
+              <th>关键时间</th>
+              <th>来源</th>
+              <th class="col-act">操作</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 月历视图 -->
+    <section id="calendar-view" class="section" hidden>
+      <div class="cal-header">
+        <div class="cal-nav-group">
+          <button type="button" id="cal-prev" class="cal-nav" aria-label="上个月">‹</button>
+          <h2 class="cal-title" id="cal-title"></h2>
+          <button type="button" id="cal-next" class="cal-nav" aria-label="下个月">›</button>
+          <button type="button" id="cal-today" class="btn btn-sm">回到本月</button>
+        </div>
+        <div class="cal-legend">
+          <span class="legend-item"><i class="dot dot-dl"></i>止 报名截止</span>
+          <span class="legend-item"><i class="dot dot-end"></i>终 比赛结束</span>
+          <span class="legend-item"><i class="dot dot-start"></i>始 开赛</span>
+        </div>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-title">AI 赛事雷达 · AI Contest Hub</p>
+        <p>聚合阿里云天池、DataFountain、魔搭社区、百度 AI Studio、腾讯云黑客松、AIBetas、Devpost、ML Contests (Kaggle/Zindi/Codabench)、MLH、Devfolio、Hack2Skill、HackerEarth、AI赛事通等公开数据源。</p>
+        <p class="footer-note">仅作赛事信息聚合与日程参考，报名规则与奖金以各赛事官方页面为准 · 提供原始 JSON 接口 <a href="data/competitions.json" target="_blank" rel="noopener">data/competitions.json</a></p>
+      </div>
+      <div class="footer-right">
+        <p id="updated-line"></p>
+        <p>每日由 GitHub Actions 自动同步 · MIT License</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 赛事详情弹窗 -->
+  <div class="modal-backdrop" id="modal" hidden>
+    <article class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="关闭">×</button>
+      <div class="modal-body" id="modal-body"></div>
+    </article>
+  </div>
+
+  <!-- 数据源状态弹窗 -->
+  <div class="modal-backdrop" id="sources-modal" hidden>
+    <article class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="sources-modal-title">
+      <button type="button" class="modal-close" id="sources-modal-close" aria-label="关闭">×</button>
+      <div class="modal-body">
+        <h3 id="sources-modal-title">数据采集源健康面板</h3>
+        <p class="modal-meta">点击任意数据源可直接筛选该平台的赛事</p>
+        <div class="sources-list" id="sources-list"></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- 单日赛事展开弹窗（日历 +N 场） -->
+  <div class="modal-backdrop" id="day-modal" hidden>
+    <article class="modal modal-sm" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" id="day-modal-close" aria-label="关闭">×</button>
+      <div class="modal-body" id="day-modal-body"></div>
+    </article>
+  </div>
+
+  <button type="button" id="back-top" class="back-top" hidden aria-label="回到顶部">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

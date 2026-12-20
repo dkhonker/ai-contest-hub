@@ -1,0 +1,5021 @@
+{
+  "updated": "2026-12-20",
+  "total": 174,
+  "sources": [
+    {
+      "key": "devpost",
+      "name": "Devpost",
+      "count": 66,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "mlh",
+      "name": "MLH",
+      "count": 24,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "aibetas",
+      "name": "AIBetas",
+      "count": 22,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "competehub",
+      "name": "AI赛事通",
+      "count": 22,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "mlcontests",
+      "name": "ML Contests",
+      "count": 12,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "devfolio",
+      "name": "Devfolio",
+      "count": 7,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "hack2skill",
+      "name": "Hack2Skill",
+      "count": 7,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "tianchi",
+      "name": "阿里云天池",
+      "count": 7,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "modelscope",
+      "name": "魔搭社区",
+      "count": 7,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "hackerearth",
+      "name": "HackerEarth",
+      "count": 5,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "tencent",
+      "name": "腾讯云黑客松",
+      "count": 3,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "aistudio",
+      "name": "百度 AI Studio",
+      "count": 2,
+      "updated": "2026-12-20"
+    },
+    {
+      "key": "datafountain",
+      "name": "DataFountain",
+      "count": 0,
+      "updated": "2026-12-20"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "aibetas-103",
+      "name": "粤港澳大湾区AIGC短剧制作征集大赛",
+      "organizer": "广州妙笔华章文化传媒有限公司、广州广播电视大学",
+      "official_url": "https://docs.qq.com/form/page/DUktrRENKakxsbHBm",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": null,
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "大赛主题 大赛简介 大赛以国家网络视听领域最新政策为指引，立足AI技术与文艺创作的深度融合，聚焦粤港澳大湾区（ […]",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/103"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aibetas-631",
+      "name": "B站AI创造公开赛S2",
+      "organizer": "哔哩哔哩",
+      "official_url": "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html",
+      "type": "创意应用赛",
+      "tags": [
+        "AI应用",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "按公布名额合计220万元税前奖金；一等奖100万元",
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "B站AI创造公开赛S2面向哔哩哔哩全体用户，征集以AI工具为核心创造的可运行、可交互产品及原创展示视频。一等奖税前奖金100万元，活动自2026年10月24日开始持续进行，截止时间将由官方至少提前30个自然日另行公告。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 2200000
+    },
+    {
+      "id": "aibetas-641",
+      "name": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
+      "organizer": "河北广播电视台新闻广播、河北省红十字会",
+      "official_url": "https://mp.weixin.qq.com/s/ATRO2zjd-ScZIJ_NrdBXHQ",
+      "type": "AI创作赛",
+      "tags": [
+        "综合创作",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "大赛设最佳奖项若干名",
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "用AI传递温度，以创意致敬生命。 为弘扬“人道、博爱、奉献”的红十字精神，深入挖掘燕赵大地上的感人故事，河北广 […]",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/641"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aibetas-661",
+      "name": "“用AI讲好潍坊故事”潍坊AIGC创意视频大赛",
+      "organizer": "潍坊市融媒体中心、潍坊银行",
+      "official_url": "https://www.wfcmw.cn/334165/2026/11/45559397.html",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "一等奖1名、二等奖3名、三等奖5名，均含奖金；具体金额及税务口径未公布",
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "潍坊AIGC创意视频大赛面向社会征集30—180秒原创AI视频，个人、团队和单位均可参加，设文脉潍坊、活力潍坊、山海潍坊、温暖潍坊四个创作方向。大赛设一、二、三等奖等多个奖项，奖金金额尚未公布，作品征集截至2026年12月底。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aibetas-669",
+      "name": "腾讯设计Ardot「救救我的AI味儿」改造大赛",
+      "organizer": "腾讯云计算（北京）有限责任公司",
+      "official_url": "https://activity.ardot.tencent.com/ai-flavor/",
+      "type": "AI创作赛",
+      "tags": [
+        "综合创作",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "总计42,000元奖金+100,000 AI积分，最高单项奖金10,000元",
+      "start": null,
+      "deadline": "2026-12-20",
+      "end": null,
+      "description": "活动简介与参赛对象 活动围绕“AI×审美×设计”开展创意改造，欢迎设计师、产品经理、开发者、学生、AI和设计爱 […]",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 100000
+    },
+    {
+      "id": "aibetas-671",
+      "name": "TRAE AI全国大学生创造力大赛",
+      "organizer": "TRAE",
+      "official_url": "https://bytedance.larkoffice.com/share/base/form/shrcn539jr8IZzvnPwMQbMTXYlb",
+      "type": "创意应用赛",
+      "tags": [
+        "AI应用",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "近20万元奖池（含现金与京东卡），个人最高3万元税前比赛奖金",
+      "start": null,
+      "deadline": "2026-12-25",
+      "end": null,
+      "description": "TRAE AI全国大学生创造力大赛面向全日制高校在校生，仅限个人参赛，须使用TRAE从零完成作品。设学习科研、校园生活、社会公益、AI硬件四赛道，近20万元奖池（含现金和京东卡），个人最高3万元税前奖金，2026年12月25日截止。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 200000
+    },
+    {
+      "id": "aibetas-673",
+      "name": "一等奖10万！微博短剧年度AI创作大赛【微博AI片场】重磅启幕",
+      "organizer": "微博",
+      "official_url": "http://t.cn/AXYaeQSu",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "一等奖10万",
+      "start": null,
+      "deadline": "2027-01-10",
+      "end": null,
+      "description": "让每个好故事，都有下一集。11月20日，由微博视频、微博短剧主办的#微博AI片场#AI短剧创作大赛正式启动，面 […]",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/weibo-short-drama-ai-creation-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 100000
+    },
+    {
+      "id": "aibetas-680",
+      "name": "2026镇江首届AIGC视频创作大赛",
+      "organizer": "镇江高新技术产业开发区管委会、镇江市文化广电和旅游局、镇江市人力资源和社会保障局、镇江市总工会、共青团镇江市委员会、镇江市中国电信股份有限公司镇江分公司",
+      "official_url": "https://www.actiontv.cn/event/26fb4cbacba3495b88b8188f98c26f4f",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "最高单项15,000元（税前）＋200,000积分，奖项不重复",
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "“创新视界·心宜镇江”2026镇江首届AIGC视频创作大赛面向个人及团队，征集至少1分钟的原创AI视频，内容不少于60%须通过Action平台创作并公开画布。最高单项15,000元税前现金奖励，投稿截至2026年12月31日23:59（北京时间）。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 15000
+    },
+    {
+      "id": "aibetas-684",
+      "name": "“AI北京”城市公共品牌IP共创大赛",
+      "organizer": "北京国际设计周组委会、北京反侵权假冒联盟",
+      "official_url": "https://aibj.caasa.org.cn/#detail-2357",
+      "type": "AI创作赛",
+      "tags": [
+        "综合创作",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "赛道金奖5万元、银奖1万元、铜奖3500元；专项奖2000元（税前税后未说明）",
+      "start": null,
+      "deadline": "2027-04-15",
+      "end": null,
+      "description": "“AI北京”城市公共品牌IP共创大赛面向机构、个人、市民、青少年与家庭创作者征集北京公共文化IP作品，设设计创意、定向主题两大赛道，涵盖图文、影像、文创方案等形式。赛道金奖现金5万元，征集至2027年4月15日24时，全程不收取参赛费用。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 50000
+    },
+    {
+      "id": "aibetas-686",
+      "name": "2026 AIGC和氏璧奖短视频创作大赛",
+      "organizer": "邯郸市文化广电和旅游局、邯郸市文化投资集团有限公司",
+      "official_url": "https://docs.qq.com/form/page/DQkxLcWVNb21Fa2FI",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "作品类奖金合计45万元；一等奖10万元（税费与发放安排待公告）",
+      "start": null,
+      "deadline": "2026-12-28",
+      "end": null,
+      "description": "2026 AIGC和氏璧奖短视频创作大赛面向全国机构、团队和个人征集邯郸主题AI短视频，作品时长1—10分钟，公开通道不收报名费、评审费。作品类奖金合计45万元，一等奖10万元，2026年12月28日23:59截止；当前投稿表要求微信视频号作品链接，每人最多3部。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 450000
+    },
+    {
+      "id": "aibetas-688",
+      "name": "2026—2027紫金奖·AIGC创意大赛",
+      "organizer": "江苏省广播电视总台、南京江北新区管委会、抖音集团",
+      "official_url": "https://hd3.jstv.com/zijinaigc/register.html",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "黑客松组委会特别大奖100万元（全场1个）；征集类单项奖各5万元（税前税后未说明）",
+      "start": null,
+      "deadline": "2027-03-31",
+      "end": null,
+      "description": "2026—2027紫金奖·AIGC创意大赛面向全球创作者，设参赛类AI短视频、AI中长视频及征集类AI短剧，两类可同时参加、分别提交。参赛类黑客松组委会特别大奖100万元、全场1个，报名与作品提交截止2027年3月31日24时；AI生成内容占比原则上不低于80%。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/zijin-aigc-creative-competition-2026-2027"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 1000000
+    },
+    {
+      "id": "aibetas-690",
+      "name": "周深《生如歌》AIMV创作大赛",
+      "organizer": "可灵AI（官方主办）；WaytoAGI（深度AI合作伙伴、社区联合发起）",
+      "official_url": "https://hackathon.waytoagi.com/c/kling-aimv",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "官方最高现金奖18,888元＋12,000灵感值；WaytoAGI另设2万元社区专项奖池，可叠加",
+      "start": null,
+      "deadline": "2026-12-25",
+      "end": null,
+      "description": "周深《生如歌》AIMV创作大赛征集不少于60秒、1080P及以上的AI音乐影像，至少70%内容须由可灵AI生成。官方最高现金奖18,888元，WaytoAGI另设2万元社区专项奖池，作品征集于2026年12月25日截止。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 20000
+    },
+    {
+      "id": "aibetas-694",
+      "name": "圣城杯·“Hi邹城”文旅AI创意大赛",
+      "organizer": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",
+      "official_url": "https://app-h5.litenews.cn/topic/MjAwNTc6YTY0NzA.htm?orgid=181",
+      "type": "AI创作赛",
+      "tags": [
+        "综合创作",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "文旅短视频金奖5000元；文创产品设计最佳创意奖2000元；另有证书及部分奖项配套文旅畅玩卡",
+      "start": null,
+      "deadline": "2027-01-10",
+      "end": null,
+      "description": "圣城杯·“Hi邹城”文旅AI创意大赛面向社会公开征集文旅短视频、文创产品及IP设计，个人或不超过5人的团队均可参加，不限年龄和专业。短视频金奖5000元，报名时间为2026年12月10日至2027年1月10日。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/zoucheng-hi-cultural-ai-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 5000
+    },
+    {
+      "id": "aibetas-696",
+      "name": "创意无界·AI影视创作大赛",
+      "organizer": "奇想AI、火山引擎",
+      "official_url": "https://www.qixiangai.com.cn/film",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "剧情叙事一等奖5万元现金＋500万奇想AI积分；创意影像一等奖2万元现金＋200万积分",
+      "start": null,
+      "deadline": "2026-12-24",
+      "end": null,
+      "description": "奇想AI与火山引擎联合举办“创意无界”AI影视创作大赛，面向全球创作者征集剧情叙事和创意影像作品，最高奖5万元现金＋500万奇想AI积分。作品须双端发布并提交投稿表，征集于2026年12月24日23:59截止。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 50000
+    },
+    {
+      "id": "aibetas-697",
+      "name": "大众创享·诗意读城",
+      "organizer": "镇江文广集团",
+      "official_url": "https://mp.weixin.qq.com/s/7CUArJK3V4ptvMKe_SCqLQ",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "一等奖2名：各3000元",
+      "start": null,
+      "deadline": "2026-12-30",
+      "end": null,
+      "description": "大赛简介 镇江，地处长江和京杭大运河交汇处，是一座因江而名、随“运”而兴的国家历史文化名城，是长江、大运河两大 […]",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/697"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 3000
+    },
+    {
+      "id": "aibetas-701",
+      "name": "FlovaAI×HappyWan×阿里云AI视频创作大赛",
+      "organizer": "FlovaAI、HappyWan、阿里云（联合发起）",
+      "official_url": "https://flova-team.feishu.cn/share/base/form/shrcnMJ2D4JPZS8VVSLc7ph2tWg",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "现金总奖池50万元（税前）；全场大奖50万元×1，须达100万有效赞；仅大奖空缺时启动5万元×最多10人优质作品奖",
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "FlovaAI、HappyWan与阿里云联合发起AI视频创作大赛，征集不少于3分钟的原创视频，题材不限。现金总奖池50万元税前，全场大奖须达到100万有效点赞；仅大奖空缺时启动优质作品奖。投稿及数据统计于2026年12月31日23:59截止。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 500000
+    },
+    {
+      "id": "aibetas-703",
+      "name": "首届江苏省消防宣传AIGC短视频创作大赛",
+      "organizer": "中共江苏省委宣传部、中共江苏省委网络安全和信息化委员会办公室、江苏省人力资源和社会保障厅、江苏省数据局、江苏省广播电视局、江苏省消防救援总队",
+      "official_url": "https://mp.weixin.qq.com/s/zELDZd-TxUtO84KPkaTe5g",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "设奖金（具体金额未公布），并颁发证书、奖杯、奖牌",
+      "start": null,
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "首届江苏省消防宣传AIGC短视频创作大赛围绕“AI赋新能 安全入人心”，面向个人、团队和单位征集五类消防主题短视频及系列短剧，不限创作平台、不收费用。设奖金及证书等奖励，具体金额未公布，作品于2026年12月31日24时截止征集。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/jiangsu-fire-aigc-video-competition-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aibetas-705",
+      "name": "2027文博会·国际AI短片大会",
+      "organizer": "中寰会展（深圳）有限公司（活动主办及执行单位）",
+      "official_url": "https://prod.cnicif.com/news.html#/details?newsId=d7efcdbdb3c24522875ab56d7c879b0e",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "设学生组、专业组及城市单元奖项，提供展映与产业对接机会；未公布现金奖金",
+      "start": null,
+      "deadline": "2027-03-20",
+      "end": null,
+      "description": "2027文博会·国际AI短片大会面向全球征集AI短片、短剧，设置六大赛道及学生组、专业商业组，征集截止日为2027年3月20日。活动由中寰会展（深圳）有限公司独立主办运营，属第二十三届文博会配套主题活动，未公布现金奖金及费用标准。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/cnicif-international-ai-shortfilm-2027"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aibetas-707",
+      "name": "“数生光影”数智AI短剧大赛",
+      "organizer": "贵州大数据产业集团有限公司、贵州广电网络传媒集团有限责任公司",
+      "official_url": "https://gasdc.gzdex.com.cn/",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "总奖金34万元；一等奖10万元（1名），共16个获奖名额；未注明税费口径",
+      "start": null,
+      "deadline": "2027-02-27",
+      "end": null,
+      "description": "“数生光影”数智AI短剧大赛面向全国个人、团体及机构征集融入贵州元素的AI短剧，设置文化根脉、时代风采、山水黔韵三大主题，总奖金34万元，一等奖10万元。报名与作品提交均于2027年2月27日截止。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/gasdc-shushengguangying-ai-shortdrama-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 340000
+    },
+    {
+      "id": "aibetas-709",
+      "name": "宜春AIGC创作大赛正式开启",
+      "organizer": "中共宜春市委宣传部、中共宜春市委统战部、宜春市科学技术协会",
+      "official_url": "https://mp.weixin.qq.com/s/rhy4Z3L5b2MvtLehFQzcLA",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "获奖者将获得相应的奖金奖励，并颁发官方联合署名荣誉证书",
+      "start": null,
+      "deadline": "2027-01-03",
+      "end": null,
+      "description": "一、征集时间 2026年12月8日—2027年1月3日 二、征集赛道 1. 城市文明类（海报/短视频）（命题单 […]",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aibetas-712",
+      "name": "2027全球高校AIGC创作大赛",
+      "organizer": "AIGC ASIA",
+      "official_url": "https://www.aigcasia.org/apply?competition=world-university-aigc-2027&intent=register",
+      "type": "AI创作赛",
+      "tags": [
+        "综合创作",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "双赛道总奖金HK$110,000；每赛道金奖HK$20,000，奖金按获奖作品或团队发放",
+      "start": null,
+      "deadline": "2027-03-31",
+      "end": null,
+      "description": "2027全球高校AIGC创作大赛以“历史建筑”为主题，面向全球高校在读学生，个人或2—5人团队免费参赛，设海报、影片两条赛道，总奖金11万港元。优先报名至2026年12月31日，作品最终提交截止为2027年3月31日23:59:59（Asia/Shanghai）。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/aigcasia-world-university-aigc-2027"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 101200
+    },
+    {
+      "id": "aibetas-715",
+      "name": "可灵AI Kling 4.5 Preview 动作大片创作赛",
+      "organizer": "可灵AI",
+      "official_url": "https://klingai.com/app/activity-zone/brand-activity?id=961114415074906138",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "金奖1万美元及20万灵感值，银奖每位5000美元及10万灵感值，铜奖每位2万灵感值",
+      "start": null,
+      "deadline": "2026-12-28",
+      "end": null,
+      "description": "可灵AI面向全球AI视频创作者征集以动作场面为核心的原创短片，个人或团队均可参赛。作品须主要使用 Kling 4.5 Preview 生成，时长至少45秒。金奖奖励1万美元及20万灵感值，征集截至2026年12月28日。",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/kling-45-action-2026"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 72000
+    },
+    {
+      "id": "aistudio-1407",
+      "name": "野生动物目标检测挑战赛",
+      "organizer": "百度飞桨 AI Studio",
+      "official_url": "https://aistudio.baidu.com/competition/detail/1407/0/introduction",
+      "type": "数据算法赛",
+      "tags": [
+        "飞桨 AI Studio",
+        "CV",
+        "目标检测"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "神秘礼品",
+      "start": "2025-10-14",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "signup": "open",
+      "participants": 429,
+      "description": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。",
+      "sources": [
+        {
+          "name": "百度 AI Studio",
+          "url": "https://aistudio.baidu.com/competition"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "aistudio-550",
+      "name": "千言数据集：对话共指消解评测",
+      "organizer": "百度飞桨 AI Studio",
+      "official_url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
+      "type": "AI大模型赛",
+      "tags": [
+        "飞桨 AI Studio",
+        "对话共指消解"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "千言定制大礼包",
+      "start": "2022-10-13",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "signup": "open",
+      "participants": 215,
+      "description": "本评测重要关注任务型对话系统中的对话共指消解，即预测对话中所有提及同一槽值的指代。",
+      "sources": [
+        {
+          "name": "百度 AI Studio",
+          "url": "https://aistudio.baidu.com/competition"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-chiangmai",
+      "name": "ETHChiangmai & Longevity Hackathon 2026",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://chiangmai.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "Blockchain",
+        "AI",
+        "HealthTech"
+      ],
+      "city": "海外线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-26",
+      "deadline": "2026-12-26",
+      "end": "2026-12-27",
+      "signup": "open",
+      "participants": 468,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-hack-mas",
+      "name": "hack-mas",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://hack-mas.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "No Restrictions"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-29",
+      "deadline": "2026-12-29",
+      "end": "2026-12-30",
+      "signup": "open",
+      "participants": 13,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-hackpulse-the-heist",
+      "name": "Hackpulse : The heist",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://hackpulse-the-heist.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "FinTech",
+        "AI",
+        "HealthTech"
+      ],
+      "city": "海外线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-29",
+      "deadline": "2027-01-29",
+      "end": "2027-01-30",
+      "signup": "open",
+      "participants": 58,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-haxfinity",
+      "name": "haxfinity",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://haxfinity.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "FinTech",
+        "AI",
+        "HealthTech"
+      ],
+      "city": "海外线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-02-04",
+      "deadline": "2027-02-04",
+      "end": "2027-02-05",
+      "signup": "open",
+      "participants": 836,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-minefesto2k27",
+      "name": "Minefesto 2K27",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://minefesto2k27.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "Blockchain",
+        "AI"
+      ],
+      "city": "海外线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-02-13",
+      "deadline": "2027-02-13",
+      "end": "2027-02-14",
+      "signup": "open",
+      "participants": 473,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-skyvex",
+      "name": "SKYVEX'27",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://skyvex.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "AI",
+        "HealthTech"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-15",
+      "deadline": "2026-12-15",
+      "end": "2027-01-09",
+      "signup": "open",
+      "participants": 79,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devfolio-techacks05",
+      "name": "Techacks 5.0",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://techacks05.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "AI",
+        "HealthTech",
+        "Hardware"
+      ],
+      "city": "海外线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-15",
+      "deadline": "2027-01-15",
+      "end": "2027-01-16",
+      "signup": "open",
+      "participants": 637,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        },
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-29135",
+      "name": "Brewing Codes 4.0",
+      "organizer": "HARD MODE",
+      "official_url": "https://brewing-codes-4-0.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Low/No Code",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "₹ 100,000",
+      "start": "2028-03-12",
+      "deadline": "2028-03-27",
+      "end": "2028-03-27",
+      "signup": "upcoming",
+      "participants": 126,
+      "description": "Devpost 黑客松，主题：Low/No Code、Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 100000
+    },
+    {
+      "id": "devpost-29914",
+      "name": "Women in Data 2026",
+      "organizer": "women in data",
+      "official_url": "https://women-in-data-2026.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Education",
+        "Fintech"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "€500",
+      "start": "2027-01-20",
+      "deadline": "2027-01-23",
+      "end": "2027-01-23",
+      "signup": "upcoming",
+      "participants": 177,
+      "description": "Devpost 黑客松，主题：Education、Fintech、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 3900
+    },
+    {
+      "id": "devpost-30119",
+      "name": "CruzHacks 2027",
+      "organizer": "CruzHacks",
+      "official_url": "https://cruzhacks27.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "city": "UC Santa Cruz - Stevenson Event Center",
+      "region": "国际",
+      "prize": "$80,000",
+      "start": "2027-01-16",
+      "deadline": "2027-01-17",
+      "end": "2027-01-17",
+      "signup": "upcoming",
+      "participants": 7,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        },
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 576000
+    },
+    {
+      "id": "devpost-30463",
+      "name": "DeveloperWeek 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "official_url": "https://developerweek-2027-hackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Enterprise",
+        "IoT"
+      ],
+      "city": "Santa Clara Convention Center + Online",
+      "region": "国际",
+      "prize": "$11,000",
+      "start": "2027-01-25",
+      "deadline": "2027-02-11",
+      "end": "2027-02-11",
+      "signup": "upcoming",
+      "participants": 861,
+      "description": "Devpost 黑客松，主题：Enterprise、IoT、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "混合",
+      "prize_cny": 79200
+    },
+    {
+      "id": "devpost-30608",
+      "name": "SpartaHack 12",
+      "organizer": "SpartaHack",
+      "official_url": "https://spartahack-12.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "city": "MSU - STEM Building",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-02-06",
+      "deadline": "2027-02-07",
+      "end": "2027-02-07",
+      "signup": "upcoming",
+      "participants": 10,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-30689",
+      "name": "BearHacks 2027",
+      "organizer": "BearHacks",
+      "official_url": "https://bearhacks2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Mobile",
+        "Web"
+      ],
+      "city": "Sheridan College Hazel McCallion Campus",
+      "region": "国际",
+      "prize": "$CAD 10,000",
+      "start": "2027-04-23",
+      "deadline": "2027-04-25",
+      "end": "2027-04-25",
+      "signup": "upcoming",
+      "participants": 56,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 72000
+    },
+    {
+      "id": "devpost-30740",
+      "name": "Code for Humanity",
+      "organizer": "nill",
+      "official_url": "https://code-for-humanity.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Education",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-07-16",
+      "deadline": "2027-01-15",
+      "end": "2027-01-15",
+      "signup": "open",
+      "participants": 1259,
+      "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-30764",
+      "name": "Syntax Summit",
+      "organizer": "Student Organization",
+      "official_url": "https://syntax-summit.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "DevOps",
+        "Robotic Process Automation"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-07-18",
+      "deadline": "2027-01-14",
+      "end": "2027-01-14",
+      "signup": "open",
+      "participants": 560,
+      "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Robotic Process Automation",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-30789",
+      "name": "Arbiter Hacks V1",
+      "organizer": "Arbiter",
+      "official_url": "https://arbiter-hacks-v1.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$7,800",
+      "start": "2026-10-20",
+      "deadline": "2026-12-21",
+      "end": "2026-12-21",
+      "signup": "open",
+      "participants": 2745,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 56160
+    },
+    {
+      "id": "devpost-31134",
+      "name": "MACHINE AGE",
+      "organizer": "Paramam",
+      "official_url": "https://machineage.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$10,000",
+      "start": "2027-01-01",
+      "deadline": "2027-03-31",
+      "end": "2027-03-31",
+      "signup": "upcoming",
+      "participants": 257,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 72000
+    },
+    {
+      "id": "devpost-31148",
+      "name": "KeanUHackThis 2027",
+      "organizer": "Kean University",
+      "official_url": "https://keauhackthis-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-04-02",
+      "deadline": "2027-04-03",
+      "end": "2027-04-03",
+      "signup": "upcoming",
+      "participants": 4,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-31222",
+      "name": "checkpoint 1 — games for good",
+      "organizer": "Checkpoint",
+      "official_url": "https://checkpoint-1.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Gaming",
+        "Social Good"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$18,221",
+      "start": "2027-01-08",
+      "deadline": "2027-01-10",
+      "end": "2027-01-10",
+      "signup": "upcoming",
+      "participants": 341,
+      "description": "Devpost 黑客松，主题：Gaming、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 131191
+    },
+    {
+      "id": "devpost-31543",
+      "name": "SC Quantathon v4",
+      "organizer": "Clemson Quantum",
+      "official_url": "https://sc-quantathon-v4.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Quantum"
+      ],
+      "city": "Watt Family Innovation Center",
+      "region": "国际",
+      "prize": "$250",
+      "start": "2027-10-23",
+      "deadline": "2027-10-24",
+      "end": "2027-10-24",
+      "signup": "upcoming",
+      "participants": 9,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Quantum",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 1800
+    },
+    {
+      "id": "devpost-31571",
+      "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "organizer": "Cloud9",
+      "official_url": "https://cloud9.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Databases",
+        "Gaming"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$25,000",
+      "start": "2026-11-17",
+      "deadline": "2027-01-12",
+      "end": "2027-01-12",
+      "signup": "open",
+      "participants": 4511,
+      "description": "Devpost 黑客松，主题：Databases、Gaming、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 180000
+    },
+    {
+      "id": "devpost-31572",
+      "name": "Codegeist 2026: Build with context. Ship with confidence.",
+      "organizer": "Atlassian",
+      "official_url": "https://codegeist2026.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Enterprise",
+        "Productivity"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$120,000",
+      "start": "2026-10-27",
+      "deadline": "2026-12-22",
+      "end": "2026-12-22",
+      "signup": "open",
+      "participants": 12087,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Enterprise、Productivity",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 864000
+    },
+    {
+      "id": "devpost-31612",
+      "name": "NTU Beyond Binary Techathon 2027",
+      "organizer": "NTU Women In Tech",
+      "official_url": "https://ntu-beyond-binary-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly"
+      ],
+      "city": "Singapore",
+      "region": "国际",
+      "prize": "$10,000",
+      "start": "2027-02-09",
+      "deadline": "2027-02-13",
+      "end": "2027-02-13",
+      "signup": "upcoming",
+      "participants": 34,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 72000
+    },
+    {
+      "id": "devpost-31641",
+      "name": "AGENTRA 2K26",
+      "organizer": "Innovation Hacks",
+      "official_url": "https://agentra-2k26.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Open Ended",
+        "Productivity"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-04",
+      "deadline": "2027-02-12",
+      "end": "2027-02-12",
+      "signup": "open",
+      "participants": 73,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Productivity",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-31681",
+      "name": "Decisions Modeling for Greater Philadelphia",
+      "organizer": "Pennovation Works",
+      "official_url": "https://tbd-hackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Web",
+        "Enterprise"
+      ],
+      "city": "Pennovation Works",
+      "region": "国际",
+      "prize": "$100",
+      "start": "2027-02-06",
+      "deadline": "2027-02-06",
+      "end": "2027-02-06",
+      "signup": "upcoming",
+      "participants": 44,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Web、Enterprise",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 720
+    },
+    {
+      "id": "devpost-31722",
+      "name": "DeveloperWeek New York 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "official_url": "https://developerweek-new-york-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "DevOps",
+        "Enterprise"
+      ],
+      "city": "Meadowlands Exposition Center + Online",
+      "region": "国际",
+      "prize": "$12,500",
+      "start": "2027-05-31",
+      "deadline": "2027-06-17",
+      "end": "2027-06-17",
+      "signup": "upcoming",
+      "participants": 79,
+      "description": "Devpost 黑客松，主题：DevOps、Enterprise、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "混合",
+      "prize_cny": 90000
+    },
+    {
+      "id": "devpost-31787",
+      "name": "GenHacks",
+      "organizer": "Shail & Sharaf",
+      "official_url": "https://genhacks-open.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "IoT"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$CAD 1,050",
+      "start": "2026-11-01",
+      "deadline": "2026-12-26",
+      "end": "2026-12-26",
+      "signup": "open",
+      "participants": 1769,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 7560
+    },
+    {
+      "id": "devpost-31827",
+      "name": "AI for Human Impact",
+      "organizer": "AI for Human Impact",
+      "official_url": "https://aiforhumanimpact.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$10,200",
+      "start": "2027-02-06",
+      "deadline": "2027-02-13",
+      "end": "2027-02-13",
+      "signup": "upcoming",
+      "participants": 147,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 73440
+    },
+    {
+      "id": "devpost-31851",
+      "name": "HackCWRU2027",
+      "organizer": "HackCWRU",
+      "official_url": "https://hackcwru2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Enterprise",
+        "Social Good"
+      ],
+      "city": "Sears Think[box]",
+      "region": "国际",
+      "prize": "$10,000",
+      "start": "2027-01-22",
+      "deadline": "2027-01-24",
+      "end": "2027-01-24",
+      "signup": "upcoming",
+      "participants": 1,
+      "description": "Devpost 黑客松，主题：Enterprise、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 72000
+    },
+    {
+      "id": "devpost-31882",
+      "name": "CSAIC Hack-AI-Thon",
+      "organizer": "Computer Science and AI Circle @ IISH",
+      "official_url": "https://csaic-hackaithon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Education",
+        "Social Good"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-08",
+      "deadline": "2027-01-11",
+      "end": "2027-01-11",
+      "signup": "upcoming",
+      "participants": 73,
+      "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-31886",
+      "name": "Build with AI - PICO Space Program",
+      "organizer": "XR Bootcamp",
+      "official_url": "https://pico-space-program.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "AR/VR",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$65,000",
+      "start": "2026-11-18",
+      "deadline": "2027-02-01",
+      "end": "2027-02-01",
+      "signup": "open",
+      "participants": 1459,
+      "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 468000
+    },
+    {
+      "id": "devpost-31893",
+      "name": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio",
+      "official_url": "https://twilio.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Communication",
+        "Voice skills"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$30,000",
+      "start": "2026-12-01",
+      "deadline": "2027-01-25",
+      "end": "2027-01-25",
+      "signup": "open",
+      "participants": 5980,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Communication、Voice skills",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 216000
+    },
+    {
+      "id": "devpost-31905",
+      "name": "Teens in AI Global Challenge 2027",
+      "organizer": "Teens in AI",
+      "official_url": "https://teens-in-ai.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "Databases",
+        "Web",
+        "Beginner Friendly"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-15",
+      "deadline": "2027-02-15",
+      "end": "2027-02-15",
+      "signup": "open",
+      "participants": 515,
+      "description": "Devpost 黑客松，主题：Databases、Web、Beginner Friendly",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-31924",
+      "name": "HACKRISE'26",
+      "organizer": "Mulearn MBCCET",
+      "official_url": "https://hackrise-26.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "DevOps",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "₹ 1,000",
+      "start": "2026-11-29",
+      "deadline": "2027-01-31",
+      "end": "2027-01-31",
+      "signup": "open",
+      "participants": 129,
+      "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 1000
+    },
+    {
+      "id": "devpost-31972",
+      "name": "SLAY HACKS",
+      "organizer": "cite & slayy",
+      "official_url": "https://slayy-hacks.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$4,500",
+      "start": "2026-11-07",
+      "deadline": "2026-12-25",
+      "end": "2026-12-25",
+      "signup": "open",
+      "participants": 1600,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Open Ended、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 32400
+    },
+    {
+      "id": "devpost-32000",
+      "name": "EagleHacks 2027",
+      "organizer": "INIT FGCU",
+      "official_url": "https://eaglehacks2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "city": "Florida Gulf Coast University",
+      "region": "国际",
+      "prize": "$250",
+      "start": "2027-03-12",
+      "deadline": "2027-03-14",
+      "end": "2027-03-14",
+      "signup": "upcoming",
+      "participants": 4,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 1800
+    },
+    {
+      "id": "devpost-32026",
+      "name": "Open Agentic Web Challenge",
+      "organizer": "Cognizant",
+      "official_url": "https://cognizant-agenticweb.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Web",
+        "Social Good"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$10,000",
+      "start": "2026-11-11",
+      "deadline": "2027-01-11",
+      "end": "2027-01-11",
+      "signup": "open",
+      "participants": 7508,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Web、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 72000
+    },
+    {
+      "id": "devpost-32027",
+      "name": "Civic Hacks 2027",
+      "organizer": "BU Spark!",
+      "official_url": "https://civic-hacks-2027-32027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Databases",
+        "Web"
+      ],
+      "city": "Boston University- CDS",
+      "region": "国际",
+      "prize": "$300",
+      "start": "2027-02-20",
+      "deadline": "2027-02-21",
+      "end": "2027-02-21",
+      "signup": "upcoming",
+      "participants": 16,
+      "description": "Devpost 黑客松，主题：Databases、Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 2160
+    },
+    {
+      "id": "devpost-32031",
+      "name": "Steel City Codes Healthcare Hackathon",
+      "organizer": "Steel City Codes",
+      "official_url": "https://scc-healthcare-hackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Health"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-01",
+      "deadline": "2027-01-15",
+      "end": "2027-01-15",
+      "signup": "upcoming",
+      "participants": 10,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Health、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32048",
+      "name": "WiCS Geaux Hack 2027",
+      "organizer": "Women In Computer Science @ LSU",
+      "official_url": "https://wics-geaux-hack-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Mobile",
+        "Web"
+      ],
+      "city": "LSU - Patrick F. Taylor Hall",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-03-21",
+      "deadline": "2027-03-21",
+      "end": "2027-03-21",
+      "signup": "upcoming",
+      "participants": 4,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32081",
+      "name": "DragonHacks 2027: Fire and Ice",
+      "organizer": "Drexel IEEE",
+      "official_url": "https://dragonhacks-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "IoT"
+      ],
+      "city": "Bossone Research Ctr - Drexel University",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-16",
+      "deadline": "2027-01-17",
+      "end": "2027-01-17",
+      "signup": "upcoming",
+      "participants": 39,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32082",
+      "name": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+      "organizer": "DevNetwork",
+      "official_url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "IoT",
+        "Low/No Code"
+      ],
+      "city": "Santa Clara Convention Center and Online",
+      "region": "国际",
+      "prize": "$12,500",
+      "start": "2027-09-03",
+      "deadline": "2027-09-10",
+      "end": "2027-09-10",
+      "signup": "upcoming",
+      "participants": 42,
+      "description": "Devpost 黑客松，主题：IoT、Low/No Code、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 90000
+    },
+    {
+      "id": "devpost-32093",
+      "name": "FRONTIER//26",
+      "organizer": "LoveHack",
+      "official_url": "https://frontier26.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-04",
+      "deadline": "2026-12-24",
+      "end": "2026-12-24",
+      "signup": "open",
+      "participants": 438,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Low/No Code",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32133",
+      "name": "Creators AI Winter Challenge",
+      "organizer": "Creators AI",
+      "official_url": "https://creators-ai-winter-challenge.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "Enterprise",
+        "Fintech",
+        "Productivity"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-19",
+      "deadline": "2026-12-21",
+      "end": "2026-12-21",
+      "signup": "open",
+      "participants": 372,
+      "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32149",
+      "name": "Knightlytics",
+      "organizer": "UCF",
+      "official_url": "https://knightlytics.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Databases"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$100",
+      "start": "2027-04-09",
+      "deadline": "2027-04-11",
+      "end": "2027-04-11",
+      "signup": "upcoming",
+      "participants": 31,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Databases、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 720
+    },
+    {
+      "id": "devpost-32161",
+      "name": "Hackstead: Winterfest",
+      "organizer": "Hackstead",
+      "official_url": "https://hackstead.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$2,930",
+      "start": "2026-12-06",
+      "deadline": "2026-12-20",
+      "end": "2026-12-20",
+      "signup": "open",
+      "participants": 296,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 21096
+    },
+    {
+      "id": "devpost-32175",
+      "name": "checkpoint 2 — build it better",
+      "organizer": "Checkpoint",
+      "official_url": "https://checkpoint-2.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-07-09",
+      "deadline": "2027-07-11",
+      "end": "2027-07-11",
+      "signup": "upcoming",
+      "participants": null,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32189",
+      "name": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
+      "organizer": "ss hacker team",
+      "official_url": "https://ss-hacker-team-2-0.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Cybersecurity",
+        "Web"
+      ],
+      "city": "Global Online virtual online",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-04-24",
+      "deadline": "2027-04-30",
+      "end": "2027-04-30",
+      "signup": "upcoming",
+      "participants": 4,
+      "description": "Devpost 黑客松，主题：Cybersecurity、Machine Learning/AI、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32197",
+      "name": "Nebius AI Builder Hackathon",
+      "organizer": "nebius",
+      "official_url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Robotic Process Automation"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-12-18",
+      "deadline": "2027-03-11",
+      "end": "2027-03-11",
+      "signup": "open",
+      "participants": 522,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Robotic Process Automation",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "devpost-32213",
+      "name": "SunnyHacks Jan 2027",
+      "organizer": "SunnyHacks",
+      "official_url": "https://sunnyhacks-jan-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Productivity"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-25",
+      "deadline": "2027-02-01",
+      "end": "2027-02-01",
+      "signup": "upcoming",
+      "participants": 269,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32228",
+      "name": "ConstructEd 2026",
+      "organizer": "LeapOn",
+      "official_url": "https://constructed-2026.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Education",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$500",
+      "start": "2026-12-08",
+      "deadline": "2026-12-29",
+      "end": "2026-12-29",
+      "signup": "open",
+      "participants": 477,
+      "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 3600
+    },
+    {
+      "id": "devpost-32230",
+      "name": "HackTheFashion Global'26",
+      "organizer": "AI SKILLS LAB KIET",
+      "official_url": "https://hackthefashion-global-26.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "AR/VR",
+        "Beginner Friendly"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$5,000",
+      "start": "2026-12-08",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "signup": "open",
+      "participants": 617,
+      "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 36000
+    },
+    {
+      "id": "devpost-32231",
+      "name": "Zyrelyx Global AI Hackathon",
+      "organizer": "Zyrelyx",
+      "official_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Open Ended",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$15,000",
+      "start": "2026-12-01",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "signup": "open",
+      "participants": 1175,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 108000
+    },
+    {
+      "id": "devpost-32255",
+      "name": "BurHacks - AI For The Little Things",
+      "organizer": "BurHacks",
+      "official_url": "https://burhacks.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "AR/VR",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$4,590",
+      "start": "2027-02-05",
+      "deadline": "2027-02-12",
+      "end": "2027-02-12",
+      "signup": "upcoming",
+      "participants": 84,
+      "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 33048
+    },
+    {
+      "id": "devpost-32274",
+      "name": "NeuroAI Hackathon",
+      "organizer": "NeuroAI Initiative",
+      "official_url": "https://neuroai-hackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Mobile",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50",
+      "start": "2026-12-13",
+      "deadline": "2026-12-27",
+      "end": "2026-12-27",
+      "signup": "open",
+      "participants": 81,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360
+    },
+    {
+      "id": "devpost-32284",
+      "name": "Global FinTech Innovation Challenge 2026",
+      "organizer": "GlobalInnovationLeague",
+      "official_url": "https://global-fintech-2026.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Fintech"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-20",
+      "deadline": "2026-12-27",
+      "end": "2026-12-27",
+      "signup": "open",
+      "participants": 155,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32285",
+      "name": "AI for Humanity",
+      "organizer": "GlobalInnovationLeague",
+      "official_url": "https://ai-for-humanity.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AR/VR",
+        "Beginner Friendly",
+        "Design"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-05",
+      "deadline": "2026-12-27",
+      "end": "2026-12-27",
+      "signup": "open",
+      "participants": 228,
+      "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Design",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32290",
+      "name": "LancerHacks X",
+      "organizer": "Saint Francis High School",
+      "official_url": "https://lancerhacks-x-32290.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "city": "Mountain View, CA, USA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-02-27",
+      "deadline": "2027-02-28",
+      "end": "2027-02-28",
+      "signup": "upcoming",
+      "participants": 2,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32293",
+      "name": "Columbia DevFest 2027",
+      "organizer": "Application Development Initiative (ADI)",
+      "official_url": "https://columbia-devfest-2027.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Productivity"
+      ],
+      "city": "Columbia University",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-02-06",
+      "deadline": "2027-02-07",
+      "end": "2027-02-07",
+      "signup": "upcoming",
+      "participants": 16,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32296",
+      "name": "12 days of AI",
+      "organizer": "Westwood AI Club",
+      "official_url": "https://12-days-of-ai.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$86,680",
+      "start": "2026-12-25",
+      "deadline": "2027-01-14",
+      "end": "2027-01-14",
+      "signup": "upcoming",
+      "participants": 33,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 624096
+    },
+    {
+      "id": "devpost-32304",
+      "name": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+      "organizer": "Caitlin Carter",
+      "official_url": "https://atmhackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Blockchain",
+        "Fintech"
+      ],
+      "city": "Highline Beta Hub",
+      "region": "国际",
+      "prize": "$CAD 2,223",
+      "start": "2027-02-21",
+      "deadline": "2027-02-28",
+      "end": "2027-02-28",
+      "signup": "upcoming",
+      "participants": 18,
+      "description": "Devpost 黑客松，主题：Blockchain、Fintech、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 16006
+    },
+    {
+      "id": "devpost-32308",
+      "name": "FrostByte",
+      "organizer": "FrostByte",
+      "official_url": "https://frost-byte.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Health",
+        "Beginner Friendly"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$73,343",
+      "start": "2027-01-02",
+      "deadline": "2027-01-17",
+      "end": "2027-01-17",
+      "signup": "upcoming",
+      "participants": 103,
+      "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Beginner Friendly",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 528070
+    },
+    {
+      "id": "devpost-32319",
+      "name": "ForgeHacks December 2026",
+      "organizer": "ForgeHacks",
+      "official_url": "https://forgehacks-december-2026.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$30,901",
+      "start": "2026-12-20",
+      "deadline": "2026-12-27",
+      "end": "2026-12-27",
+      "signup": "open",
+      "participants": 1622,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 222487
+    },
+    {
+      "id": "devpost-32320",
+      "name": "Interloop AI Hackathon",
+      "organizer": "Interloop Consulting",
+      "official_url": "https://interloop-ai-hackathon.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Cybersecurity",
+        "E-commerce/Retail"
+      ],
+      "city": "Gurugram, Delhi NCR (Exact Venue TBA)",
+      "region": "国际",
+      "prize": "₹ 65,000",
+      "start": "2027-01-01",
+      "deadline": "2027-01-07",
+      "end": "2027-01-07",
+      "signup": "upcoming",
+      "participants": 77,
+      "description": "Devpost 黑客松，主题：Cybersecurity、E-commerce/Retail、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 65000
+    },
+    {
+      "id": "devpost-32343",
+      "name": "AI in Finance: Investing & Financial Decisions",
+      "organizer": "Open Health AI Collective",
+      "official_url": "https://ai-in-finance-investing.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Fintech"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-10",
+      "deadline": "2027-01-10",
+      "end": "2027-01-10",
+      "signup": "open",
+      "participants": 85,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32350",
+      "name": "CSAI RESEARCH | WINTER 26",
+      "organizer": "Cal Poly San Luis Obispo",
+      "official_url": "https://csai-research-winter-26.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$1,000",
+      "start": "2026-12-08",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "signup": "open",
+      "participants": 61,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 7200
+    },
+    {
+      "id": "devpost-32357",
+      "name": "Innovation AI",
+      "organizer": "Butt Networks",
+      "official_url": "https://innovation-ai.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Web"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-15",
+      "deadline": "2027-01-22",
+      "end": "2027-01-22",
+      "signup": "upcoming",
+      "participants": 30,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Web、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32360",
+      "name": "Students in AI Build Challenge",
+      "organizer": "Students in AI",
+      "official_url": "https://students-in-ai-build-challenge.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-09",
+      "deadline": "2027-02-01",
+      "end": "2027-02-01",
+      "signup": "upcoming",
+      "participants": 29,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32368",
+      "name": "Haxiom Winter Hackathon",
+      "organizer": "Haxiom",
+      "official_url": "https://haxiom-winter-hackathon-32368.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Mobile",
+        "Web"
+      ],
+      "city": "DigiPen Redmond + Online (hybrid)",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-30",
+      "deadline": "2027-01-31",
+      "end": "2027-01-31",
+      "signup": "upcoming",
+      "participants": 2,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "混合",
+      "prize_cny": 0
+    },
+    {
+      "id": "devpost-32377",
+      "name": "Moss Inference Hackathon (Bengaluru Edition)",
+      "organizer": "Moss",
+      "official_url": "https://moss-inference-hackathon-blb.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Databases",
+        "Robotic Process Automation"
+      ],
+      "city": "OJone Building, Bengaluru.",
+      "region": "国际",
+      "prize": "₹ 50,000",
+      "start": "2027-01-13",
+      "deadline": "2027-01-19",
+      "end": "2027-01-19",
+      "signup": "upcoming",
+      "participants": 64,
+      "description": "Devpost 黑客松，主题：Databases、Machine Learning/AI、Robotic Process Automation",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 50000
+    },
+    {
+      "id": "devpost-32390",
+      "name": "Larpathon",
+      "organizer": "Ronak Sarda",
+      "official_url": "https://larpathon1.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Open Ended",
+        "Beginner Friendly"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$500",
+      "start": "2026-12-22",
+      "deadline": "2026-12-22",
+      "end": "2026-12-22",
+      "signup": "upcoming",
+      "participants": 403,
+      "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Beginner Friendly",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 3600
+    },
+    {
+      "id": "devpost-32395",
+      "name": "checkpoint x lineage — unfinished business",
+      "organizer": "Checkpoint",
+      "official_url": "https://checkpoint-x-lineage.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$25,563",
+      "start": "2026-12-21",
+      "deadline": "2026-12-27",
+      "end": "2026-12-27",
+      "signup": "upcoming",
+      "participants": 48,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 184054
+    },
+    {
+      "id": "devpost-32411",
+      "name": "QTigerTraceX",
+      "organizer": "School of Information Sciences",
+      "official_url": "https://qtigertracex.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Low/No Code",
+        "Serverless"
+      ],
+      "city": "Chennai- tamilnadu",
+      "region": "国际",
+      "prize": "₹ 30,000",
+      "start": "2027-01-02",
+      "deadline": "2027-01-04",
+      "end": "2027-01-04",
+      "signup": "upcoming",
+      "participants": 2,
+      "description": "Devpost 黑客松，主题：Low/No Code、Machine Learning/AI、Serverless",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 30000
+    },
+    {
+      "id": "h2s-6991a6b1f55c0f157226ed0b",
+      "name": "Build with AI: PromptWars",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/promptwarsdelhincr",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill",
+        "企业旗舰赛",
+        "免费参赛"
+      ],
+      "city": "线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-02-15",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线下，参赛方式：Individual）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "h2s-6acdd86333dcbd6a9ae92b88",
+      "name": "NEST 3.0",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/nest3",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill",
+        "企业旗舰赛",
+        "免费参赛"
+      ],
+      "city": "线上 + 线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-15",
+      "deadline": "2027-01-24",
+      "end": "2027-01-31",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上 + 线下，参赛方式：Individual）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "混合",
+      "prize_cny": 0
+    },
+    {
+      "id": "h2s-6aed817f31468ea8310e45e5",
+      "name": "IRYS Presents Prove & Build",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/irys_hackathon",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill",
+        "企业旗舰赛",
+        "免费参赛"
+      ],
+      "city": "线上 + 线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-17",
+      "deadline": "2027-01-01",
+      "end": "2027-01-01",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上 + 线下，参赛方式：Individual）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "混合",
+      "prize_cny": 0
+    },
+    {
+      "id": "h2s-6afbdfdcdffa09e082d44636",
+      "name": "HACKNOVATE 8.0",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/hacknovate8",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill",
+        "免费参赛"
+      ],
+      "city": "线上 + 线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-20",
+      "deadline": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上 + 线下，参赛方式：Team）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "混合",
+      "prize_cny": 0
+    },
+    {
+      "id": "h2s-6b005935dffa09e082e06bb3",
+      "name": "HACK CITY",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/hackcity",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill",
+        "免费参赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-20",
+      "deadline": "2027-01-10",
+      "end": "2027-01-17",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "h2s-6b058af431468ea8315334fb",
+      "name": "Agentic Architect Accelerator India",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/agentic-architect-accelerator-in",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill",
+        "企业旗舰赛",
+        "免费参赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-07",
+      "deadline": "2027-01-31",
+      "end": "2027-01-31",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Individual）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "h2s-6b16b5bfd8cf5756cebba777",
+      "name": "A&T Ownlython 2027",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/atownlython2027",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-07",
+      "deadline": "2026-12-25",
+      "end": "2026-12-25",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "he-bharatgen-hackathon-2026",
+      "name": "Patram Innovision Hackathon by BharatGen",
+      "organizer": "Bharatgen",
+      "official_url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
+      "type": "黑客松",
+      "tags": [
+        "HackerEarth",
+        "企业赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-18",
+      "deadline": "2026-12-28",
+      "end": "2026-12-28",
+      "participants": 143,
+      "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
+      "sources": [
+        {
+          "name": "HackerEarth",
+          "url": "https://www.hackerearth.com/challenges/hackathon/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "he-contextcon-remember-everything",
+      "name": "ContextCon: Remember Everything",
+      "organizer": "YugabyteDB",
+      "official_url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "type": "黑客松",
+      "tags": [
+        "HackerEarth",
+        "企业赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-07",
+      "deadline": "2027-01-17",
+      "end": "2027-01-17",
+      "participants": 3078,
+      "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
+      "sources": [
+        {
+          "name": "HackerEarth",
+          "url": "https://www.hackerearth.com/challenges/hackathon/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "he-forge-2027-2",
+      "name": "FORGE 2027",
+      "organizer": "GREAT LAKES INSTITUTE OF MANAGEMENT",
+      "official_url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
+      "type": "黑客松",
+      "tags": [
+        "HackerEarth",
+        "企业赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-14",
+      "deadline": "2027-02-14",
+      "end": "2027-02-14",
+      "participants": 4,
+      "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
+      "sources": [
+        {
+          "name": "HackerEarth",
+          "url": "https://www.hackerearth.com/challenges/hackathon/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "he-google-operations-center-codequest-front-end-developer-specialist",
+      "name": "Developer Specialist (Front-End)",
+      "organizer": "Google Operations Center India (GOC)",
+      "official_url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+      "type": "黑客松",
+      "tags": [
+        "HackerEarth",
+        "企业赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-23",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "participants": 573,
+      "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
+      "sources": [
+        {
+          "name": "HackerEarth",
+          "url": "https://www.hackerearth.com/challenges/hackathon/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "he-google-operations-center-codequest-full-stack-developer-specialist-2",
+      "name": "Full Stack Developer Specialist – Applied AI and Engineering",
+      "organizer": "Google Operations Center India (GOC)",
+      "official_url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+      "type": "黑客松",
+      "tags": [
+        "HackerEarth",
+        "企业赛"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-23",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "participants": 493,
+      "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
+      "sources": [
+        {
+          "name": "HackerEarth",
+          "url": "https://www.hackerearth.com/challenges/hackathon/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
+      "name": "Predict Cross-sectional Equity Returns",
+      "organizer": "Crunch Capital",
+      "official_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+      "type": "数据算法赛",
+      "tags": [
+        "CrunchDAO",
+        "supervised",
+        "tabular",
+        "timeseries"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$52,000",
+      "start": "2026-01-05",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "description": "CrunchDAO 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 374400
+    },
+    {
+      "id": "mlc-www-aphp-data-challenges-org-en-myocardia",
+      "name": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+      "organizer": "MIRACL.ai (AP-HP), Health Data Hub",
+      "official_url": "https://www.aphp-data-challenges.org/en/myocardia/",
+      "type": "数据算法赛",
+      "tags": [
+        "Independent",
+        "medical",
+        "cardiology",
+        "vision"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$27,000",
+      "start": "2027-01-11",
+      "deadline": "2027-03-31",
+      "end": "2027-03-31",
+      "description": "Independent 平台赛事 Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 194400
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-generalist-gaming-agent",
+      "name": "Build an Agent That Plays New Browser Games",
+      "organizer": "GARC (Generalist Agent Research Collective)",
+      "official_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "agents",
+        "measurable",
+        "control"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-11-23",
+      "deadline": "2027-02-22",
+      "end": "2027-03-01",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-google-verifiable-quantum-circuit-compilation",
+      "name": "Optimise Quantum Circuits",
+      "organizer": "Google Quantum AI",
+      "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "computer science",
+        "agents",
+        "code"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$150,000",
+      "start": "2026-10-22",
+      "deadline": "2027-01-13",
+      "end": "2027-01-20",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 1080000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-name-that-llm",
+      "name": "Identify Which LLM Generated Text Samples",
+      "organizer": "Kaggle",
+      "official_url": "https://www.kaggle.com/competitions/name-that-llm",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "classification",
+        "measurable",
+        "llm"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-10-14",
+      "deadline": "2027-01-07",
+      "end": "2027-01-13",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-nfl-big-data-bowl-2027",
+      "name": "NFL Big Data Bowl 2027",
+      "organizer": "The National Football League",
+      "official_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "sports",
+        "analysis",
+        "subjective"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$100,000",
+      "start": "2026-10-06",
+      "deadline": "2027-01-06",
+      "end": "2027-01-06",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 720000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-novartis-breastcancer",
+      "name": "Predict Cancer Risk from Clinical and Biomarker Factors",
+      "organizer": "Novartis ",
+      "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "healthcare",
+        "medicine",
+        "tabular"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-12-17",
+      "deadline": "2027-03-11",
+      "end": "2027-03-18",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-petfinder-ai-fur-good",
+      "name": "Build a Fundraising System for Pet Shelters",
+      "organizer": "PetFinder.my",
+      "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "hackathon",
+        "subjective"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-12-15",
+      "deadline": null,
+      "end": "2027-02-28",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-physical-engineerings-last-exam",
+      "name": "Build Autonomous Agent Harnesses for Physical Engineering",
+      "organizer": "Google",
+      "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "engineering",
+        "nlp",
+        "llm"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$400,000",
+      "start": "2026-11-09",
+      "deadline": null,
+      "end": "2027-01-05",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 2880000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-santa-2026",
+      "name": "Santa 2026: Write Short Programs To Solve Arithmetic Puzzles",
+      "organizer": "Kaggle",
+      "official_url": "https://www.kaggle.com/competitions/santa-2026",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "optimisation",
+        "efficiency",
+        "programming"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-11-18",
+      "deadline": "2027-01-21",
+      "end": "2027-01-28",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "mlc-www-kaggle-com-competitions-squares-in-squares",
+      "name": "Optimal Square Packing",
+      "organizer": "Kaggle",
+      "official_url": "https://www.kaggle.com/competitions/squares-in-squares",
+      "type": "数据算法赛",
+      "tags": [
+        "Kaggle",
+        "optimisation",
+        "mathematics",
+        "measurable"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$50,000",
+      "start": "2026-10-21",
+      "deadline": "2027-07-11",
+      "end": "2027-07-18",
+      "description": "Kaggle 平台赛事",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 360000
+    },
+    {
+      "id": "mlc-www-synapse-org-Synapse-syn68634259-wiki-633407",
+      "name": "Predict Cognitive Outcomes from Digital Clock Drawings",
+      "organizer": "Sage Bionetworks",
+      "official_url": "https://www.synapse.org/Synapse:syn68634259/wiki/633407",
+      "type": "数据算法赛",
+      "tags": [
+        "Synapse",
+        "ISMB",
+        "medical",
+        "science",
+        "timeseries"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-11-06",
+      "deadline": null,
+      "end": "2027-02-17",
+      "description": "Synapse 平台赛事 （ISMB 竞赛赛道）",
+      "sources": [
+        {
+          "name": "ML Contests",
+          "url": "https://mlcontests.com/"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-2027-uottahack-ca",
+      "name": "uOttaHack 9",
+      "organizer": "MLH 认证",
+      "official_url": "https://2027.uottahack.ca/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Ottawa, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-15",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-boilermake-org",
+      "name": "Boilermake XIV",
+      "organizer": "MLH 认证",
+      "official_url": "https://boilermake.org/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "West Lafayette, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-22",
+      "deadline": null,
+      "end": "2027-01-24",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-datahacks-ds3ucsd-com",
+      "name": "DataHacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://datahacks.ds3ucsd.com",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "La Jolla, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-16",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-defy-daocommunity-in",
+      "name": "DeFy&#x27;27",
+      "organizer": "MLH 认证",
+      "official_url": "https://defy.daocommunity.in",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Chennai, IN",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-09",
+      "deadline": null,
+      "end": "2027-01-10",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-ellehacks-com",
+      "name": "ElleHacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://ellehacks.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "North York, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-29",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-hackbi-org",
+      "name": "HackBI X",
+      "organizer": "MLH 认证",
+      "official_url": "https://hackbi.org/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Alexandria, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-16",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-hackcanada-org",
+      "name": "Hack Canada 2027",
+      "organizer": "MLH 认证",
+      "official_url": "https://hackcanada.org",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Toronto, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-08",
+      "deadline": null,
+      "end": "2027-01-10",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-itstechnova-org",
+      "name": "TechNova",
+      "organizer": "MLH 认证",
+      "official_url": "https://itstechnova.org/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Waterloo, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-22",
+      "deadline": null,
+      "end": "2027-01-24",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-makeathon9-mlsctiet-com",
+      "name": "Makeathon 9.0",
+      "organizer": "MLH 认证",
+      "official_url": "https://makeathon9.mlsctiet.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Patiala, IN",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-30",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-mchacks-ca",
+      "name": "McHacks 14",
+      "organizer": "MLH 认证",
+      "official_url": "https://mchacks.ca/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Montreal, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-16",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-nwhacks-io",
+      "name": "nwHacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://nwhacks.io/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Vancouver, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-16",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-polyhacks-io",
+      "name": "PolyHacks 2027",
+      "organizer": "MLH 认证",
+      "official_url": "https://polyhacks.io",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Montreal, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-30",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-qhacks-io",
+      "name": "QHacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://qhacks.io",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Kingston, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-29",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-rosehackucr-com",
+      "name": "RoseHack",
+      "organizer": "MLH 认证",
+      "official_url": "https://rosehackucr.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Riverside, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-30",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-sbhacks-com",
+      "name": "SB Hacks XIII",
+      "organizer": "MLH 认证",
+      "official_url": "https://sbhacks.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Isla Vista, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-09",
+      "deadline": null,
+      "end": "2027-01-10",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-th27-tamuhack-org",
+      "name": "TAMUhack 2027",
+      "organizer": "MLH 认证",
+      "official_url": "https://th27.tamuhack.org/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "College Station, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-30",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-uofthacks-com",
+      "name": "UofTHacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://uofthacks.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Toronto, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-15",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-www-deltahacks-com",
+      "name": "DeltaHacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://www.deltahacks.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Hamilton, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-09",
+      "deadline": null,
+      "end": "2027-01-10",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-www-hackhive-ca",
+      "name": "HackHive",
+      "organizer": "MLH 认证",
+      "official_url": "https://www.hackhive.ca/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Oshawa, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-29",
+      "deadline": null,
+      "end": "2027-01-31",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-www-hoyahacks-com",
+      "name": "Hoya Hacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://www.hoyahacks.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Washington, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-22",
+      "deadline": null,
+      "end": "2027-01-24",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-www-qwerhacks-com",
+      "name": "QWER Hacks",
+      "organizer": "MLH 认证",
+      "official_url": "https://www.qwerhacks.com/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "Los Angeles, US",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-16",
+      "deadline": null,
+      "end": "2027-01-17",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "mlh-www-shehacks-ca",
+      "name": "SheHacks+ 11",
+      "organizer": "MLH 认证",
+      "official_url": "https://www.shehacks.ca/",
+      "type": "黑客松",
+      "tags": [
+        "MLH",
+        "黑客松"
+      ],
+      "city": "London, CA",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-01-08",
+      "deadline": null,
+      "end": "2027-01-10",
+      "description": "MLH（Major League Hacking）官方认证黑客松，支持全球开发者/高校学生参与。",
+      "sources": [
+        {
+          "name": "MLH",
+          "url": "https://www.mlh.com/seasons/2027/events"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "tch-49",
+      "name": "西南大学AI开学季——校园智能体创新挑战赛",
+      "organizer": "西南大学人工智能学院、腾讯云黑客松",
+      "official_url": "https://wj.qq.com/s2/27844237/tk64/?wj_lang=zhs",
+      "type": "黑客松",
+      "tags": [
+        "腾讯云",
+        "官方赛事",
+        "黑客松"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "15000积分",
+      "start": "2026-10-14",
+      "deadline": "2026-10-31",
+      "end": "2026-12-30",
+      "description": "为深入贯彻国家教育数字化战略部署，落实人工智能赋能高等教育教学改革要求，推动\"以赛促学、以学促用\"的产教融合育人模式落地见效，西南大学人工智能学院联合腾讯云黑客松、WorkBuddy团队，计划于2026秋季开学季共同发起\"西南大学AI开学季——校园智能体创新挑战赛\"，面向全校学生开展AI应用作品征集评选，获奖学生将可创新获得学习任务置换、校级证书等奖励，有效推动人工智能通识教育从课堂走向实践，培育校园AI创新生态。",
+      "detail": "为深入贯彻国家教育数字化战略部署，落实人工智能赋能高等教育教学改革要求，推动\"以赛促学、以学促用\"的产教融合育人模式落地见效，西南大学人工智能学院联合腾讯云黑客松、WorkBuddy团队，计划于2026秋季开学季共同发起\"西南大学AI开学季——校园智能体创新挑战赛\"，面向全校学生开展AI应用作品征集评选，获奖学生将可创新获得学习任务置换、校级证书等奖励，有效推动人工智能通识教育从课堂走向实践，培育校园AI创新生态。",
+      "sources": [
+        {
+          "name": "腾讯云黑客松",
+          "url": "https://tch.cloud.tencent.com"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "tch-51",
+      "name": "四川美术学院AI开学季——校园智能体创新挑战赛",
+      "organizer": "四川美术学院设计学院、腾讯云黑客松、WorkBuddy",
+      "official_url": "https://wj.qq.com/s2/27844237/tk64/?wj_lang=zhs",
+      "type": "黑客松",
+      "tags": [
+        "腾讯云",
+        "官方赛事",
+        "黑客松"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "15000积分",
+      "start": "2026-10-19",
+      "deadline": "2026-11-30",
+      "end": "2026-12-21",
+      "description": "为深入贯彻国家教育数字化战略部署，落实人工智能赋能高等教育教学改革要求，推动\"以赛促学、以学促用\"的产教融合育人模式落地见效，四川美术学院设计学院联合腾讯云黑客松、WorkBuddy团队，计划于2026秋季开学季共同发起\"四川美术学院AI开学季——校园智能体创新挑战赛\"，面向全校学生开展AI应用作品征集评选，获奖学生将可创新获得学习任务置换、校级证书等奖励，有效推动人工智能通识教育从课堂走向实践，培育校园AI创新生态。",
+      "detail": "为深入贯彻国家教育数字化战略部署，落实人工智能赋能高等教育教学改革要求，推动\"以赛促学、以学促用\"的产教融合育人模式落地见效，四川美术学院设计学院联合腾讯云黑客松、WorkBuddy团队，计划于2026秋季开学季共同发起\"四川美术学院AI开学季——校园智能体创新挑战赛\"，面向全校学生开展AI应用作品征集评选，获奖学生将可创新获得学习任务置换、校级证书等奖励，有效推动人工智能通识教育从课堂走向实践，培育校园AI创新生态。",
+      "sources": [
+        {
+          "name": "腾讯云黑客松",
+          "url": "https://tch.cloud.tencent.com"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "tch-52",
+      "name": "西南政法大学AI开学季——校园智能体创新挑战赛",
+      "organizer": "西南政法大学、腾讯云黑客松、WorkBuddy",
+      "official_url": "https://wj.qq.com/s2/27844237/tk64/?wj_lang=zhs",
+      "type": "黑客松",
+      "tags": [
+        "腾讯云",
+        "官方赛事",
+        "黑客松"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "15000积分",
+      "start": "2026-10-19",
+      "deadline": "2026-11-30",
+      "end": "2026-12-22",
+      "description": "为深入贯彻国家教育数字化战略部署，落实人工智能赋能高等教育教学改革要求，推动\"以赛促学、以学促用\"的产教融合育人模式落地见效，西南政法大学联合腾讯云黑客松、WorkBuddy团队，计划于2026秋季开学季共同发起\"西南政法大学AI开学季——校园智能体创新挑战赛\"，面向全校学生开展AI应用作品征集评选，获奖学生将可创新获得学习任务置换、校级证书等奖励，有效推动人工智能通识教育从课堂走向实践，培育校园AI创新生态。",
+      "detail": "为深入贯彻国家教育数字化战略部署，落实人工智能赋能高等教育教学改革要求，推动\"以赛促学、以学促用\"的产教融合育人模式落地见效，西南政法大学联合腾讯云黑客松、WorkBuddy团队，计划于2026秋季开学季共同发起\"西南政法大学AI开学季——校园智能体创新挑战赛\"，面向全校学生开展AI应用作品征集评选，获奖学生将可创新获得学习任务置换、校级证书等奖励，有效推动人工智能通识教育从课堂走向实践，培育校园AI创新生态。",
+      "sources": [
+        {
+          "name": "腾讯云黑客松",
+          "url": "https://tch.cloud.tencent.com"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "tianchi-231573",
+      "name": "资金流入流出预测-挑战Baseline",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/231573",
+      "type": "数据算法赛",
+      "tags": [
+        "天池",
+        "金融"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": null,
+      "start": "2016-05-10",
+      "deadline": "2027-05-06",
+      "end": "2027-05-06",
+      "signup": "open",
+      "participants": 17082,
+      "description": "蚂蚁金服拥有上亿会员并且业务场景中每天都涉及大量的资金流入和流出，面对如此庞大的用户群，资金管理压力会非常大。在既保证资金流动性风险最小，又满足日常业务运转的情况下，精准地预测资金的流入流出情况变得尤为重要。",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "tianchi-532338",
+      "name": "【打榜赛】CCL25-Eval  任务2：第三届汉语框架语义解析评测",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532338",
+      "type": "数据算法赛",
+      "tags": [
+        "天池",
+        "自然语言处理"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "¥5,000",
+      "start": "2025-06-20",
+      "deadline": "2027-05-24",
+      "end": "2027-05-25",
+      "signup": "open",
+      "participants": 761,
+      "description": "框架语义解析（Frame Semantic Parsing，FSP）是一项基于框架语义学的细粒度语义分析任务，其目标是从句子中提取框架语义结构，实现对句子中事件或情境的深层理解。框架语义解析对阅读理解、文本摘要、关系抽取等下游任务具有重要意义。",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 5000
+    },
+    {
+      "id": "tianchi-532510",
+      "name": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532510",
+      "type": "数据算法赛",
+      "tags": [
+        "天池",
+        "自然语言处理",
+        "大语言模型"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "¥20,000",
+      "start": "2026-10-01",
+      "deadline": "2026-12-31",
+      "end": "2026-12-31",
+      "signup": "open",
+      "participants": 3755,
+      "description": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取\n题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取\n或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 20000
+    },
+    {
+      "id": "tianchi-532512",
+      "name": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532512",
+      "type": "数据算法赛",
+      "tags": [
+        "天池",
+        "医疗健康",
+        "自然语言处理",
+        "大语言模型"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": null,
+      "start": "2026-10-03",
+      "deadline": "2027-09-30",
+      "end": "2027-09-30",
+      "signup": "open",
+      "participants": 696,
+      "description": "第十二届中国健康信息处理大会（CHIP 2026）评测-赛后评测",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "tianchi-532515",
+      "name": "OpenLET 具身智能挑战赛",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532515",
+      "type": "数据算法赛",
+      "tags": [
+        "天池",
+        "机器人",
+        "工业制造",
+        "第三方竞赛"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "¥500,000",
+      "start": "2026-09-23",
+      "deadline": "2027-05-31",
+      "end": "2027-05-31",
+      "signup": "open",
+      "participants": 561,
+      "description": "OpenLET 具身智能挑战赛面向高校实验室、企业研发团队与个人开发者，赛事按赛季组织，围绕真实工业任务开放数据、工具与评测支持。参赛队伍可在赛季内持续提交、改进方案，参与月度揭榜与季度评选。首阶段安排冬季仿真赛、春季仿真与真机赛，优秀队伍可争取全球总决赛参赛资格。",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 500000
+    },
+    {
+      "id": "tianchi-532537",
+      "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532537",
+      "type": "数据算法赛",
+      "tags": [
+        "天池"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "¥100,000",
+      "start": "2026-11-30",
+      "deadline": "2027-02-15",
+      "end": "2027-03-11",
+      "signup": "open",
+      "participants": 614,
+      "description": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）。面向工程档案整理与改造设计中的图纸复用需求，参赛团队研发工程图纸矢量重建智能体：以工程图纸PNG图像及配套说明为输入，完成图像解析、图元重建、工程语义标注、文字识别与结果校验，输出可编辑、可检索的SVG矢量图纸，任务涵盖建筑施工图与结构施工图。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 100000
+    },
+    {
+      "id": "tianchi-532538",
+      "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+      "organizer": "阿里云天池",
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532538",
+      "type": "数据算法赛",
+      "tags": [
+        "天池"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "¥100,000",
+      "start": "2026-11-30",
+      "deadline": "2027-02-15",
+      "end": "2027-03-11",
+      "signup": "open",
+      "participants": 400,
+      "description": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、门、窗与幕墙、楼梯、栏杆八类构件。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
+      "sources": [
+        {
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/activeList"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 100000
+    },
+    {
+      "id": "modelscope-342",
+      "name": "FlagOS开放计算全球挑战赛S2",
+      "organizer": "众智FlagOS社区",
+      "official_url": "https://modelscope.cn/events/342",
+      "type": "AI大模型赛",
+      "tags": [
+        "魔搭",
+        "llm"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "200w",
+      "start": "2026-07-19",
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "由众智FlagOS社区主办的一项多赛季、综合性赛事。大赛鼓励开发者基于统一AI系统软件栈FlagOS的能力进行创作实战和创新探索，促进AI开发者能力提升，推动开放计算生态的蓬勃发展。",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 2000000
+    },
+    {
+      "id": "modelscope-418",
+      "name": "组队【测试专用】",
+      "organizer": "魔搭社区",
+      "official_url": "https://modelscope.cn/events/418",
+      "type": "创意应用赛",
+      "tags": [
+        "魔搭",
+        "application"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": null,
+      "start": "2026-11-06",
+      "deadline": "2026-12-31",
+      "end": null,
+      "description": "方便大家组队\n比赛官网：https://modelscope.cn/active/AIstudio",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "modelscope-443",
+      "name": "2026 高德空间智能开发者大赛正式开启！",
+      "organizer": "高德开放平台",
+      "official_url": "https://modelscope.cn/events/443",
+      "type": "创意应用赛",
+      "tags": [
+        "魔搭",
+        "application"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": null,
+      "start": "2026-11-23",
+      "deadline": "2026-12-27",
+      "end": null,
+      "description": "今年高德空间智能开发者大赛迎来全新挑战，以「探图者计划」为赛事主题，开启面向高德千舆空间智能开放平台的特别挑战赛季，邀请开发者用 AI探索真实世界，将空间智能融入更多创新应用。",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "modelscope-450",
+      "name": "AIGC 赏金猎人计划 · 第二期",
+      "organizer": "新影力人工智能公共数据平台",
+      "official_url": "https://modelscope.cn/events/450",
+      "type": "AI创作赛",
+      "tags": [
+        "魔搭",
+        "aigc-generation"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "4,000 元奖金池",
+      "start": "2026-12-04",
+      "deadline": "2026-12-25",
+      "end": null,
+      "description": "用故事展示能力，带着作品谈合作。叙事自由创作 × 叙事广告双赛道，6 个获奖名额，双赛道现金奖金共 4,000 元，并提供 AIX 会员、征片咨询、发展咨询、联名周边及首页曝光权益。60 秒至 5 分钟横屏短片，至少 1080P。",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 4000
+    },
+    {
+      "id": "modelscope-451",
+      "name": "Build on SGLang 线上黑客松",
+      "organizer": "SGLang、Datawhale、AMD、魔搭",
+      "official_url": "https://modelscope.cn/events/451",
+      "type": "黑客松",
+      "tags": [
+        "魔搭",
+        "hackathon"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "现金+显卡+AMD开发者云积分+魔搭魔粒",
+      "start": "2026-12-05",
+      "deadline": "2027-01-05",
+      "end": null,
+      "description": "Build on SGLang 线上黑客松",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "modelscope-455",
+      "name": "魔搭 AI 公开赛2027",
+      "organizer": "魔搭社区",
+      "official_url": "https://modelscope.cn/events/455",
+      "type": "黑客松",
+      "tags": [
+        "魔搭",
+        "hackathon"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
+      "start": "2026-12-11",
+      "deadline": "2027-01-10",
+      "end": null,
+      "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。\n参赛要求：1–3 人组队。如需组队，请点击【组队】。\n不止于使用。来魔搭 AI 公开赛，去贡献，去引领。",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "modelscope-463",
+      "name": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
+      "organizer": "魔搭社区、QwenPaw、AgentScope Platform",
+      "official_url": "https://modelscope.cn/events/463",
+      "type": "创意应用赛",
+      "tags": [
+        "魔搭",
+        "application"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "¥20,000 Token奖池",
+      "start": "2026-12-12",
+      "deadline": "2027-01-12",
+      "end": null,
+      "description": "今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。",
+      "sources": [
+        {
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/active"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-baidu778",
+      "name": "基于文心CV大模型的智慧城市视觉多任务识别",
+      "organizer": "百度AI STUDIO",
+      "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/778/0/introduction",
+      "type": "AI大模型赛",
+      "tags": [
+        "机器学习/AI",
+        "计算机视觉",
+        "DevOps"
+      ],
+      "city": "线上",
+      "prize": null,
+      "start": "2023-02-16",
+      "deadline": null,
+      "end": "2030-12-31",
+      "signup": "open",
+      "description": "",
+      "detail": "$19",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/baidu778"
+        }
+      ],
+      "region": "国内",
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-baidu782",
+      "name": "飞桨学习赛：能源AI挑战赛——异常检测赛",
+      "organizer": "百度AI STUDIO",
+      "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/782/0/introduction",
+      "type": "AI大模型赛",
+      "tags": [
+        "机器学习/AI",
+        "计算机视觉",
+        "区块链"
+      ],
+      "city": "线上",
+      "prize": null,
+      "start": "2023-02-17",
+      "deadline": null,
+      "end": "2030-12-31",
+      "signup": "open",
+      "description": "",
+      "detail": "# 学习赛简介\n\n🚀 飞桨（PaddlePaddle）学习赛由百度飞桨于2019年发起，面向全球AI开发者。赛题范围广，涵盖多个领域，旨在通过长期发布的经典比赛项目，为开发者提供学习锻炼机会，助力大家在飞桨大赛中获得骄人成绩。\n\n## 赛题背景\n\n🌍 汽车产业正在经历巨大变革，新能源汽车市场规模持续扩大，电池安全问题日益引发重视。电池异常检测面临着汽车数据质量差、检出率低、误报率高、大量无效报警无法直接自动化运维等问题。\n\n## 比赛任务\n\n💡 本次赛题任务为“挑选出异常的电池数据”，选手在训练集对数据进行分析，选取特征，训练并优化模型等，最终需要检出测试集中的异常充电数据，保证较高的检出和较低的误报，评分会使用综合指标AUC。\n\n## 评测指标\n\n📈 评价指标：AUC（area under curve），用于分类任务，取值范围在0.5和1之间。AUC越接近1.0，检测方法真实性越高；等于0.5时，则真实性最低，无应用价值。\n\n## 参赛方式\n\n👨‍💻 参赛对象：本次比赛面向全社会开放，不限年龄、身份、国籍，相关领域的个人、高等学校、科研机构、企业单位、初创团队等人员均可报名参赛。\n\n## 参赛要求\n\n✅ 参赛选手报名必须保证提供的个人信息真实、准确、有效。\n\n✅ 本次比赛要求选手使用飞桨 PaddlePaddle 2.0 及以上版本生成端到端深度学习模型。\n\n✅ 参赛队伍命名中不可出现“飞桨官方”、“Paddle官方”、“官方baseline”等字样。\n\n## 时间安排\n\n（未提供时间安排信息）\n\n## 奖金\n\n（未提供奖金信息）\n\n## 重要细节\n\n📚 百度飞桨学习赛不收取任何报名费用。\n\n🤝 百度在法律法规许可范围内对本比赛规程享有解释权。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/baidu782"
+        }
+      ],
+      "region": "国内",
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-baidu797",
+      "name": "飞桨学习赛：英雄联盟大师预测",
+      "organizer": "百度AI STUDIO",
+      "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/797/0/introduction",
+      "type": "数据算法赛",
+      "tags": [
+        "机器学习/AI",
+        "游戏",
+        "计算机视觉"
+      ],
+      "city": "线上",
+      "prize": null,
+      "start": "2023-02-17",
+      "deadline": null,
+      "end": "2030-12-31",
+      "signup": "open",
+      "description": "",
+      "detail": "$19",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/baidu797"
+        }
+      ],
+      "region": "国内",
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-baidu803",
+      "name": "飞桨学习赛：个贷违约预测",
+      "organizer": "百度AI STUDIO",
+      "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/803/0/introduction",
+      "type": "数据算法赛",
+      "tags": [
+        "机器学习/AI",
+        "金融科技",
+        "区块链"
+      ],
+      "city": "线上",
+      "prize": null,
+      "start": "2023-02-17",
+      "deadline": null,
+      "end": "2030-12-31",
+      "signup": "open",
+      "description": "",
+      "detail": "# 飞桨学习赛简介\n\n🚀 飞桨（PaddlePaddle）是中国首个开源开放、技术领先、功能完备的产业级深度学习平台，由百度多年深度学习技术研究和业务应用积累而成。飞桨学习赛由百度飞桨于2019年发起，旨在为全球AI开发者提供学习锻炼机会，助力大家在飞桨大赛中获得优异成绩。\n\n## 赛程赛制\n\n🎯 飞桨学习赛面向全社会公开报名，无初赛、复赛，每月评比一次。每月竞赛周期为当月1日至最后1日，选手每天最多可提交5次作品，系统自动选取最高成绩作为榜单记录。\n\n## 参赛方式\n\n🤝 本次比赛面向全社会开放，不限年龄、身份、国籍，个人、高校、科研机构、企业单位、初创团队等均可报名参赛。\n\n## 参赛要求\n\n✅ 参赛选手需使用飞桨PaddlePaddle 2.0及以上版本生成端到端深度学习模型，所有参赛选手可无限使用AI Studio平台提供的训练资源。\n\n## 数据集介绍\n\n📚 训练数据包括个人贷款违约记录数据（train_public.csv）和网络信用贷产品违约记录数据（train_internet_public.csv），测试数据为test_public.csv。\n\n## 评价指标\n\n📈 本次挑战以AUC作为衡量标准，AUC值越大，预测越准确。\n\n## 其他\n\n🛠️ 百度飞桨学习赛不收取任何报名费用，百度在法律法规许可范围内对本比赛规程享有解释权。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/baidu803"
+        }
+      ],
+      "region": "国内",
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-hackculture_hackathons_adaptive_intelligence_challenge",
+      "name": "自适应智能挑战",
+      "organizer": "ADAPTION、HACKCULTURE",
+      "official_url": "https://hackculture.io/hackathons/adaptive-intelligence-challenge",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "计算机视觉"
+      ],
+      "city": "线上",
+      "prize": "¥26,000",
+      "start": "2026-11-19",
+      "deadline": null,
+      "end": "2026-12-21",
+      "signup": "open",
+      "description": "",
+      "detail": "# 自适应智能挑战\n\n## 比赛简介\n🚀 **自适应智能挑战** 是由 Adaption 公司举办的全球黑客马拉松，旨在鼓励构建者、研究人员、工程师和领域专家通过 Adaption 的自适应智能系统构建自定义模型。该挑战的目标是设定新的最先进基准，并公开发布权重。\n\n**背景**：今天的 AI 系统通常昂贵、静态且难以改变。Adaption 致力于构建一个全栈平台，用于自定义模型训练、数据优化和推理时的持续学习。\n\n**目的**：通过这个挑战，Adaption 希望激发参与者创新，构建能够适应特定用例的自定义模型。\n\n**主要内容**：\n- **构建自定义模型**：从数据到发布，使用 Adaption 的自适应智能系统从头开始构建。\n- **数据准备**：使用自适应数据将原始文档转换为训练数据，并支持多语言数据集。\n- **模型定制**：使用 AutoScientist 定义结果，并优化训练数据和配方。\n- **分析和可视化**：使用可视化工具深入挖掘数据，识别模式。\n- **发布**：将开放权重发布到 Hugging Face 和 Kaggle。\n\n## 时间安排\n📅 **注册**：2026年11月19日 - 2026年12月21日\n📅 **构建 & 最终提交**：2026年12月10日至17日\n📅 **评估与评审**：2026年12月18日至19日\n📅 **公布前10名表现者**：2026年12月19日\n📅 **公布获胜者**：2026年12月20日至21日\n\n## 奖金\n💳 **总奖金**：₹ 3,00,000（现金和积分）\n\n## 要求\n✅ **个人参与**：每个参与者单独注册和提交。\n✅ **注册**：在 HackCulture 平台上注册，并在 Adaption 上创建账户。\n✅ **提交**：提交想法描述、Kaggle 和 Hugging Face 链接、项目存储库等。\n\n## 重要细节\n- **主题**：构建并发布您的模型。\n- **合作伙伴**：Adaption 和 HackCulture。\n- **资格**：全球开放，面向在职专业人士。\n- **规则**：包括资格与注册、原创作品、提交指南、评审标准、行为准则、技术要求、验证与取消资格、主办方权利等。\n- **支持**：HackCulture 团队提供支持。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_adaptive_intelligence_challenge"
+        }
+      ],
+      "region": "国际",
+      "mode": "线上",
+      "prize_cny": 26000
+    },
+    {
+      "id": "ch-hackculture_hackathons_tech4bharat_gavs_hackathon",
+      "name": "GAVS黑客马拉松",
+      "organizer": "AN INITIATIVE OF KARNATAKA ARYA VYSYA MAHASABHA、HACKCULTURE",
+      "official_url": "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "社会公益",
+        "区块链"
+      ],
+      "city": "班加罗尔宫殿，2026年12月27日",
+      "prize": "¥130,100",
+      "start": "2026-10-12",
+      "deadline": null,
+      "end": "2026-12-27",
+      "signup": "open",
+      "description": "",
+      "detail": "# GAVS Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Tech4Bharat GAVS Hackathon** 是一个由卡纳塔克邦阿约维萨马哈萨巴哈倡议举办的技术黑客马拉松，旨在为印度农村社区、企业家和小企业面临的现实挑战构建解决方案。该活动是2026年全球加速器愿景峰会（GAVS）的一部分，汇集了学生团队，利用代理人工智能和适用人工智能系统开发实用、可扩展的解决方案。\n\n**背景**： \n- 活动由卡纳塔克邦阿约维萨马哈萨巴哈倡议，旨在解决印度农村社区和小企业面临的挑战。\n- 全球加速器愿景峰会（GAVS）旨在促进创业、领导力和包容性增长。\n\n**目的**：\n- 鼓励学生创新者开发实用和可扩展的技术解决方案。\n- 解决印度农村社区和小企业面临的现实挑战。\n\n**主要内容**：\n- 围绕农村商业、农业、金融、就业、住房和物流等领域的问题构建解决方案。\n- 解决方案需适用于低学历、有限连接和低成本手机的人群。\n- 活动将在班加罗尔宫殿举行，决赛将在2026年12月27日进行。\n\n## 2. 时间安排\n📅 **注册和团队组建**： 2026年10月12日 - 2026年11月10日\n📅 **灵感提交**： 2026年10月12日 - 2026年11月15日\n📅 **原型开发**： 2026年11月23日 - 2026年12月15日\n📅 **决赛和展示**： 2026年12月27日\n\n## 3. 奖金\n💳 **奖金池**： 总计150万卢比\n- 冠军：30万卢比\n- 一等奖：10万卢比\n- 二等奖：5万卢比\n\n## 4. 要求\n✅ **团队要求**： 1-4名成员\n✅ **参与者要求**： 来自印度的STEM学生\n✅ **技术要求**： 使用代理人工智能或适用人工智能系统开发解决方案\n\n## 5. 重要细节\n- **地点**： 班加罗尔宫殿\n- **合作伙伴**： GAVS、Karnataka Arya Vysya Mahasabha、RV College of Engineering、JanAI、Lyzr、HackCulture\n- **联系方式**： tech4bharath@rvce.edu.in、support@hackculture.in",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_tech4bharat_gavs_hackathon"
+        }
+      ],
+      "region": "国际",
+      "mode": "线下",
+      "prize_cny": 130100
+    },
+    {
+      "id": "ch-innocentive8357837bcac442cb9d54c82c8545694b",
+      "name": "InoCrowd挑战——提升中高压电缆联合敷设",
+      "organizer": null,
+      "official_url": "https://challenge-center.community.innocentive.com/challenge/8357837bcac442cb9d54c82c8545694b",
+      "type": "数据算法赛",
+      "tags": [
+        "工程开发",
+        "机器学习/AI"
+      ],
+      "city": "线上",
+      "prize": null,
+      "start": "2026-12-14",
+      "deadline": null,
+      "end": "2027-02-28",
+      "signup": "open",
+      "description": "",
+      "detail": "# 比赛内容概括\n\n## 1. 比赛简介\n🚀 **背景**：EDP，欧洲领先的能源公司之一，在葡萄牙、西班牙和巴西管理超过39万公里的电力网络。地下电网占当前网络的20%以上，重点在于增长，包括密集城市地区和作为应对极端天气事件的弹性措施。\n\n🎯 **目的**：寻找自动化和工业化中高压地下电力电缆接头安装的解决方案，以减少对高度专业化的手工劳动的依赖，提高安装质量和效率。\n\n**主要内容**：\n- **挑战**：EDP寻求创新解决方案，以自动化、简化和工业化中高压地下电力电缆接头的准备和执行。\n- **关键操作**：识别和测量电缆层、移除外护套、准备和完成绝缘表面、切割、清洁和准备导体、电气连接、安装电场控制系统、重建绝缘、密封、验证和记录最终质量。\n- **环境条件**：在沟渠、人孔、技术画廊和其他封闭空间中进行，在困难的环境条件下，在有限的停机窗口内。\n- **评估标准**：电气、机械和尺寸质量、安全性和人体工程学、安装性能。\n\n## 2. 时间安排\n📅 **截止日期**：2027年2月28日晚上10:59（伦敦/里斯本时间）。\n\n## 3. 奖金\n💳 **奖金信息**：未提供。\n\n## 4. 要求\n📚 **解决方案要求**：\n- 技术成熟度水平（TRL）6-9。\n- 提供详细的技术描述、自动化或简化的工艺阶段、适用电压范围、兼容的电缆类型、材料和横截面积等。\n\n## 5. 重要细节\n⚙️ **重要细节**：\n- 概念验证应与EDP团队和/或承包商合作执行。\n- 提交的提案必须用英语书写。\n- 每位申请人应提供解决方案的技术描述、适用电压范围、兼容的电缆类型、材料和横截面积等。\n- 了解更多关于解决方案要求和排除标准，请访问InoCrowd挑战页面。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/innocentive8357837bcac442cb9d54c82c8545694b"
+        }
+      ],
+      "region": "国内",
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-luma5bc01b356f7279d9752fe82be8f8ba8f",
+      "name": "被YC拒绝？好。赢得Hackyard House座位",
+      "organizer": "HACKYARD",
+      "official_url": "https://luma.com/m991q792",
+      "type": "AI大模型赛",
+      "tags": [
+        "机器学习/AI"
+      ],
+      "city": "线上",
+      "prize": null,
+      "start": "2026-12-16",
+      "deadline": null,
+      "end": "2026-12-27",
+      "signup": "open",
+      "description": "",
+      "detail": "# 比赛简介\n\n🚀 **Hackyard Hackathon** 是一个专为印度创始人举办的黑客马拉松活动，旨在为那些致力于构建全球人工智能和深度技术公司的创始人提供一个展示自己才华的平台。该活动由Hackyard主办，旨在鼓励创新思维，推动技术发展。\n\n**背景**：随着全球科技行业的快速发展，人工智能和深度技术成为了热门领域。Hackyard Hackathon希望通过这个活动，激发印度创始人的创新潜力，推动他们在全球科技舞台上崭露头角。\n\n**目的**：\n- 鼓励印度创始人探索人工智能和深度技术领域。\n- 为参与者提供一个展示自己才华和项目的平台。\n- 促进全球科技交流与合作。\n\n**主要内容**：\n- 参与者将有机会开发基于人工智能和深度技术的创新项目。\n- 活动将提供丰富的资源和支持，包括技术指导、导师辅导和资金支持。\n- 最终，优秀项目将有机会在Hackyard Demo Day上进行展示，并赢得Hackyard House座位和福利。\n\n# 要求\n\n✅ 参赛者需为印度创始人，致力于构建全球人工智能和深度技术公司。\n✅ 参赛者需在申请截止日期前提交项目提案。\n✅ 参赛者需参加Hackathon活动，并完成项目开发。\n\n# 重要细节\n\n- **申请截止**：12月27日\n- **报名费**：₹30K\n- **奖金**：获奖者将获得Hackyard House座位、Demo Day展示机会和福利。\n- **更多详情**：请访问 [hackyard.org/events](https://hackyard.org/events) 了解更多信息。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/luma5bc01b356f7279d9752fe82be8f8ba8f"
+        }
+      ],
+      "region": "国际",
+      "mode": "线上",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-luma64e36bd8071c38c5ebb367b995970710",
+      "name": "暗工厂黑客马拉松与BAND",
+      "organizer": "STARFIELD LABS",
+      "official_url": "https://luma.com/4fw5le2e",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "计算机视觉",
+        "DevOps"
+      ],
+      "city": "线上",
+      "prize": "¥25,200",
+      "start": "2026-12-14",
+      "deadline": null,
+      "end": "2026-12-21",
+      "signup": "open",
+      "description": "",
+      "detail": "$19",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/luma64e36bd8071c38c5ebb367b995970710"
+        }
+      ],
+      "region": "国际",
+      "mode": "线上",
+      "prize_cny": 25200
+    },
+    {
+      "id": "ch-lumaevt-0A5NEDC6uU24lao",
+      "name": "任务控制黑客马拉松",
+      "organizer": "SPACEFAST、AUTOMATTIC EVENTS、NATALIE ROSTON",
+      "official_url": "https://luma.com/z93jj7oa",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "新手友好",
+        "开放式"
+      ],
+      "city": "旧金山，加州",
+      "prize": null,
+      "start": "2027-01-09",
+      "deadline": null,
+      "end": "2027-01-10",
+      "signup": "upcoming",
+      "description": "",
+      "detail": "# Mission Control Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：Mission Control Hackathon 是一场由 Automattic Events 主办，与 Spacefast、Linq 和 Anthropic 合作的大型黑客马拉松活动。该活动旨在提供一个平台，让参与者从零开始，在一天内将一个想法转化为可分享的网站或应用。\n\n🌍 **背景**：随着人工智能技术的飞速发展，越来越多的创新项目涌现。Mission Control Hackathon 正是为了鼓励创新，激发开发者们的潜能，共同探索人工智能的无限可能。\n\n🎯 **目的**：通过这次黑客马拉松，主办方希望参与者能够：\n\n- **提升技能**：在短时间内学习并应用新的技术和工具。\n- **团队合作**：与来自不同背景的开发者合作，共同解决问题。\n- **展示成果**：将创意转化为实际可用的项目。\n\n## 2. 时间安排\n📅 **日期**：2027年1月9日（星期六）\n🕒 **时间**：上午10点至下午5点（PT）\n\n## 3. 奖金\n💳 **奖金信息**：本次活动不提供现金奖金，但参与者将有机会获得以下奖励：\n\n- **Claude代币**：由 Anthropic 提供。\n- **周边产品**：来自 Spacefast、Linq 和 Anthropic。\n- **指导**：遇到困难时提供专业指导。\n- **展示机会**：在活动结束时展示所建项目。\n\n## 4. 要求\n📚 **参与者要求**：\n\n- **无需编程经验**：无论是否具备编程背景，均可参与。\n- **笔记本电脑**：参与者需自备笔记本电脑。\n- **想法**：可自带想法，或现场寻找合作伙伴共同构思。\n\n## 5. 重要细节\n🤝 **合作机构**：Spacefast、Linq 和 Anthropic\n⚙️ **活动地点**：Automattic SF办公室，旧金山（批准后共享具体地址）\n👨‍💻 **远程参与**：无法前往旧金山？Discord 将提供远程通道，可在任何地方与我们同步构建。\n🛠️ **所需物品**：笔记本电脑和想法（可选）",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/lumaevt-0A5NEDC6uU24lao"
+        }
+      ],
+      "region": "国际",
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-lumaevt-6JqxxX7a4KjRUAf",
+      "name": "每月黑客松：AI代理黑客松系列",
+      "organizer": "TECHEQUITY AI - SILICON VALLEY、TECHEQUITY AI、SHEENA TU、MAHAN SOLTANZADEH、DAVE NIELSEN、SILICON VALLEY AI HUB",
+      "official_url": "https://luma.com/equitech-hackathon-01-12-27",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "计算机视觉"
+      ],
+      "city": "135宪法大道，门洛帕克，加州，94025，美国",
+      "prize": null,
+      "start": "2027-01-12",
+      "deadline": null,
+      "end": "2027-01-13",
+      "signup": "upcoming",
+      "description": "",
+      "detail": "$14",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/lumaevt-6JqxxX7a4KjRUAf"
+        },
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/lumaevt-iOKzO5QEKBA1yjI"
+        }
+      ],
+      "region": "国际",
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-lumaevt-E7jy1KFGDI23ObH",
+      "name": "ShipIt 2027 — 构建与发射黑客松",
+      "organizer": "PERSONAL、SEIYA NAKAMURA",
+      "official_url": "https://luma.com/kw7wsqax",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "开放式",
+        "新手友好"
+      ],
+      "city": "加州伯克利",
+      "prize": null,
+      "start": "2027-01-10",
+      "deadline": null,
+      "end": "2027-01-15",
+      "signup": "upcoming",
+      "description": "",
+      "detail": "# ShipIt 2027 — Build & Launch Hackathon\n\n## 比赛简介\n🚀 **ShipIt 2027 — Build & Launch Hackathon** 是一场由Seiya Nakamura主办的创新挑战赛，旨在鼓励开发者、设计师和创业者在短时间内创造出具有实际应用价值的创新项目。比赛背景源于对技术创新和创业精神的推崇，目的是激发参赛者的创造力和团队协作能力，推动科技领域的创新与发展。\n\n比赛的主要内容涵盖以下几个方面：\n- **项目开发**：参赛者需要在规定时间内开发一个具有创新性的项目。\n- **团队协作**：鼓励个人或团队形式参赛，强调团队合作的重要性。\n- **实际应用**：项目需具有实际应用价值，能够解决现实问题或提供新的解决方案。\n- **展示与评审**：比赛结束后，参赛者需向评审团展示他们的项目，并接受评审。\n\n## 时间安排\n📅 **比赛时间**：1月10日星期日 0:00 - 1月15日 0:00\n📍 **地点**：Berkeley, CA\n\n## 要求\n✅ **参赛资格**：报名需审核，确保参赛者具备一定的技术背景和创新能力。\n✅ **参赛形式**：个人或团队形式参赛，团队人数不限。\n✅ **项目要求**：项目需具有创新性、实际应用价值，且在规定时间内完成。\n\n## 重要细节\n- **评审标准**：评审团将根据项目的创新性、技术实现、实际应用价值等方面进行评分。\n- **奖项设置**：比赛将设置多个奖项，包括最佳创新奖、最佳技术实现奖、最佳团队奖等。\n- **后续支持**：获奖项目将获得一定的资金支持和资源对接，助力项目进一步发展。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/lumaevt-E7jy1KFGDI23ObH"
+        }
+      ],
+      "region": "国际",
+      "mode": "线下",
+      "prize_cny": 0
+    },
+    {
+      "id": "ch-lumaevt-ycJOyyLeDCDrmgG",
+      "name": "搜索黑客2.0",
+      "organizer": "TELEM AI EVENTS、TALIYAH HUANG、MOHAN ZHANG、VADIM VOZMITSEL",
+      "official_url": "https://luma.com/telem-prtl",
+      "type": "黑客松",
+      "tags": [
+        "机器学习/AI",
+        "计算机视觉"
+      ],
+      "city": "旧金山，加州",
+      "prize": "¥10,800",
+      "start": "2027-01-24",
+      "deadline": null,
+      "end": "2027-01-25",
+      "signup": "upcoming",
+      "description": "",
+      "detail": "# SearchHack 2.0 比赛内容概括\n\n## 1. 比赛简介\nSearchHack 2.0 是一场由 Telem AI Events 主办的技术挑战赛。该比赛旨在鼓励全球开发者利用人工智能技术，特别是搜索和推荐算法，来创造创新的应用和解决方案。比赛背景是当前互联网搜索和推荐系统在效率和用户体验方面的挑战，目的在于激发创新思维，推动人工智能技术在搜索领域的应用。\n\n**主要内容**:\n- **挑战主题**: 参赛者需要开发一个基于人工智能的搜索或推荐系统，该系统可以解决现实世界中的搜索和推荐问题。\n- **技术要求**: 参赛者可以使用任何编程语言和工具，但必须使用人工智能技术，如机器学习、深度学习等。\n- **提交形式**: 参赛者需提交一个可运行的系统或应用程序，并附上详细的文档说明其设计、实现和测试过程。\n\n## 2. 时间安排\n（此部分内容未提供，故不输出）\n\n## 3. 奖金\n（此部分内容未提供，故不输出）\n\n## 4. 要求\n- **参赛资格**: 全球任何年龄和背景的开发者均可参加。\n- **参赛方式**: 通过 Telem AI Events 的官方网站注册并提交参赛作品。\n- **截止日期**: 参赛作品需在规定时间内提交，具体截止日期未提供。\n\n## 5. 重要细节\n- **技术支持**: Telem AI Events 将提供技术支持，帮助参赛者解决开发过程中遇到的问题。\n- **评审标准**: 评审团将根据创新性、技术实现、用户体验和文档完整性等方面进行评分。\n- **后续活动**: 比赛结束后，优秀作品将有机会在 Telem AI Events 的平台上展示，并可能获得进一步的合作机会。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/lumaevt-ycJOyyLeDCDrmgG"
+        }
+      ],
+      "region": "国际",
+      "mode": "线下",
+      "prize_cny": 10800
+    },
+    {
+      "id": "ch-urls32a1116f2ac967074e60a54e8ea024a6",
+      "name": "OPC超级个体大赛全国报名开启！",
+      "organizer": "华是学院",
+      "official_url": "https://mp.weixin.qq.com/s/xP6E0AxHMMUinFO3BV9H1Q",
+      "type": "数据算法赛",
+      "tags": [
+        "机器学习/AI",
+        "社会公益",
+        "教育"
+      ],
+      "city": "上海",
+      "prize": null,
+      "start": "2026-12-01",
+      "deadline": null,
+      "end": "2027-01-10",
+      "signup": "open",
+      "description": "",
+      "detail": "# OPC超级个体创新创业大赛\n\n## 1. 比赛简介\n为响应国家“人工智能+”行动和工信部支持一人公司、超级个体发展的部署，落实上海市“十五五”规划打造OPC创新创业生态的要求，华是学院MBA联合多方资源举办OPC超级个体创新创业大赛。该大赛旨在发现、培育和孵化具有原创性、AI实质贡献和发展潜力的创新项目，为参赛者提供全链条支持，包括市场合作、落地培育和持续成长。\n\n## 2. 时间安排\n- **全国报名**：即日起至2027年1月10日\n- **线上初赛**：2027年1月上旬\n- **线下复赛**：2027年1月下旬\n- **60强公示与尽调**：复赛后\n- **总决赛**：2027年\n\n## 3. 奖金\n- **一等奖**：每赛道1名，奖金50,000元\n- **二等奖**：每赛道2名，奖金20,000元\n- **三等奖**：每赛道3名，奖金10,000元\n\n## 4. 要求\n- **参赛范围**：一人公司（OPC）、独立开发者、设计与内容创作者、高校师生、开源贡献者、创新创业团队\n- **团队规模**：以团队名义参赛的，项目核心参赛成员原则上不超过5人；以企业名义参赛的，企业全职人员不超过10人。\n- **项目要求**：项目须具有明确的目标用户、应用场景或产业合作方向，并已形成可运行或可演示的产品原型、内容作品、工具流程、实验成果或可核验的服务案例。\n\n## 5. 重要细节\n- **赛道设置**：AI软件创新与应用服务、AIGC内容创作、AI智能硬件及设计\n- **奖项与权益**：现金奖励、算力支持、Token补贴、创业支持、展示通道、Token普惠支持、市场拓展支持、投资机构对接、品牌传播支持、OPC成长服务\n- **组织架构**：主办单位包括上海市经济和信息化委员会、上海市徐汇区人民政府等，承办单位为上海市中小企业发展服务中心等。\n- **合作伙伴**：上海银行股份有限公司、上海国投赋能、SSCILF、上海科创SHA、上海国投先导、孚腾资本等。",
+      "sources": [
+        {
+          "name": "AI赛事通",
+          "url": "https://www.competehub.dev/zh/competitions/urls32a1116f2ac967074e60a54e8ea024a6"
+        }
+      ],
+      "region": "国内",
+      "mode": "线下",
+      "prize_cny": 0
+    }
+  ]
+}
