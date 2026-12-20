@@ -1,7 +1,8 @@
 (function () {
   "use strict";
 
-  const DATA = window.__DATA__ || { updated: "", total: 0, sources: [], competitions: [] };
+  function boot(DATA) {
+  DATA = DATA || { updated: "", total: 0, sources: [], competitions: [] };
   const TODAY = new Date();
   TODAY.setHours(0, 0, 0, 0);
   const MS_DAY = 864e5;
@@ -209,6 +210,7 @@
   const sourceCounts = {};
   comps.forEach((c) => { (c.sources || []).forEach((s) => { sourceCounts[s.name] = (sourceCounts[s.name] || 0) + 1; }); });
   const sourceSelect = document.getElementById("source-select");
+  sourceSelect.innerHTML = '<option value="all">全部平台</option>';
   Object.keys(sourceCounts).sort((a, b) => sourceCounts[b] - sourceCounts[a]).forEach((name) => {
     const opt = document.createElement("option");
     opt.value = name;
@@ -787,4 +789,16 @@
 
   syncFilterUI();
   render();
+  }
+
+  // Over HTTP(S), always fetch fresh competitions.json with cache:no-store to bypass browser/CDN script cache;
+  // fall back cleanly to window.__DATA__ (e.g. offline or file://).
+  if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+    fetch("data/competitions.json?t=" + Date.now(), { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
+      .then((fresh) => boot(fresh))
+      .catch(() => boot(window.__DATA__));
+  } else {
+    boot(window.__DATA__);
+  }
 })();
