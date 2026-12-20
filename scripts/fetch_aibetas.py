@@ -6,8 +6,20 @@ from datetime import date
 
 from common import classify_type, clean_html, fetch, write_source
 
-API = "https://www.aibetas.com/wp-json/wp/v2/competition?per_page=100&page={page}&_fields=id,link,title,excerpt,acf"
+API = "https://www.aibetas.com/wp-json/wp/v2/competition?per_page=100&page={page}&_fields=id,link,title,excerpt,content,acf"
 TYPES = {"AI应用": "创意应用赛"}
+
+
+def html_to_markdown(raw: str | None) -> str | None:
+    if not raw:
+        return None
+    s = re.sub(r"<h[1-4][^>]*>(.*?)</h[1-4]>", r"\n### \1\n", raw, flags=re.S | re.I)
+    s = re.sub(r"<li[^>]*>(.*?)</li>", r"\n- \1", s, flags=re.S | re.I)
+    s = re.sub(r"<(?:p|br|div|tr)[^>]*>", "\n", s, flags=re.I)
+    s = clean_html(s)
+    lines = [re.sub(r"[ \t]+", " ", l).strip() for l in s.splitlines()]
+    out = "\n".join(l for l in lines if l)
+    return out[:2800] or None
 
 
 def normalize(d: dict) -> dict:
@@ -16,6 +28,7 @@ def normalize(d: dict) -> dict:
     kind = (acf.get("competition_type") or "").strip()
     name = re.split(r"[｜|]", clean_html(d.get("title", {}).get("rendered")))[0].strip()
     desc = clean_html(d.get("excerpt", {}).get("rendered"))[:320]
+    detail = html_to_markdown((d.get("content") or {}).get("rendered"))
     raw_type = TYPES.get(kind, "AI创作赛")
     return {
         "id": f"aibetas-{d['id']}",
@@ -31,6 +44,7 @@ def normalize(d: dict) -> dict:
         "deadline": f"{dl[:4]}-{dl[4:6]}-{dl[6:8]}" if re.fullmatch(r"\d{8}", dl) else None,
         "end": None,
         "description": desc,
+        "detail": detail,
         "sources": [{"name": "AIBetas", "url": d["link"]}],
     }
 

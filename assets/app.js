@@ -5,15 +5,22 @@
   const TODAY = new Date();
   TODAY.setHours(0, 0, 0, 0);
   const MS_DAY = 864e5;
-  const PAGE_SIZE = 48;
+  const PAGE_SIZE = 36;
 
   const STATUS = {
-    open:     { label: "报名中",     order: 0 },
-    upcoming: { label: "即将开始",   order: 1 },
-    running:  { label: "进行中",     order: 2 },
-    closed:   { label: "报名已结束", order: 3 },
-    tbd:      { label: "日期待定",   order: 4 },
-    ended:    { label: "已结束",     order: 5 }
+    open:     { label: "开放报名",   order: 0 },
+    upcoming: { label: "即将开赛",   order: 1 },
+    running:  { label: "赛程进行中", order: 2 },
+    closed:   { label: "报名截止",   order: 3 },
+    tbd:      { label: "排期待定",   order: 4 },
+    ended:    { label: "已完赛",     order: 5 }
+  };
+
+  const COMPUTE_ICON = {
+    provided: "⚡",
+    low: "💻",
+    self: "🖥️",
+    unknown: "❔"
   };
 
   function parseDate(d) { return d ? new Date(d + "T00:00:00") : null; }
@@ -44,7 +51,9 @@
     const st = statusOf(c);
     const dDays = c.deadline ? daysTo(c.deadline) : null;
     const eDays = c.end ? daysTo(c.end) : null;
-    const primarySource = (c.sources && c.sources[0] && c.sources[0].name) || "官方";
+    const primarySource = (c.sources && c.sources[0] && c.sources[0].name) || "官方发布";
+    const compute = c.compute || { status: "unknown", label: "以官方赛制为准", note: "请访问官方页面核对算力要求。" };
+    const tiers = Array.isArray(c.prize_tiers) ? c.prize_tiers : [];
     return Object.assign({}, c, {
       _status: st,
       _days: dDays,
@@ -53,6 +62,8 @@
       _region: c.region || (/[\u4e00-\u9fff]/.test(c.organizer || c.name) ? "国内" : "国际"),
       _mode: c.mode || ((c.city || "").includes("线上") ? "线上" : "线下"),
       _prize: Number(c.prize_cny) || 0,
+      _tiers: tiers,
+      _compute: compute,
       _sourceName: primarySource
     });
   });
@@ -63,14 +74,13 @@
   const themeLabel = document.getElementById("theme-label");
   function applyTheme(t) {
     document.documentElement.setAttribute("data-theme", t);
-    localStorage.setItem("ach_theme", t);
+    localStorage.setItem("as_station_theme", t);
     themeIcon.textContent = t === "dark" ? "☀️" : "🌙";
-    themeLabel.textContent = t === "dark" ? "浅色" : "深色";
+    themeLabel.textContent = t === "dark" ? "实验白" : "深空黑";
   }
   const urlTheme = new URLSearchParams(window.location.search).get("theme");
   const savedTheme = (urlTheme === "light" || urlTheme === "dark") ? urlTheme :
-    (localStorage.getItem("ach_theme") ||
-    (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+    (localStorage.getItem("as_station_theme") || "light");
   applyTheme(savedTheme);
   themeBtn.onclick = () => applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
 
@@ -81,19 +91,22 @@
     urgentOnly: false,
     type: "all",
     region: "all",
+    compute: "all",
     source: "all",
     tag: null,
     prizeOnly: false,
+    tiersOnly: false,
     highPrizeOnly: false,
+    freeComputeOnly: false,
     favOnly: false,
     sort: "deadline",
     view: "cards",
     visibleCount: PAGE_SIZE
   };
 
-  const favs = new Set(JSON.parse(localStorage.getItem("ach_favs") || "[]"));
+  const favs = new Set(JSON.parse(localStorage.getItem("as_station_favs") || "[]"));
   function saveFavs() {
-    localStorage.setItem("ach_favs", JSON.stringify(Array.from(favs)));
+    localStorage.setItem("as_station_favs", JSON.stringify(Array.from(favs)));
     document.getElementById("fav-count").textContent = String(favs.size);
   }
   document.getElementById("fav-count").textContent = String(favs.size);
@@ -101,32 +114,34 @@
   let calCursor = new Date(TODAY.getFullYear(), TODAY.getMonth(), 1);
   let lastCalByDay = {};
 
-  // ── 报头信息与 KPI ──
+  // ── 日期与同步元数据 ──
   const weekdays = ["日", "一", "二", "三", "四", "五", "六"];
   document.getElementById("today-line").textContent =
-    `${TODAY.getFullYear()} 年 ${TODAY.getMonth() + 1} 月 ${TODAY.getDate()} 日 · 星期${weekdays[TODAY.getDay()]}`;
+    `${TODAY.getFullYear()}.${String(TODAY.getMonth() + 1).padStart(2, "0")}.${String(TODAY.getDate()).padStart(2, "0")} 周${weekdays[TODAY.getDay()]}`;
   document.getElementById("updated-line").textContent =
-    `最近同步：${DATA.updated || "今日"} · 共收录 ${comps.length} 场活跃赛事`;
+    `最近同步：${DATA.updated || "今日"} · 在轨收录 ${comps.length} 场活跃赛事`;
 
   const activeSourcesCount = (DATA.sources || []).filter((s) => s.count > 0).length || (DATA.sources || []).length;
-  document.getElementById("meta-sources-hint").textContent = `${activeSourcesCount} 个国内外平台活跃同步`;
-  document.getElementById("sources-btn-label").textContent = `数据源 (${(DATA.sources || []).length})`;
+  document.getElementById("meta-sources-hint").textContent = `${activeSourcesCount} 站实时同步`;
+  document.getElementById("sources-btn-label").textContent = `采集站 (${(DATA.sources || []).length})`;
 
   const openCount = comps.filter((c) => c._status === "open").length;
   const urgentCount = comps.filter((c) => c._urgent).length;
   const prizeCount = comps.filter((c) => c.prize).length;
-  const highPrizeCount = comps.filter((c) => c._prize >= 50000).length;
+  const tierCount = comps.filter((c) => c._tiers.length > 0).length;
 
   function renderKPIs() {
     const kpis = [
-      { id: "all", num: comps.length, label: "收录活跃赛事", cls: "", active: state.status === "all" && !state.urgentOnly && !state.prizeOnly && !state.highPrizeOnly },
-      { id: "open", num: openCount, label: "开放报名中", cls: "open", active: state.status === "open" && !state.urgentOnly },
-      { id: "urgent", num: urgentCount, label: "7 天内急截", cls: "hot", active: state.urgentOnly },
-      { id: "prize", num: prizeCount, label: `现金奖池 (≥5万 ${highPrizeCount} 场)`, cls: "prize", active: state.prizeOnly || state.highPrizeOnly }
+      { id: "all", num: comps.length, tag: "TOTAL", label: "在轨活跃赛事", cls: "", active: !hasActiveFilters() },
+      { id: "open", num: openCount, tag: "OPEN", label: "开放报名通道", cls: "open", active: state.status === "open" && !state.urgentOnly },
+      { id: "urgent", num: urgentCount, tag: "7D WINDOW", label: "7 天内紧急截止", cls: "hot", active: state.urgentOnly },
+      { id: "prize", num: prizeCount, tag: `${tierCount} 含明细`, label: "现金奖池赛事", cls: "prize", active: state.prizeOnly || state.highPrizeOnly || state.tiersOnly }
     ];
     document.getElementById("stats").innerHTML = kpis.map((k) =>
       `<button type="button" class="kpi-card ${k.cls}${k.active ? " active" : ""}" data-kpi="${k.id}">` +
-      `<span class="kpi-num">${k.num}</span><span class="kpi-label">${k.label}</span></button>`
+        `<div class="kpi-top"><span class="kpi-num">${k.num}</span><span class="kpi-tag">${k.tag}</span></div>` +
+        `<span class="kpi-label">${k.label}</span>` +
+      `</button>`
     ).join("");
   }
 
@@ -135,39 +150,39 @@
     if (!btn) return;
     const k = btn.dataset.kpi;
     state.urgentOnly = false;
-    if (k === "all") {
-      resetAllFilters();
-      return;
-    } else if (k === "open") {
-      state.status = state.status === "open" ? "all" : "open";
-    } else if (k === "urgent") {
-      state.urgentOnly = true;
-      state.status = "all";
-    } else if (k === "prize") {
-      state.prizeOnly = !state.prizeOnly;
-      state.highPrizeOnly = false;
-    }
+    if (k === "all") { resetAllFilters(); return; }
+    if (k === "open") state.status = state.status === "open" ? "all" : "open";
+    else if (k === "urgent") { state.urgentOnly = true; state.status = "all"; }
+    else if (k === "prize") { state.prizeOnly = !state.prizeOnly; state.highPrizeOnly = false; }
     state.visibleCount = PAGE_SIZE;
     syncFilterUI();
     render();
   };
 
-  // ── 筛选器初始化 ──
-  function renderChips(el, items, key) {
+  // ── 筛选器选项 ──
+  function renderChips(el, items, key, extraCls) {
     el.innerHTML = items.map((it) =>
-      `<button type="button" class="chip${it.value === state[key] ? " active" : ""}" data-value="${esc(it.value)}">` +
-      `${esc(it.label)}${it.count != null ? `<span class="chip-n">${it.count}</span>` : ""}</button>`
+      `<button type="button" class="chip ${extraCls || ""}${it.value === state[key] ? " active" : ""}" data-value="${esc(it.value)}">` +
+      `<span>${esc(it.label)}</span>${it.count != null ? `<span class="chip-n">${it.count}</span>` : ""}</button>`
     ).join("");
     el.onclick = (ev) => {
       const b = ev.target.closest(".chip");
       if (!b) return;
       state[key] = b.dataset.value;
       if (key === "status") state.urgentOnly = false;
+      if (key === "compute") state.freeComputeOnly = false;
       state.visibleCount = PAGE_SIZE;
       syncFilterUI();
       render();
     };
   }
+
+  const computeItems = [
+    { value: "all", label: "全部算力类型", count: comps.length },
+    { value: "provided", label: "⚡ 官方提供算力", count: comps.filter((c) => c._compute.status === "provided").length },
+    { value: "low", label: "💻 轻量 / API 即可", count: comps.filter((c) => c._compute.status === "low").length },
+    { value: "self", label: "🖥️ 需自备算力", count: comps.filter((c) => c._compute.status === "self").length }
+  ];
 
   const statusItems = [{ value: "all", label: "全部" }].concat(
     ["open", "upcoming", "running", "closed", "ended"].map((k) => ({ value: k, label: STATUS[k].label }))
@@ -192,20 +207,14 @@
 
   // 数据源下拉
   const sourceCounts = {};
-  comps.forEach((c) => {
-    (c.sources || []).forEach((s) => {
-      sourceCounts[s.name] = (sourceCounts[s.name] || 0) + 1;
-    });
-  });
+  comps.forEach((c) => { (c.sources || []).forEach((s) => { sourceCounts[s.name] = (sourceCounts[s.name] || 0) + 1; }); });
   const sourceSelect = document.getElementById("source-select");
-  Object.keys(sourceCounts)
-    .sort((a, b) => sourceCounts[b] - sourceCounts[a])
-    .forEach((name) => {
-      const opt = document.createElement("option");
-      opt.value = name;
-      opt.textContent = `${name} (${sourceCounts[name]})`;
-      sourceSelect.appendChild(opt);
-    });
+  Object.keys(sourceCounts).sort((a, b) => sourceCounts[b] - sourceCounts[a]).forEach((name) => {
+    const opt = document.createElement("option");
+    opt.value = name;
+    opt.textContent = `${name} (${sourceCounts[name]})`;
+    sourceSelect.appendChild(opt);
+  });
 
   sourceSelect.onchange = () => { state.source = sourceSelect.value; state.visibleCount = PAGE_SIZE; syncFilterUI(); render(); };
   document.getElementById("sort").onchange = (e) => { state.sort = e.target.value; render(); };
@@ -219,64 +228,51 @@
     syncFilterUI();
     render();
   };
-  searchClear.onclick = () => {
-    searchInput.value = "";
-    state.q = "";
-    searchClear.hidden = true;
-    syncFilterUI();
-    render();
-  };
+  searchClear.onclick = () => { searchInput.value = ""; state.q = ""; searchClear.hidden = true; syncFilterUI(); render(); };
 
+  // 快捷按钮
   document.getElementById("prize-toggle").onclick = () => {
     state.prizeOnly = !state.prizeOnly;
     if (!state.prizeOnly) state.highPrizeOnly = false;
-    state.visibleCount = PAGE_SIZE;
-    syncFilterUI();
-    render();
+    state.visibleCount = PAGE_SIZE; syncFilterUI(); render();
+  };
+  document.getElementById("tiers-toggle").onclick = () => {
+    state.tiersOnly = !state.tiersOnly;
+    state.visibleCount = PAGE_SIZE; syncFilterUI(); render();
   };
   document.getElementById("highprize-toggle").onclick = () => {
     state.highPrizeOnly = !state.highPrizeOnly;
     if (state.highPrizeOnly) state.prizeOnly = true;
-    state.visibleCount = PAGE_SIZE;
-    syncFilterUI();
-    render();
+    state.visibleCount = PAGE_SIZE; syncFilterUI(); render();
+  };
+  document.getElementById("freecompute-toggle").onclick = () => {
+    state.freeComputeOnly = !state.freeComputeOnly;
+    if (state.freeComputeOnly) state.compute = "all";
+    state.visibleCount = PAGE_SIZE; syncFilterUI(); render();
   };
   document.getElementById("fav-toggle").onclick = () => {
     state.favOnly = !state.favOnly;
-    state.visibleCount = PAGE_SIZE;
-    syncFilterUI();
-    render();
+    state.visibleCount = PAGE_SIZE; syncFilterUI(); render();
   };
 
   const activeTagBtn = document.getElementById("active-tag");
-  function setTag(tag) {
-    state.tag = tag;
-    state.visibleCount = PAGE_SIZE;
-    syncFilterUI();
-    render();
-  }
+  function setTag(tag) { state.tag = tag; state.visibleCount = PAGE_SIZE; syncFilterUI(); render(); }
   activeTagBtn.onclick = () => setTag(null);
 
   function hasActiveFilters() {
     return Boolean(
       state.q || state.status !== "all" || state.urgentOnly || state.type !== "all" ||
-      state.region !== "all" || state.source !== "all" || state.tag ||
-      state.prizeOnly || state.highPrizeOnly || state.favOnly
+      state.region !== "all" || state.compute !== "all" || state.source !== "all" || state.tag ||
+      state.prizeOnly || state.tiersOnly || state.highPrizeOnly || state.freeComputeOnly || state.favOnly
     );
   }
 
   function resetAllFilters() {
-    state.q = "";
-    state.status = "all";
-    state.urgentOnly = false;
-    state.type = "all";
-    state.region = "all";
-    state.source = "all";
-    state.tag = null;
-    state.prizeOnly = false;
-    state.highPrizeOnly = false;
-    state.favOnly = false;
-    state.visibleCount = PAGE_SIZE;
+    Object.assign(state, {
+      q: "", status: "all", urgentOnly: false, type: "all", region: "all", compute: "all",
+      source: "all", tag: null, prizeOnly: false, tiersOnly: false, highPrizeOnly: false,
+      freeComputeOnly: false, favOnly: false, visibleCount: PAGE_SIZE
+    });
     searchInput.value = "";
     searchClear.hidden = true;
     sourceSelect.value = "all";
@@ -285,6 +281,7 @@
   }
   document.getElementById("reset-filters").onclick = resetAllFilters;
   document.getElementById("empty-reset").onclick = resetAllFilters;
+  document.getElementById("brand-home").onclick = (e) => { e.preventDefault(); resetAllFilters(); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
   document.getElementById("view-toggle").onclick = (ev) => {
     const b = ev.target.closest("button[data-view]");
@@ -300,15 +297,18 @@
 
   function syncFilterUI() {
     renderKPIs();
+    renderChips(document.getElementById("compute-chips"), computeItems, "compute", "compute-opt");
     renderChips(document.getElementById("status-chips"), statusItems, "status");
     renderChips(document.getElementById("type-chips"), typeItems, "type");
     renderChips(document.getElementById("region-chips"), regionItems, "region");
     document.getElementById("prize-toggle").classList.toggle("active", state.prizeOnly && !state.highPrizeOnly);
+    document.getElementById("tiers-toggle").classList.toggle("active", state.tiersOnly);
     document.getElementById("highprize-toggle").classList.toggle("active", state.highPrizeOnly);
+    document.getElementById("freecompute-toggle").classList.toggle("active", state.freeComputeOnly);
     document.getElementById("fav-toggle").classList.toggle("active", state.favOnly);
     sourceSelect.value = state.source;
     activeTagBtn.hidden = !state.tag;
-    if (state.tag) activeTagBtn.textContent = `标签：${state.tag} ✕`;
+    if (state.tag) activeTagBtn.textContent = `当前标签：${state.tag} ✕`;
     document.getElementById("reset-filters").hidden = !hasActiveFilters();
   }
 
@@ -319,31 +319,28 @@
       if (state.urgentOnly && !c._urgent) return false;
       if (state.status !== "all" && c._status !== state.status) return false;
       if (state.type !== "all" && c.type !== state.type) return false;
-      if (state.region === "国内" || state.region === "国际") {
-        if (c._region !== state.region) return false;
-      } else if (state.region === "线上") {
-        if (c._mode !== "线上") return false;
-      } else if (state.region === "线下") {
-        if (c._mode === "线上") return false;
-      }
-      if (state.source !== "all") {
-        const hit = (c.sources || []).some((s) => s.name === state.source);
-        if (!hit) return false;
-      }
+      if (state.region === "国内" || state.region === "国际") { if (c._region !== state.region) return false; }
+      else if (state.region === "线上") { if (c._mode !== "线上") return false; }
+      else if (state.region === "线下") { if (c._mode === "线上") return false; }
+      if (state.freeComputeOnly && c._compute.status === "self") return false;
+      if (state.compute !== "all" && c._compute.status !== state.compute) return false;
+      if (state.source !== "all" && !(c.sources || []).some((s) => s.name === state.source)) return false;
+      if (state.tiersOnly && c._tiers.length === 0) return false;
       if (state.highPrizeOnly && c._prize < 50000) return false;
       else if (state.prizeOnly && !c.prize) return false;
       if (state.tag && !(c.tags || []).includes(state.tag) && c.city !== state.tag) return false;
       if (state.q) {
         const hay = [
           c.name, c.organizer, (c.tags || []).join(" "), c.city, c.prize,
-          c.description, c.type, c._sourceName
+          c._compute.label, c._compute.note, c.description, c.type, c._sourceName
         ].join(" ").toLowerCase();
         if (!hay.includes(state.q)) return false;
       }
       return true;
     }).sort((a, b) => {
       if (state.sort === "name") return a.name.localeCompare(b.name, "zh");
-      if (state.sort === "prize") return (b._prize - a._prize) || ((a.deadline || a.end || "9999").localeCompare(b.deadline || b.end || "9999"));
+      if (state.sort === "prize") return (b._prize - a._prize) || (b._tiers.length - a._tiers.length);
+      if (state.sort === "tiers") return (b._tiers.length - a._tiers.length) || (b._prize - a._prize);
       if (state.sort === "start") return (b.start || "0000").localeCompare(a.start || "0000");
       const d = STATUS[a._status].order - STATUS[b._status].order;
       if (d) return d;
@@ -351,10 +348,10 @@
     });
   }
 
-  // ── 展示组件 ──
+  // ── 卡片与组件渲染 ──
   function badgeHTML(c) {
     if (c._urgent) {
-      const txt = c._days === 0 ? "今天截止" : `${c._days} 天后截止`;
+      const txt = c._days === 0 ? "今日截止" : `${c._days}天后截止`;
       return `<span class="badge urgent">急 · ${txt}</span>`;
     }
     return `<span class="badge ${c._status}">${STATUS[c._status].label}</span>`;
@@ -365,46 +362,68 @@
       return `<span class="countdown${c._days > 30 ? " far" : ""}">D-${c._days}</span>`;
     }
     if (c._endDays !== null && c._endDays >= 0 && c._status !== "upcoming" && c._status !== "ended") {
-      return `<span class="countdown far">结束 D-${c._endDays}</span>`;
+      return `<span class="countdown far">剩 ${c._endDays}天</span>`;
     }
     return "";
   }
 
   function dateLine(c) {
-    const tail = c.deadline ? `报名截止 ${fmtDate(c.deadline)}` : c.end ? `结束 ${fmtDate(c.end)}` : "日期待定";
+    const tail = c.deadline ? `截止 ${fmtDate(c.deadline)}` : c.end ? `结束 ${fmtDate(c.end)}` : "待定";
     return c.start ? `${fmtDate(c.start)} → ${tail}` : tail;
   }
 
-  function tagBtn(t) {
-    return `<button type="button" class="tag" data-tag="${esc(t)}">${esc(t)}</button>`;
+  function tagBtn(t) { return `<button type="button" class="tag" data-tag="${esc(t)}">${esc(t)}</button>`; }
+
+  function prizeBlockHTML(c) {
+    if (!c.prize && !c._tiers.length) return "";
+    const tierChips = c._tiers.slice(0, 3).map((t) => {
+      const slotTxt = t.slots ? `(${t.slots})` : "";
+      return `<span class="tier-chip"><span class="tier-rank">${esc(t.rank)}${esc(slotTxt)}</span><span class="tier-amt">${esc(t.amount)}</span></span>`;
+    }).join("");
+    const extraCount = c._tiers.length > 3 ? `<span class="tier-chip"><span class="tier-rank">+${c._tiers.length - 3} 档明细</span></span>` : "";
+    return (
+      `<div class="prize-panel">` +
+        `<div class="prize-head"><span>💰</span><span class="prize-summary" title="${esc(c.prize || "")}">${esc(c.prize || "见分名次奖金")}</span></div>` +
+        (c._tiers.length
+          ? `<div class="tier-list">${tierChips}${extraCount}</div>`
+          : `<div class="tier-hint">分名次分配未在摘要公布，点击详情或前往官方赛制查看</div>`) +
+      `</div>`
+    );
+  }
+
+  function computeRowHTML(c) {
+    const st = c._compute.status || "unknown";
+    const icon = COMPUTE_ICON[st] || "❔";
+    return (
+      `<div class="compute-row ${esc(st)}" title="${esc(c._compute.note || "")}">` +
+        `<span class="compute-badge">${icon} ${esc(c._compute.label)}</span>` +
+        `<span class="compute-note">${esc(c._compute.note || "")}</span>` +
+      `</div>`
+    );
   }
 
   function cardHTML(c, isSpotlight) {
-    const sCls = c._urgent ? "s-urgent" : `s-${c._status}`;
     const isFav = favs.has(c.id);
     const modeLabel = c._mode === "线上" ? "线上" : (c.city || c._mode);
     return (
-      `<article class="card ${sCls}${isSpotlight ? " spotlight" : ""}" data-id="${esc(c.id)}">` +
+      `<article class="card s-${c._status}${isSpotlight ? " spotlight" : ""}" data-id="${esc(c.id)}">` +
         `<div class="card-top">` +
-          `<div class="card-top-left">${badgeHTML(c)}<span class="badge-source">${esc(c._sourceName)}</span></div>` +
+          `<div class="card-top-left">${badgeHTML(c)}<span class="badge-src">${esc(c._sourceName)}</span></div>` +
           `<div class="card-top-right">${countdownHTML(c)}` +
-            `<button type="button" class="fav-btn${isFav ? " on" : ""}" data-fav="${esc(c.id)}" title="${isFav ? "取消收藏" : "收藏赛事"}">${isFav ? "★" : "☆"}</button>` +
+            `<button type="button" class="fav-btn${isFav ? " on" : ""}" data-fav="${esc(c.id)}" title="${isFav ? "取消追踪" : "加入追踪"}">${isFav ? "★" : "☆"}</button>` +
           `</div>` +
         `</div>` +
         `<h3 class="card-name" title="${esc(c.name)}">${esc(c.name)}</h3>` +
-        `<div class="card-meta-row">` +
+        `<div class="card-meta">` +
           `<span class="card-org">${c.organizer ? `主办：${esc(c.organizer)}` : esc(c.type)}</span>` +
-          `<span class="card-region">${esc(c._region)} · ${esc(modeLabel)}</span>` +
+          `<span class="card-loc">${esc(c._region)} · ${esc(modeLabel)}</span>` +
         `</div>` +
-        (c.prize
-          ? `<div class="card-prize-box" title="${esc(c.prize)}"><span>💰</span><span class="card-prize-text">${esc(c.prize)}</span></div>`
-          : "") +
+        prizeBlockHTML(c) +
+        computeRowHTML(c) +
         `<div class="card-tags">${tagBtn(c.type)}${(c.tags || []).filter((t) => t !== c.type && t !== c._sourceName).slice(0, 3).map(tagBtn).join("")}</div>` +
         `<div class="card-footer">` +
           `<span>${dateLine(c)}</span>` +
-          (c.official_url
-            ? `<a class="card-go" href="${esc(c.official_url)}" target="_blank" rel="noopener" data-stop="1">直达 ↗</a>`
-            : "") +
+          (c.official_url ? `<a class="card-go" href="${esc(c.official_url)}" target="_blank" rel="noopener" data-stop="1">直达官网 ↗</a>` : "") +
         `</div>` +
       `</article>`
     );
@@ -412,14 +431,18 @@
 
   function tableRowHTML(c) {
     const isFav = favs.has(c.id);
+    const tierSummary = c._tiers.length
+      ? c._tiers.slice(0, 3).map((t) => `${t.rank}${t.slots ? `(${t.slots})` : ""}:${t.amount}`).join(" · ")
+      : (c.prize ? "名次明细见官网" : "—");
+    const st = c._compute.status || "unknown";
     return (
       `<tr data-id="${esc(c.id)}">` +
         `<td><div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">${badgeHTML(c)}${countdownHTML(c)}</div></td>` +
-        `<td><div class="tbl-title">${esc(c.name)}</div><div class="tbl-org">${esc(c.organizer || "见官方页面")}</div></td>` +
-        `<td><span class="badge-source">${esc(c.type)}</span> <span style="font-size:12px;color:var(--ink-faint)">${esc(c._region)} · ${esc(c._mode)}</span></td>` +
-        `<td><div class="tbl-prize" title="${esc(c.prize || "")}">${c.prize ? esc(c.prize) : '<span style="color:var(--ink-faint);font-weight:400">见官网</span>'}</div></td>` +
+        `<td><div class="tbl-title">${esc(c.name)}</div><div class="tbl-org">${esc(c.organizer || "见官方页面")} · ${esc(c._region)} · ${esc(c._mode)}</div></td>` +
+        `<td><div class="tbl-prize-main" title="${esc(c.prize || "")}">${c.prize ? esc(c.prize) : '<span style="color:var(--ink-muted);font-weight:400">未公布</span>'}</div><div class="tbl-tiers">${esc(tierSummary)}</div></td>` +
+        `<td><span class="tbl-compute ${esc(st)}" title="${esc(c._compute.note || "")}">${COMPUTE_ICON[st] || ""} ${esc(c._compute.label)}</span></td>` +
         `<td class="tbl-mono">${c.deadline ? `止 ${fmtDate(c.deadline)}` : c.end ? `终 ${fmtDate(c.end)}` : "待定"}</td>` +
-        `<td><span class="badge-source">${esc(c._sourceName)}</span></td>` +
+        `<td><span class="badge-src">${esc(c._sourceName)}</span></td>` +
         `<td class="col-act">` +
           `<button type="button" class="fav-btn${isFav ? " on" : ""}" data-fav="${esc(c.id)}">${isFav ? "★" : "☆"}</button> ` +
           (c.official_url ? `<a class="card-go" href="${esc(c.official_url)}" target="_blank" rel="noopener" data-stop="1">官网 ↗</a>` : "") +
@@ -460,13 +483,17 @@
     document.getElementById("table-view").hidden = !isTable;
     document.getElementById("calendar-view").hidden = !isCal;
 
-    // 高额奖池 / 重点推荐区（仅在卡片视图且无复杂筛选时展示前 3 场）
+    // 焦点区：优先选既有高奖池又有明确名次明细的活跃赛事（2场）
     const spotlightSec = document.getElementById("spotlight-section");
     if (isCards && !hasActiveFilters()) {
       const picks = list
-        .filter((c) => (c.featured || c._prize >= 100000) && c._status !== "ended" && c._status !== "closed")
-        .sort((a, b) => (Number(!!b.featured) - Number(!!a.featured)) || (b._prize - a._prize))
-        .slice(0, 3);
+        .filter((c) => c._status !== "ended" && c._status !== "closed" && (c._prize >= 100000 || c._tiers.length >= 2))
+        .sort((a, b) => {
+          const sa = (a._tiers.length > 0 ? 1 : 0) * 1e7 + a._prize;
+          const sb = (b._tiers.length > 0 ? 1 : 0) * 1e7 + b._prize;
+          return sb - sa;
+        })
+        .slice(0, 2);
       spotlightSec.hidden = !picks.length;
       document.getElementById("spotlight-grid").innerHTML = picks.map((c) => cardHTML(c, true)).join("");
     } else {
@@ -476,33 +503,30 @@
     if (isCards) {
       const slice = list.slice(0, state.visibleCount);
       document.getElementById("card-grid").innerHTML = slice.map((c) => cardHTML(c, false)).join("");
-      document.getElementById("list-count").textContent = `共 ${list.length} 场`;
+      document.getElementById("list-count").textContent = `${list.length} 场`;
       document.getElementById("filter-summary").textContent = hasActiveFilters()
-        ? `已从 ${comps.length} 场中筛选出 ${list.length} 场`
-        : "按状态与临近截止智能排序";
+        ? `从 ${comps.length} 场在轨赛事中筛出 ${list.length} 场`
+        : "展示完整名次奖金明细与算力供给评估";
       document.getElementById("empty").hidden = list.length > 0;
       const moreWrap = document.getElementById("load-more-wrap");
       moreWrap.hidden = list.length <= state.visibleCount;
       if (!moreWrap.hidden) {
         document.getElementById("load-more-btn").textContent =
-          `加载更多（剩余 ${list.length - state.visibleCount} 场）`;
+          `展开更多赛事（剩余 ${list.length - state.visibleCount} 场）`;
       }
     } else if (isTable) {
-      document.getElementById("table-count").textContent = `共 ${list.length} 场`;
+      document.getElementById("table-count").textContent = `${list.length} 场`;
       document.getElementById("table-body").innerHTML = list.length
         ? list.map(tableRowHTML).join("")
-        : `<tr><td colspan="7" style="text-align:center;padding:42px;color:var(--ink-faint)">没有符合条件的赛事</td></tr>`;
+        : `<tr><td colspan="7" style="text-align:center;padding:42px;color:var(--ink-muted)">暂无符合条件的赛事</td></tr>`;
     } else if (isCal) {
       renderCalendar(list);
     }
   }
 
-  document.getElementById("load-more-btn").onclick = () => {
-    state.visibleCount += PAGE_SIZE;
-    render();
-  };
+  document.getElementById("load-more-btn").onclick = () => { state.visibleCount += PAGE_SIZE; render(); };
 
-  // ── 日历渲染 ──
+  // ── 月历 ──
   function renderCalendar(list) {
     const y = calCursor.getFullYear();
     const m = calCursor.getMonth();
@@ -530,13 +554,11 @@
       const isToday = parseDate(iso).getTime() === TODAY.getTime();
       html += `<div class="cal-cell${isToday ? " today-cell" : ""}"><div class="cal-day">${d}${isToday ? " · 今天" : ""}</div>`;
       ordered.slice(0, 3).forEach((x) => {
-        const mark = { deadline: ["止 ", "（报名截止）"], end: ["终 ", "（比赛结束）"], start: ["始 ", "（开赛）"] }[x.kind];
+        const mark = { deadline: ["止 ", "（报名截止）"], end: ["终 ", "（赛事结束）"], start: ["始 ", "（开赛）"] }[x.kind];
         const cls = x.kind === "start" ? " start-mark" : x.kind === "end" ? " end-mark" : "";
         html += `<button type="button" class="cal-item${cls}" data-id="${esc(x.c.id)}" title="${esc(x.c.name)}${mark[1]}">${mark[0]}${esc(x.c.name)}</button>`;
       });
-      if (ordered.length > 3) {
-        html += `<button type="button" class="cal-more" data-day="${iso}">+${ordered.length - 3} 场全部 ›</button>`;
-      }
+      if (ordered.length > 3) html += `<button type="button" class="cal-more" data-day="${iso}">+${ordered.length - 3} 场全部 ›</button>`;
       html += `</div>`;
     }
     document.getElementById("cal-grid").innerHTML = html;
@@ -546,32 +568,29 @@
   document.getElementById("cal-next").onclick = () => { calCursor.setMonth(calCursor.getMonth() + 1); render(); };
   document.getElementById("cal-today").onclick = () => { calCursor = new Date(TODAY.getFullYear(), TODAY.getMonth(), 1); render(); };
 
-  // ── .ics 日历导出 ──
+  // ── .ics 导出 ──
   function downloadICS(c) {
-    const targetDate = (c.deadline || c.end || c.start || DATA.updated || "2026-12-31").replace(/-/g, "");
-    const nextDayDate = new Date((c.deadline || c.end || c.start) + "T00:00:00");
-    nextDayDate.setDate(nextDayDate.getDate() + 1);
-    const dtEnd = nextDayDate.toISOString().slice(0, 10).replace(/-/g, "");
+    const baseStr = c.deadline || c.end || c.start || DATA.updated || "2026-12-31";
+    const targetDate = baseStr.replace(/-/g, "");
+    const nextDay = new Date(baseStr + "T00:00:00");
+    nextDay.setDate(nextDay.getDate() + 1);
+    const dtEnd = nextDay.toISOString().slice(0, 10).replace(/-/g, "");
     const label = c.deadline ? "报名截止" : c.end ? "比赛结束" : "开赛";
-    const summary = `[AI赛事${label}] ${c.name}`;
-    const desc = [
-      c.organizer ? `主办方: ${c.organizer}` : "",
-      c.prize ? `奖金: ${c.prize}` : "",
-      c.official_url ? `官方链接: ${c.official_url}` : ""
-    ].filter(Boolean).join("\\n");
     const ics = [
-      "BEGIN:VCALENDAR",
-      "VERSION:2.0",
-      "PRODID:-//AI Contest Hub//ZH",
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Accelerated Science//Algorithm Space Station//ZH",
       "BEGIN:VEVENT",
-      `UID:${c.id}@ai-contest-hub`,
+      `UID:${c.id}@accelerated-science`,
       `DTSTART;VALUE=DATE:${targetDate}`,
       `DTEND;VALUE=DATE:${dtEnd}`,
-      `SUMMARY:${summary.replace(/[\r\n,;]/g, " ")}`,
-      `DESCRIPTION:${desc.replace(/[\r\n]/g, " ")}`,
+      `SUMMARY:[算法空间站·${label}] ${c.name.replace(/[\r\n,;]/g, " ")}`,
+      `DESCRIPTION:${[
+        c.organizer ? `主办方: ${c.organizer}` : "",
+        c.prize ? `奖金: ${c.prize}` : "",
+        `算力要求: ${c._compute.label}`,
+        c.official_url ? `链接: ${c.official_url}` : ""
+      ].filter(Boolean).join("\\n").replace(/[\r\n]/g, " ")}`,
       c.official_url ? `URL:${c.official_url}` : "",
-      "END:VEVENT",
-      "END:VCALENDAR"
+      "END:VEVENT", "END:VCALENDAR"
     ].filter(Boolean).join("\r\n");
 
     const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
@@ -580,10 +599,9 @@
     a.download = `${c.id}.ics`;
     a.click();
     URL.revokeObjectURL(a.href);
-    showToast("已导出日历文件 (.ics)");
+    showToast("已导出日程文件 (.ics)");
   }
 
-  // ── Toast ──
   let toastTimer = null;
   function showToast(msg) {
     const el = document.getElementById("toast");
@@ -608,57 +626,73 @@
   function openModal(c) {
     closeAllModals();
     const isFav = favs.has(c.id);
+    const st = c._compute.status || "unknown";
+
+    const prizeTableHTML = c._tiers.length
+      ? `<table class="tier-table"><thead><tr><th>奖项 / 名次</th><th>名额</th><th>奖金金额</th></tr></thead><tbody>` +
+        c._tiers.map((t) =>
+          `<tr><td>${esc(t.rank)}</td><td>${esc(t.slots || "见官网")}</td><td class="amt">${esc(t.amount)}</td></tr>`
+        ).join("") + `</tbody></table>`
+      : `<p class="hl-note">${c.prize ? "当前公开摘要仅提供总奖池，各名次具体分配请点击下方按钮前往官方赛制页确认。" : "公开页面暂未标注现金奖金，请以官方页面为准。"}</p>`;
+
     const infoCells = [
-      { k: "状态与倒计时", v: `${badgeHTML(c)} ${countdownHTML(c)}` },
-      { k: "主办方", v: esc(c.organizer || "见官方页面") },
-      { k: "奖金池", v: c.prize ? esc(c.prize) : "见官方页面", cls: c.prize ? "prize-v" : "" },
-      { k: "赛道 / 地区 / 形式", v: `${esc(c.type)} · ${esc(c._region)} · ${esc(c._mode)}${c.city && c.city !== "线上" ? ` (${esc(c.city)})` : ""}` },
+      { k: "赛事状态", v: `${badgeHTML(c)} ${countdownHTML(c)}` },
+      { k: "主办单位", v: esc(c.organizer || "详见官方页面") },
+      { k: "赛道与形式", v: `${esc(c.type)} · ${esc(c._region)} · ${esc(c._mode)}${c.city && c.city !== "线上" ? ` (${esc(c.city)})` : ""}` },
       { k: "报名截止", v: c.deadline ? fmtDate(c.deadline) : "以官方页面为准", cls: "mono" },
-      { k: "赛程周期", v: `${fmtDate(c.start)} → ${fmtDate(c.end || c.deadline)}`, cls: "mono" }
+      { k: "完整赛程", v: `${fmtDate(c.start)} → ${fmtDate(c.end || c.deadline)}`, cls: "mono" },
+      { k: "采集平台", v: (c.sources || []).map((s) => esc(s.name)).join(" / ") }
     ];
-    if (c.participants) {
-      infoCells.push({ k: "参与热度", v: `${Number(c.participants).toLocaleString()} 人/队已关注或报名` });
-    }
-    if (c.tags && c.tags.length) {
-      infoCells.push({ k: "标签", v: c.tags.map(tagBtn).join(" "), full: true });
-    }
+    if (c.participants) infoCells.push({ k: "参与热度", v: `${Number(c.participants).toLocaleString()} 人/队` });
+    if (c.tags && c.tags.length) infoCells.push({ k: "赛题标签", v: c.tags.map(tagBtn).join(" "), full: true });
 
     document.getElementById("modal-body").innerHTML =
       `<h3 id="modal-title">${esc(c.name)}</h3>` +
+      `<div class="modal-highlight-grid">` +
+        `<div class="hl-box prize-box">` +
+          `<div class="hl-k">💰 奖金池与分名次明细</div>` +
+          `<div class="hl-v">${esc(c.prize || "见官方公告")}</div>` +
+          prizeTableHTML +
+        `</div>` +
+        `<div class="hl-box compute-box ${esc(st)}">` +
+          `<div class="hl-k">⚡ 算力供给与门槛评估</div>` +
+          `<div class="hl-v">${COMPUTE_ICON[st] || ""} ${esc(c._compute.label)}</div>` +
+          `<p class="hl-note">${esc(c._compute.note)}</p>` +
+        `</div>` +
+      `</div>` +
       `<div class="modal-info-grid">` +
-        infoCells.map((x) =>
-          `<div class="info-cell${x.full ? " full" : ""}"><span class="info-k">${x.k}</span><span class="info-v ${x.cls || ""}">${x.v}</span></div>`
-        ).join("") +
+        infoCells.map((x) => `<div class="info-cell${x.full ? " full" : ""}"><span class="info-k">${x.k}</span><span class="info-v ${x.cls || ""}">${x.v}</span></div>`).join("") +
       `</div>` +
       (c.detail ? `<div class="modal-md">${mdToHtml(c.detail)}</div>`
         : c.description ? `<p class="modal-desc">${esc(c.description)}</p>` : "") +
       `<div class="modal-actions">` +
-        (c.official_url ? `<a class="btn primary" href="${esc(c.official_url)}" target="_blank" rel="noopener">前往官方页面 ↗</a>` : "") +
+        (c.official_url ? `<a class="btn primary" href="${esc(c.official_url)}" target="_blank" rel="noopener">前往官方报名 ↗</a>` : "") +
         `<button type="button" class="btn" id="modal-ics">📅 导出日历 (.ics)</button>` +
-        `<button type="button" class="btn" id="modal-copy">📋 复制分享</button>` +
-        `<button type="button" class="btn" id="modal-fav">${isFav ? "★ 已收藏" : "☆ 收藏"}</button>` +
-        (c.sources || []).map((s) =>
-          `<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">来源：${esc(s.name)} ↗</a>`
-        ).join("") +
+        `<button type="button" class="btn" id="modal-copy">📋 复制情报卡片</button>` +
+        `<button type="button" class="btn" id="modal-fav">${isFav ? "★ 已追踪" : "☆ 加入追踪"}</button>` +
+        (c.sources || []).map((s) => `<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">来源：${esc(s.name)} ↗</a>`).join("") +
       `</div>`;
 
     document.getElementById("modal-ics").onclick = () => downloadICS(c);
     document.getElementById("modal-copy").onclick = () => {
+      const tiersTxt = c._tiers.length
+        ? "名次奖金：" + c._tiers.map((t) => `${t.rank}${t.slots ? `(${t.slots})` : ""}:${t.amount}`).join(" / ")
+        : "";
       const text = [
         `【${c.name}】`,
         c.organizer ? `主办方：${c.organizer}` : "",
-        c.prize ? `奖金池：${c.prize}` : "",
-        `类型：${c.type} · ${c._region} · ${c._mode}`,
-        `日期：${dateLine(c)}`,
-        c.official_url ? `链接：${c.official_url}` : ""
+        c.prize ? `奖池：${c.prize}` : "",
+        tiersTxt,
+        `算力要求：${c._compute.label}（${c._compute.note}）`,
+        `关键时间：${dateLine(c)}`,
+        c.official_url ? `官方链接：${c.official_url}` : "",
+        "— 来自 加速科学 · 算法空间站"
       ].filter(Boolean).join("\n");
-      navigator.clipboard.writeText(text).then(() => showToast("已复制赛事详情到剪贴板"));
+      navigator.clipboard.writeText(text).then(() => showToast("已复制赛事与算力情报"));
     };
     document.getElementById("modal-fav").onclick = () => {
       favs.has(c.id) ? favs.delete(c.id) : favs.add(c.id);
-      saveFavs();
-      render();
-      openModal(c);
+      saveFavs(); render(); openModal(c);
     };
 
     modal.hidden = false;
@@ -668,13 +702,13 @@
   function openDayModal(iso) {
     closeAllModals();
     const items = lastCalByDay[iso] || [];
-    const marks = { deadline: "报名截止", end: "比赛结束", start: "开赛" };
+    const marks = { deadline: "报名截止", end: "赛事结束", start: "开赛" };
     document.getElementById("day-modal-body").innerHTML =
-      `<h3>${fmtDate(iso)} 全部赛事 (${items.length})</h3>` +
+      `<h3>${fmtDate(iso)} 全部节点 (${items.length})</h3>` +
       `<div class="day-list">` +
         items.map((x) =>
           `<button type="button" class="day-list-item" data-id="${esc(x.c.id)}">` +
-            `<div><strong>${esc(x.c.name)}</strong><div style="font-size:12px;color:var(--ink-faint)">${esc(x.c.organizer || x.c._sourceName)}${x.c.prize ? ` · ${esc(x.c.prize)}` : ""}</div></div>` +
+            `<div><strong>${esc(x.c.name)}</strong><div style="font-size:12px;color:var(--ink-muted)">${esc(x.c.organizer || x.c._sourceName)} · ${esc(x.c._compute.label)}${x.c.prize ? ` · ${esc(x.c.prize)}` : ""}</div></div>` +
             `<span class="badge ${x.kind === "deadline" ? "urgent" : "upcoming"}">${marks[x.kind]}</span>` +
           `</button>`
         ).join("") +
@@ -683,13 +717,12 @@
     document.body.style.overflow = "hidden";
   }
 
-  // 数据源面板
   document.getElementById("sources-btn").onclick = () => {
     closeAllModals();
     const list = DATA.sources || [];
     document.getElementById("sources-list").innerHTML = list.map((s) =>
       `<button type="button" class="source-row" data-pick-source="${esc(s.name)}">` +
-        `<div><div class="source-name">${esc(s.name)}</div><div class="source-date">更新 ${esc(s.updated || DATA.updated)}</div></div>` +
+        `<div><div class="source-name">${esc(s.name)}</div><div class="source-date">同步于 ${esc(s.updated || DATA.updated)}</div></div>` +
         `<span class="source-cnt">${s.count}</span>` +
       `</button>`
     ).join("");
@@ -697,7 +730,6 @@
     document.body.style.overflow = "hidden";
   };
 
-  // 全局事件代理
   document.body.addEventListener("click", (ev) => {
     if (ev.target.closest("[data-stop]")) return;
 
@@ -706,37 +738,26 @@
       const name = pickSrc.dataset.pickSource;
       closeAllModals();
       if (sourceCounts[name]) {
-        state.source = name;
-        state.visibleCount = PAGE_SIZE;
-        syncFilterUI();
-        render();
-        showToast(`已筛选数据源：${name}`);
+        state.source = name; state.visibleCount = PAGE_SIZE; syncFilterUI(); render();
+        showToast(`已定位采集站：${name}`);
       } else {
-        showToast(`${name} 当前无进行中赛事`);
+        showToast(`${name} 当前暂无进行中赛题`);
       }
       return;
     }
 
     const dayBtn = ev.target.closest("[data-day]");
-    if (dayBtn) {
-      openDayModal(dayBtn.dataset.day);
-      return;
-    }
+    if (dayBtn) { openDayModal(dayBtn.dataset.day); return; }
 
     const tag = ev.target.closest("[data-tag]");
-    if (tag) {
-      closeAllModals();
-      setTag(tag.dataset.tag === state.tag ? null : tag.dataset.tag);
-      return;
-    }
+    if (tag) { closeAllModals(); setTag(tag.dataset.tag === state.tag ? null : tag.dataset.tag); return; }
 
     const fav = ev.target.closest(".fav-btn");
     if (fav) {
       const id = fav.dataset.fav;
       favs.has(id) ? favs.delete(id) : favs.add(id);
-      saveFavs();
-      render();
-      showToast(favs.has(id) ? "已加入收藏" : "已取消收藏");
+      saveFavs(); render();
+      showToast(favs.has(id) ? "已加入追踪列表" : "已移出追踪列表");
       return;
     }
 
@@ -750,19 +771,15 @@
   document.getElementById("modal-close").onclick = closeAllModals;
   document.getElementById("sources-modal-close").onclick = closeAllModals;
   document.getElementById("day-modal-close").onclick = closeAllModals;
-  [modal, sourcesModal, dayModal].forEach((m) => {
-    m.onclick = (ev) => { if (ev.target === m) closeAllModals(); };
-  });
+  [modal, sourcesModal, dayModal].forEach((m) => { m.onclick = (ev) => { if (ev.target === m) closeAllModals(); }; });
 
   document.addEventListener("keydown", (ev) => {
     if (ev.key === "Escape") closeAllModals();
     if (ev.key === "/" && document.activeElement !== searchInput && !ev.metaKey && !ev.ctrlKey) {
-      ev.preventDefault();
-      searchInput.focus();
+      ev.preventDefault(); searchInput.focus();
     }
   });
 
-  // 回到顶部
   const backTop = document.getElementById("back-top");
   window.addEventListener("scroll", () => { backTop.hidden = window.scrollY < 450; }, { passive: true });
   backTop.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });

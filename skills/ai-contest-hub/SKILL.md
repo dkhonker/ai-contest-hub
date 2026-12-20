@@ -26,6 +26,8 @@ Each item in `competitions` contains:
 - `mode`: `线上`, `线下`, or `混合`
 - `prize`: Original prize description
 - `prize_cny`: Estimated cash value in RMB (integer, for sorting/filtering)
+- `prize_tiers`: Structured per-rank breakdown `[{rank, amount, slots}]` (when publicly stated)
+- `compute`: Compute provision assessment `{status: "provided"|"low"|"self"|"unknown", label, note}`
 - `start` / `deadline` / `end`: ISO dates (`YYYY-MM-DD`)
 - `official_url`: Official registration URL
 - `sources`: Aggregated source platforms

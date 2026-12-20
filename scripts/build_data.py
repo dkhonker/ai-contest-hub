@@ -13,7 +13,15 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from common import DATA, SOURCES, classify_type, estimate_prize_cny, is_ai_related
+from common import (
+    DATA,
+    SOURCES,
+    analyze_compute,
+    classify_type,
+    estimate_prize_cny,
+    extract_prize_tiers,
+    is_ai_related,
+)
 
 CONTEST_RE = re.compile(r"黑客|hack|马拉松|挑战|竞赛|比赛|大赛|buildathon|ideathon|创客松|jam|cup|杯", re.I)
 NOT_CONTEST_RE = re.compile(
@@ -106,6 +114,10 @@ def enrich(c: dict) -> dict:
     item["region"] = infer_region(item)
     item["mode"] = infer_mode(item)
     item["prize_cny"] = estimate_prize_cny(item.get("prize"))
+    if not item.get("prize_tiers_manual"):
+        item["prize_tiers"] = extract_prize_tiers(item.get("prize"), item.get("detail"), item.get("description"))
+    if not item.get("compute_manual"):
+        item["compute"] = analyze_compute(item)
     return item
 
 
