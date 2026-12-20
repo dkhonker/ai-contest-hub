@@ -733,7 +733,7 @@
     document.body.style.overflow = "hidden";
   };
 
-  document.body.addEventListener("click", (ev) => {
+  document.body.onclick = (ev) => {
     if (ev.target.closest("[data-stop]")) return;
 
     const pickSrc = ev.target.closest("[data-pick-source]");
@@ -769,36 +769,42 @@
       const c = comps.find((x) => x.id === el.dataset.id);
       if (c) openModal(c);
     }
-  });
+  };
 
   document.getElementById("modal-close").onclick = closeAllModals;
   document.getElementById("sources-modal-close").onclick = closeAllModals;
   document.getElementById("day-modal-close").onclick = closeAllModals;
   [modal, sourcesModal, dayModal].forEach((m) => { m.onclick = (ev) => { if (ev.target === m) closeAllModals(); }; });
 
-  document.addEventListener("keydown", (ev) => {
+  document.onkeydown = (ev) => {
     if (ev.key === "Escape") closeAllModals();
     if (ev.key === "/" && document.activeElement !== searchInput && !ev.metaKey && !ev.ctrlKey) {
       ev.preventDefault(); searchInput.focus();
     }
-  });
+  };
 
   const backTop = document.getElementById("back-top");
-  window.addEventListener("scroll", () => { backTop.hidden = window.scrollY < 450; }, { passive: true });
+  window.onscroll = () => { backTop.hidden = window.scrollY < 450; };
   backTop.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
   syncFilterUI();
   render();
   }
 
-  // Over HTTP(S), always fetch fresh competitions.json with cache:no-store to bypass browser/CDN script cache;
-  // fall back cleanly to window.__DATA__ (e.g. offline or file://).
+  // Instant synchronous first paint from data/data.js, followed by silent background refresh from competitions.json
+  const initial = window.__DATA__ || { updated: "", total: 0, sources: [], competitions: [] };
+  boot(initial);
+
   if (window.location.protocol === "http:" || window.location.protocol === "https:") {
     fetch("data/competitions.json?t=" + Date.now(), { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
-      .then((fresh) => boot(fresh))
-      .catch(() => boot(window.__DATA__));
-  } else {
-    boot(window.__DATA__);
+      .then((r) => (r.ok ? r.json() : null))
+      .then((fresh) => {
+        if (!fresh || !Array.isArray(fresh.competitions)) return;
+        if (fresh.total !== initial.total || fresh.updated !== initial.updated ||
+            (fresh.sources || []).length !== (initial.sources || []).length) {
+          boot(fresh);
+        }
+      })
+      .catch(() => {});
   }
 })();
