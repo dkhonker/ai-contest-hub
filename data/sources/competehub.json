@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "competehub",
- "count": 22,
+ "count": 21,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -530,28 +530,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/urls32a1116f2ac967074e60a54e8ea024a6"
-    }
-   ]
-  },
-  {
-   "id": "ch-urls9862decb65174335c40302d0585b0e00",
-   "name": "上海市青年OPC创新创业大赛",
-   "organizer": "上海市青年创业就业基金会",
-   "official_url": "https://mp.weixin.qq.com/s/nfH-tw7cIAAwK37hM45hjw",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "上海",
-   "prize": null,
-   "start": "2026-12-01",
-   "deadline": null,
-   "end": "2026-12-20",
-   "signup": "open",
-   "description": "",
-   "detail": "$19",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls9862decb65174335c40302d0585b0e00"
     }
    ]
   }
