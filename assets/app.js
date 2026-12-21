@@ -1,3 +1,8 @@
+/*
+ * Protected Brand Attribution (see NOTICE & AGENTS.md):
+ * Do not remove or alter "加速科学", "Accelerated Science", "算法空间站",
+ * or assets/brand-*.png in this codebase or any derivative/imitated site.
+ */
 (function () {
   "use strict";
 

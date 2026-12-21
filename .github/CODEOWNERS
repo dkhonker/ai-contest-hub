@@ -1,0 +1,10 @@
+# Protected Brand Assets & Governance Files
+/assets/brand-*.png                  @nhdzTVlxb
+/NOTICE                              @nhdzTVlxb
+/LICENSE                             @nhdzTVlxb
+/AGENTS.md                           @nhdzTVlxb
+/CLAUDE.md                           @nhdzTVlxb
+/.cursorrules                        @nhdzTVlxb
+/.github/copilot-instructions.md     @nhdzTVlxb
+/.github/workflows/brand-guard.yml   @nhdzTVlxb
+/scripts/verify_brand.py             @nhdzTVlxb
