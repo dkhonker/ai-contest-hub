@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "competehub",
- "count": 21,
+ "count": 19,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -130,31 +130,6 @@
    ]
   },
   {
-   "id": "ch-hackculture_hackathons_adaptive_intelligence_challenge",
-   "name": "自适应智能挑战",
-   "organizer": "ADAPTION、HACKCULTURE",
-   "official_url": "https://hackculture.io/hackathons/adaptive-intelligence-challenge",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉"
-   ],
-   "city": "线上",
-   "prize": "¥26,000",
-   "start": "2026-11-19",
-   "deadline": null,
-   "end": "2026-12-21",
-   "signup": "open",
-   "description": "",
-   "detail": "# 自适应智能挑战\n\n## 比赛简介\n🚀 **自适应智能挑战** 是由 Adaption 公司举办的全球黑客马拉松，旨在鼓励构建者、研究人员、工程师和领域专家通过 Adaption 的自适应智能系统构建自定义模型。该挑战的目标是设定新的最先进基准，并公开发布权重。\n\n**背景**：今天的 AI 系统通常昂贵、静态且难以改变。Adaption 致力于构建一个全栈平台，用于自定义模型训练、数据优化和推理时的持续学习。\n\n**目的**：通过这个挑战，Adaption 希望激发参与者创新，构建能够适应特定用例的自定义模型。\n\n**主要内容**：\n- **构建自定义模型**：从数据到发布，使用 Adaption 的自适应智能系统从头开始构建。\n- **数据准备**：使用自适应数据将原始文档转换为训练数据，并支持多语言数据集。\n- **模型定制**：使用 AutoScientist 定义结果，并优化训练数据和配方。\n- **分析和可视化**：使用可视化工具深入挖掘数据，识别模式。\n- **发布**：将开放权重发布到 Hugging Face 和 Kaggle。\n\n## 时间安排\n📅 **注册**：2026年11月19日 - 2026年12月21日\n📅 **构建 & 最终提交**：2026年12月10日至17日\n📅 **评估与评审**：2026年12月18日至19日\n📅 **公布前10名表现者**：2026年12月19日\n📅 **公布获胜者**：2026年12月20日至21日\n\n## 奖金\n💳 **总奖金**：₹ 3,00,000（现金和积分）\n\n## 要求\n✅ **个人参与**：每个参与者单独注册和提交。\n✅ **注册**：在 HackCulture 平台上注册，并在 Adaption 上创建账户。\n✅ **提交**：提交想法描述、Kaggle 和 Hugging Face 链接、项目存储库等。\n\n## 重要细节\n- **主题**：构建并发布您的模型。\n- **合作伙伴**：Adaption 和 HackCulture。\n- **资格**：全球开放，面向在职专业人士。\n- **规则**：包括资格与注册、原创作品、提交指南、评审标准、行为准则、技术要求、验证与取消资格、主办方权利等。\n- **支持**：HackCulture 团队提供支持。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_adaptive_intelligence_challenge"
-    }
-   ]
-  },
-  {
    "id": "ch-hackculture_hackathons_tech4bharat_gavs_hackathon",
    "name": "GAVS黑客马拉松",
    "organizer": "AN INITIATIVE OF KARNATAKA ARYA VYSYA MAHASABHA、HACKCULTURE",
@@ -226,32 +201,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma5bc01b356f7279d9752fe82be8f8ba8f"
-    }
-   ]
-  },
-  {
-   "id": "ch-luma64e36bd8071c38c5ebb367b995970710",
-   "name": "暗工厂黑客马拉松与BAND",
-   "organizer": "STARFIELD LABS",
-   "official_url": "https://luma.com/4fw5le2e",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "DevOps"
-   ],
-   "city": "线上",
-   "prize": "¥25,200",
-   "start": "2026-12-14",
-   "deadline": null,
-   "end": "2026-12-21",
-   "signup": "open",
-   "description": "",
-   "detail": "$19",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma64e36bd8071c38c5ebb367b995970710"
     }
    ]
   },

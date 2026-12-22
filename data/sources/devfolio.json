@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "devfolio",
  "count": 7,
  "competitions": [
@@ -22,7 +22,7 @@
    "deadline": "2026-12-26",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 471,
+   "participants": 496,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -48,7 +48,7 @@
    "deadline": "2026-12-29",
    "end": "2026-12-30",
    "signup": "open",
-   "participants": 18,
+   "participants": 63,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -76,7 +76,7 @@
    "deadline": "2027-01-29",
    "end": "2027-01-30",
    "signup": "open",
-   "participants": 61,
+   "participants": 72,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -104,7 +104,7 @@
    "deadline": "2027-02-04",
    "end": "2027-02-05",
    "signup": "open",
-   "participants": 837,
+   "participants": 843,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -131,7 +131,7 @@
    "deadline": "2027-02-13",
    "end": "2027-02-14",
    "signup": "open",
-   "participants": 476,
+   "participants": 517,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -158,7 +158,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 86,
+   "participants": 109,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -186,7 +186,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 655,
+   "participants": 719,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {

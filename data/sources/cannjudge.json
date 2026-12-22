@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "cannjudge",
- "count": 46,
+ "count": 43,
  "competitions": [
   {
    "id": "cannjudge-2026_cann_final",
@@ -457,80 +457,6 @@
     {
      "name": "CANNJudge",
      "url": "https://cannjudge.cn/contests/ct_starcup_aiop_g3"
-    }
-   ]
-  },
-  {
-   "id": "cannjudge-cube",
-   "name": "Cube类型算子题目",
-   "organizer": "华为昇腾 · CANN 开源社区",
-   "official_url": "https://cannjudge.cn/contests/cube",
-   "type": "算子优化赛",
-   "tags": [
-    "华为昇腾",
-    "CANNJudge",
-    "Ascend C",
-    "长期题库",
-    "4道算子题"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": null,
-   "start": null,
-   "deadline": null,
-   "end": null,
-   "signup": "open",
-   "featured": false,
-   "keep_season": true,
-   "description": "Cube类型算子题目",
-   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/cube`)\n- 算子题目数：4 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\nCube类型算子题目",
-   "compute": {
-    "status": "provided",
-    "label": "官方提供算力",
-    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
-   },
-   "compute_manual": true,
-   "sources": [
-    {
-     "name": "CANNJudge",
-     "url": "https://cannjudge.cn/contests/cube"
-    }
-   ]
-  },
-  {
-   "id": "cannjudge-fusion",
-   "name": "Fusion算子题目",
-   "organizer": "华为昇腾 · CANN 开源社区",
-   "official_url": "https://cannjudge.cn/contests/fusion",
-   "type": "算子优化赛",
-   "tags": [
-    "华为昇腾",
-    "CANNJudge",
-    "Ascend C",
-    "长期题库",
-    "5道算子题"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": null,
-   "start": null,
-   "deadline": null,
-   "end": null,
-   "signup": "open",
-   "featured": false,
-   "keep_season": true,
-   "description": "华为昇腾 CANNJudge 公开算子评测赛场（含 5 道 Ascend C 算子优化赛题，支持实时功能与性能打榜）。",
-   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/fusion`)\n- 算子题目数：5 道\n- 赛季属性：常驻开放算子题库\n\n",
-   "compute": {
-    "status": "provided",
-    "label": "官方提供算力",
-    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
-   },
-   "compute_manual": true,
-   "sources": [
-    {
-     "name": "CANNJudge",
-     "url": "https://cannjudge.cn/contests/fusion"
     }
    ]
   },
@@ -1638,18 +1564,17 @@
    ]
   },
   {
-   "id": "cannjudge-s1",
-   "name": "算子挑战赛S1题目",
+   "id": "cannjudge-public",
+   "name": "公共题库",
    "organizer": "华为昇腾 · CANN 开源社区",
-   "official_url": "https://cannjudge.cn/contests/s1",
+   "official_url": "https://cannjudge.cn/contests/public",
    "type": "算子优化赛",
    "tags": [
     "华为昇腾",
     "CANNJudge",
     "Ascend C",
-    "算子挑战赛",
     "长期题库",
-    "23道算子题"
+    "207道算子题"
    ],
    "city": "线上",
    "region": "国内",
@@ -1660,8 +1585,8 @@
    "signup": "open",
    "featured": false,
    "keep_season": true,
-   "description": "昇腾算子挑战赛S1赛季题目练习",
-   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/s1`)\n- 算子题目数：23 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\n昇腾算子挑战赛S1赛季题目练习",
+   "description": "华为昇腾 CANNJudge 公开算子评测赛场（含 207 道 Ascend C 算子优化赛题，支持实时功能与性能打榜）。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/public`)\n- 算子题目数：207 道\n- 赛季属性：常驻开放算子题库\n\n",
    "compute": {
     "status": "provided",
     "label": "官方提供算力",
@@ -1671,23 +1596,21 @@
    "sources": [
     {
      "name": "CANNJudge",
-     "url": "https://cannjudge.cn/contests/s1"
+     "url": "https://cannjudge.cn/contests/public"
     }
    ]
   },
   {
-   "id": "cannjudge-s2",
-   "name": "算子挑战赛S2题目",
+   "id": "cannjudge-theory-exams",
+   "name": "理论试卷库",
    "organizer": "华为昇腾 · CANN 开源社区",
-   "official_url": "https://cannjudge.cn/contests/s2",
+   "official_url": "https://cannjudge.cn/contests/theory-exams",
    "type": "算子优化赛",
    "tags": [
     "华为昇腾",
     "CANNJudge",
     "Ascend C",
-    "算子挑战赛",
-    "长期题库",
-    "26道算子题"
+    "长期题库"
    ],
    "city": "线上",
    "region": "国内",
@@ -1698,8 +1621,8 @@
    "signup": "open",
    "featured": false,
    "keep_season": true,
-   "description": "昇腾算子挑战赛S2题目练习",
-   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/s2`)\n- 算子题目数：26 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\n昇腾算子挑战赛S2题目练习",
+   "description": "华为昇腾 CANNJudge 公开算子评测赛场（含 0 道 Ascend C 算子优化赛题，支持实时功能与性能打榜）。",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/theory-exams`)\n- 算子题目数：0 道\n- 赛季属性：常驻开放算子题库\n\n",
    "compute": {
     "status": "provided",
     "label": "官方提供算力",
@@ -1709,44 +1632,7 @@
    "sources": [
     {
      "name": "CANNJudge",
-     "url": "https://cannjudge.cn/contests/s2"
-    }
-   ]
-  },
-  {
-   "id": "cannjudge-vector",
-   "name": "Vector算子题目",
-   "organizer": "华为昇腾 · CANN 开源社区",
-   "official_url": "https://cannjudge.cn/contests/vector",
-   "type": "算子优化赛",
-   "tags": [
-    "华为昇腾",
-    "CANNJudge",
-    "Ascend C",
-    "长期题库",
-    "149道算子题"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": null,
-   "start": null,
-   "deadline": null,
-   "end": null,
-   "signup": "open",
-   "featured": false,
-   "keep_season": true,
-   "description": "vector算子题目",
-   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/vector`)\n- 算子题目数：149 道\n- 赛季属性：常驻开放算子题库\n\n### 赛事简介\nvector算子题目",
-   "compute": {
-    "status": "provided",
-    "label": "官方提供算力",
-    "note": "CANNJudge 在线判题平台提供昇腾 NPU 硬件自动编译、精度校验与性能打榜，配合华为云昇腾算力券或 CANNLab 即可开发。"
-   },
-   "compute_manual": true,
-   "sources": [
-    {
-     "name": "CANNJudge",
-     "url": "https://cannjudge.cn/contests/vector"
+     "url": "https://cannjudge.cn/contests/theory-exams"
     }
    ]
   },
