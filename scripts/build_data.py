@@ -11,7 +11,7 @@ from __future__ import annotations
 import json
 import re
 from datetime import date, timedelta
-from pathlib import Path
+from urllib.parse import urlsplit
 
 from common import (
     DATA,
@@ -67,6 +67,34 @@ def url_key(url: str | None) -> str | None:
     return re.sub(r"^https?://(www\.)?|[/?&#]+$", "", u)
 
 
+# Only recognize competition routes on the actual platform host. Other links
+# (including project sites and registration forms) retain legacy matching.
+PLATFORMS = {
+    "kaggle.com": ("kaggle", r"/(?:c|competitions)/([\w-]+)", "https://www.kaggle.com/competitions/{}"),
+    "codabench.org": ("codabench", r"/competitions/(\d+)", "https://www.codabench.org/competitions/{}/"),
+    "tianchi.aliyun.com": ("tianchi", r"/competition/entrance/(\d+)", "https://tianchi.aliyun.com/competition/entrance/{}"),
+    "zindi.world": ("zindi", r"/competitions/([\w-]+)", "https://zindi.world/competitions/{}"),
+    "drivendata.org": ("drivendata", r"/competitions/(\d+)", "https://www.drivendata.org/competitions/{}/"),
+    "datafountain.cn": ("datafountain", r"/competitions/(\d+)", "https://www.datafountain.cn/competitions/{}"),
+}
+
+
+def platform_link(url: str | None) -> tuple[str, str] | None:
+    try:
+        parts = urlsplit(url or "")
+    except ValueError:
+        return None
+    rule = PLATFORMS.get((parts.hostname or "").removeprefix("www."))
+    if not rule or parts.scheme not in ("http", "https"):
+        return None
+    platform, route, homepage = rule
+    match = re.match(route + r"(?:/|$)", parts.path, re.ASCII | re.I)
+    if not match:
+        return None
+    slug = match[1]
+    return f"{platform}:{slug.lower()}", homepage.format(slug)
+
+
 def off_topic(c: dict) -> bool:
     """Filter non-contest noise (meetups/salons/webinars) and off-topic events from secondary aggregators."""
     src_name = (c.get("sources") or [{}])[0].get("name", "")
@@ -113,7 +141,12 @@ def infer_mode(c: dict) -> str:
 
 def enrich(c: dict) -> dict:
     item = dict(c)
-    item["tags"] = list(dict.fromkeys(t.strip() for t in (item.get("tags") or []) if t and t.strip()))[:6]
+    item["sources"] = list(c.get("sources") or [])
+    item["tags"] = list(dict.fromkeys(t.strip() for t in (item.get("tags") or []) if t and t.strip()))
+    if link := platform_link(item.get("official_url")):
+        item["platform_id"], item["official_url"] = link
+    if item.get("prize"):
+        item["prize"] = re.sub(r"^US\$\s*", "$", item["prize"])
     item["type"] = classify_type(item.get("name", ""), item.get("type"), item["tags"], item.get("description"))
     item["region"] = infer_region(item)
     item["mode"] = infer_mode(item)
@@ -129,14 +162,97 @@ def load_prev() -> list[dict]:
     json_f = DATA / "competitions.json"
     if json_f.exists():
         try:
-            prev = json.loads(json_f.read_text(encoding="utf-8")).get("competitions", [])
-            for c in prev:
-                if c.get("sources"):
-                    c["sources"] = c["sources"][:1]
-            return prev
+            return json.loads(json_f.read_text(encoding="utf-8")).get("competitions", [])
         except Exception:
             pass
     return []
+
+
+def primary_source(c: dict) -> str:
+    return (c.get("sources") or [{}])[0].get("name", "")
+
+
+def merge_fields(target: dict, other: dict):
+    """Keep the primary record's ID and enrich it with secondary evidence."""
+    for source in other["sources"]:
+        if source not in target["sources"]:
+            target["sources"].append(source)
+    if other.get("platform_id") and not target.get("platform_id"):
+        target["platform_id"] = other["platform_id"]
+        target["official_url"] = other["official_url"]
+
+    names = list(dict.fromkeys([target["name"], *target.get("aliases", []),
+                                other["name"], *other.get("aliases", [])]))
+    target["name"] = next((name for name in names if CHINESE_RE.search(name)), names[0])
+    if len(names) > 1:
+        target["aliases"] = [name for name in names if name != target["name"]]
+    ids = [*target.get("merged_ids", []), other["id"], *other.get("merged_ids", [])]
+    target["merged_ids"] = [key for key in dict.fromkeys(ids) if key != target["id"]]
+    target["tags"] = list(dict.fromkeys(target["tags"] + other["tags"]))
+
+    # CheckAgent publishes Beijing dates. ML Contests often gives only a
+    # calendar day without a timezone. Never shift a date-only value by guesswork.
+    use_beijing = primary_source(target) == "ML Contests" and primary_source(other) == "CheckAgent"
+    for key in ("start", "deadline", "end"):
+        if other.get(key) and (not target.get(key) or use_beijing):
+            target[key] = other[key]
+    for key in ("organizer", "official_url", "detail", "description", "prize_tiers"):
+        if not target.get(key) and other.get(key):
+            target[key] = other[key]
+    if not target.get("prize") and other.get("prize"):
+        target["prize"], target["prize_cny"] = other["prize"], other["prize_cny"]
+    if not target.get("compute_manual"):
+        if other.get("compute_manual"):
+            target["compute"], target["compute_manual"] = other["compute"], True
+        else:
+            # Explicit compute statements outrank platform defaults.
+            evidence = [target.get("detail"), *(other.get(k) for k in ("name", "detail", "description", "prize"))]
+            target["compute"] = analyze_compute(dict(target, detail="\n".join(filter(None, evidence))))
+
+
+def deduplicate(candidates: list[dict]) -> list[dict]:
+    merged = []
+    by_platform = {}
+    by_url = {}
+    names = []
+    seen_ids = set()
+    for raw in candidates:
+        cid = raw.get("id")
+        if not cid or cid in seen_ids:
+            continue
+        seen_ids.add(cid)
+        c = enrich(raw)
+        pid = c.get("platform_id")
+        name = norm_name(c["name"])
+        url = url_key(c.get("official_url"))
+        match = by_platform.get(pid)
+
+        # A known platform ID always beats a title, even an exact match.
+        if not match:
+            for existing_name, existing in names:
+                if pid and existing.get("platform_id"):
+                    continue
+                if name == existing_name:
+                    match = existing
+                    break
+                if not match and min(len(name), len(existing_name)) > 8:
+                    if name in existing_name or existing_name in name:
+                        match = existing
+        if not match and url in by_url:
+            existing = by_url[url]
+            if not (pid and existing.get("platform_id")) and primary_source(existing) != primary_source(c):
+                match = existing
+        if match:
+            merge_fields(match, c)
+        else:
+            merged.append(c)
+            match = c
+            names.append((name, match))
+        if pid:
+            by_platform[pid] = match
+        if url:
+            by_url.setdefault(url, match)
+    return merged
 
 
 def main():
@@ -174,51 +290,8 @@ def main():
         final = c.get("end") or c.get("deadline")
         return not final or final >= cutoff
 
-    merged: list[dict] = []
-    by_name: dict[str, dict] = {}
-    by_url: dict[str, dict] = {}
-    seen_ids: set[str] = set()
-
     candidates = [x for x in manual if alive(x)] + [x for x in scraped + prev if alive(x) and not off_topic(x)]
-    for raw_c in candidates:
-        c = enrich(raw_c)
-        cid = c.get("id")
-        if not cid or cid in seen_ids:
-            continue
-        seen_ids.add(cid)
-
-        k = norm_name(c["name"])
-        u = url_key(c.get("official_url"))
-        dup = by_name.get(k) or next(
-            (by_name[e] for e in by_name if len(k) > 8 and len(e) > 8 and (k in e or e in k)),
-            None,
-        )
-        if not dup and u and u in by_url:
-            src_a = (by_url[u].get("sources") or [{}])[0].get("name")
-            src_b = (c.get("sources") or [{}])[0].get("name")
-            if src_a != src_b:
-                dup = by_url[u]
-
-        if dup:
-            for s in c.get("sources") or []:
-                if s not in dup["sources"]:
-                    dup["sources"].append(s)
-            # Backfill missing prize / deadline / organizer from secondary source if primary lacked it
-            if not dup.get("prize") and c.get("prize"):
-                dup["prize"] = c["prize"]
-                dup["prize_cny"] = c["prize_cny"]
-            if not dup.get("deadline") and c.get("deadline"):
-                dup["deadline"] = c["deadline"]
-            if not dup.get("organizer") and c.get("organizer"):
-                dup["organizer"] = c["organizer"]
-            if not dup.get("detail") and c.get("detail"):
-                dup["detail"] = c["detail"]
-            continue
-
-        by_name[k] = c
-        if u:
-            by_url.setdefault(u, c)
-        merged.append(c)
+    merged = deduplicate(candidates)
 
     # Archive expired items (>14 days past deadline/end)
     archive_f = DATA / "archive.json"

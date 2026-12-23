@@ -6,7 +6,7 @@ Fallback source: raw mlcontests/mlcontests.github.io competitions.json on GitHub
 import html
 import json
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 
 from common import classify_type, fetch, write_source
 
@@ -20,7 +20,15 @@ def parse_date(s: str | None) -> str | None:
     s = s.strip()
     if re.fullmatch(r"\d{4}-\d{2}-\d{2}", s):
         return s
-    for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%dT%H:%M:%SZ"):
+    if "T" in s:
+        try:
+            stamp = datetime.fromisoformat(s.replace("Z", "+00:00"))
+            if stamp.tzinfo:
+                stamp = stamp.astimezone(timezone(timedelta(hours=8)))
+            return stamp.date().isoformat()
+        except ValueError:
+            return None
+    for fmt in ("%d %b %Y", "%d %B %Y"):
         try:
             return datetime.strptime(s, fmt).date().isoformat()
         except ValueError:

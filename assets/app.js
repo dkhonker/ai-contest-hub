@@ -57,7 +57,8 @@
     const st = statusOf(c);
     const dDays = c.deadline ? daysTo(c.deadline) : null;
     const eDays = c.end ? daysTo(c.end) : null;
-    const primarySource = (c.sources && c.sources[0] && c.sources[0].name) || "官方发布";
+    const sources = [...new Set((c.sources || []).map((s) => s.name).filter(Boolean))];
+    if (!sources.length) sources.push("官方发布");
     const compute = c.compute || { status: "unknown", label: "以官方赛制为准", note: "请访问官方页面核对算力要求。" };
     const tiers = Array.isArray(c.prize_tiers) ? c.prize_tiers : [];
     return Object.assign({}, c, {
@@ -70,7 +71,8 @@
       _prize: Number(c.prize_cny) || 0,
       _tiers: tiers,
       _compute: compute,
-      _sourceName: primarySource
+      _sources: sources,
+      _sourceName: sources.join(" / ")
     });
   });
 
@@ -111,11 +113,17 @@
   };
 
   const favs = new Set(JSON.parse(localStorage.getItem("as_station_favs") || "[]"));
+  // Preserve stars saved under a source ID before its card was merged.
+  for (const c of comps) {
+    for (const oldId of c.merged_ids || []) {
+      if (favs.delete(oldId)) favs.add(c.id);
+    }
+  }
   function saveFavs() {
     localStorage.setItem("as_station_favs", JSON.stringify(Array.from(favs)));
     document.getElementById("fav-count").textContent = String(favs.size);
   }
-  document.getElementById("fav-count").textContent = String(favs.size);
+  saveFavs();
 
   let calCursor = new Date(TODAY.getFullYear(), TODAY.getMonth(), 1);
   let lastCalByDay = {};
@@ -213,7 +221,7 @@
 
   // 数据源下拉
   const sourceCounts = {};
-  comps.forEach((c) => { (c.sources || []).forEach((s) => { sourceCounts[s.name] = (sourceCounts[s.name] || 0) + 1; }); });
+  comps.forEach((c) => c._sources.forEach((name) => { sourceCounts[name] = (sourceCounts[name] || 0) + 1; }));
   const sourceSelect = document.getElementById("source-select");
   sourceSelect.innerHTML = '<option value="all">全部平台</option>';
   Object.keys(sourceCounts).sort((a, b) => sourceCounts[b] - sourceCounts[a]).forEach((name) => {
@@ -331,14 +339,14 @@
       else if (state.region === "线下") { if (c._mode === "线上") return false; }
       if (state.freeComputeOnly && c._compute.status === "self") return false;
       if (state.compute !== "all" && c._compute.status !== state.compute) return false;
-      if (state.source !== "all" && !(c.sources || []).some((s) => s.name === state.source)) return false;
+      if (state.source !== "all" && !c._sources.includes(state.source)) return false;
       if (state.tiersOnly && c._tiers.length === 0) return false;
       if (state.highPrizeOnly && c._prize < 50000) return false;
       else if (state.prizeOnly && !c.prize) return false;
       if (state.tag && !(c.tags || []).includes(state.tag) && c.city !== state.tag) return false;
       if (state.q) {
         const hay = [
-          c.name, c.organizer, (c.tags || []).join(" "), c.city, c.prize,
+          c.name, ...(c.aliases || []), c.organizer, (c.tags || []).join(" "), c.city, c.prize,
           c._compute.label, c._compute.note, c.description, c.type, c._sourceName
         ].join(" ").toLowerCase();
         if (!hay.includes(state.q)) return false;
@@ -410,25 +418,35 @@
     );
   }
 
+  function sourceBadges(c) {
+    return c._sources.map((name) => `<span class="badge-src">${esc(name)}</span>`).join(" ");
+  }
+
+  function englishAlias(c) {
+    const alias = /[\u4e00-\u9fff]/.test(c.name) &&
+      (c.aliases || []).find((name) => /[a-z]/i.test(name) && !/[\u4e00-\u9fff]/.test(name));
+    return alias ? `<div class="title-alias" lang="en">${esc(alias)}</div>` : "";
+  }
+
   function cardHTML(c, isSpotlight) {
     const isFav = favs.has(c.id);
     const modeLabel = c._mode === "线上" ? "线上" : (c.city || c._mode);
     return (
       `<article class="card s-${c._status}${isSpotlight ? " spotlight" : ""}" data-id="${esc(c.id)}">` +
         `<div class="card-top">` +
-          `<div class="card-top-left">${badgeHTML(c)}<span class="badge-src">${esc(c._sourceName)}</span></div>` +
+          `<div class="card-top-left">${badgeHTML(c)}${sourceBadges(c)}</div>` +
           `<div class="card-top-right">${countdownHTML(c)}` +
             `<button type="button" class="fav-btn${isFav ? " on" : ""}" data-fav="${esc(c.id)}" title="${isFav ? "取消追踪" : "加入追踪"}">${isFav ? "★" : "☆"}</button>` +
           `</div>` +
         `</div>` +
-        `<h3 class="card-name" title="${esc(c.name)}">${esc(c.name)}</h3>` +
+        `<div><h3 class="card-name" title="${esc(c.name)}">${esc(c.name)}</h3>${englishAlias(c)}</div>` +
         `<div class="card-meta">` +
           `<span class="card-org">${c.organizer ? `主办：${esc(c.organizer)}` : esc(c.type)}</span>` +
           `<span class="card-loc">${esc(c._region)} · ${esc(modeLabel)}</span>` +
         `</div>` +
         prizeBlockHTML(c) +
         computeRowHTML(c) +
-        `<div class="card-tags">${tagBtn(c.type)}${(c.tags || []).filter((t) => t !== c.type && t !== c._sourceName).slice(0, 3).map(tagBtn).join("")}</div>` +
+        `<div class="card-tags">${tagBtn(c.type)}${(c.tags || []).filter((t) => t !== c.type && !c._sources.includes(t)).slice(0, 3).map(tagBtn).join("")}</div>` +
         `<div class="card-footer">` +
           `<span>${dateLine(c)}</span>` +
           (c.official_url ? `<a class="card-go" href="${esc(c.official_url)}" target="_blank" rel="noopener" data-stop="1">直达官网 ↗</a>` : "") +
@@ -446,11 +464,11 @@
     return (
       `<tr data-id="${esc(c.id)}">` +
         `<td><div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">${badgeHTML(c)}${countdownHTML(c)}</div></td>` +
-        `<td><div class="tbl-title">${esc(c.name)}</div><div class="tbl-org">${esc(c.organizer || "见官方页面")} · ${esc(c._region)} · ${esc(c._mode)}</div></td>` +
+        `<td><div class="tbl-title">${esc(c.name)}</div>${englishAlias(c)}<div class="tbl-org">${esc(c.organizer || "见官方页面")} · ${esc(c._region)} · ${esc(c._mode)}</div></td>` +
         `<td><div class="tbl-prize-main" title="${esc(c.prize || "")}">${c.prize ? esc(c.prize) : '<span style="color:var(--ink-muted);font-weight:400">未公布</span>'}</div><div class="tbl-tiers">${esc(tierSummary)}</div></td>` +
         `<td><span class="tbl-compute ${esc(st)}" title="${esc(c._compute.note || "")}">${COMPUTE_ICON[st] || ""} ${esc(c._compute.label)}</span></td>` +
         `<td class="tbl-mono">${c.deadline ? `止 ${fmtDate(c.deadline)}` : c.end ? `终 ${fmtDate(c.end)}` : "待定"}</td>` +
-        `<td><span class="badge-src">${esc(c._sourceName)}</span></td>` +
+        `<td>${sourceBadges(c)}</td>` +
         `<td class="col-act">` +
           `<button type="button" class="fav-btn${isFav ? " on" : ""}" data-fav="${esc(c.id)}">${isFav ? "★" : "☆"}</button> ` +
           (c.official_url ? `<a class="card-go" href="${esc(c.official_url)}" target="_blank" rel="noopener" data-stop="1">官网 ↗</a>` : "") +
@@ -649,13 +667,13 @@
       { k: "赛道与形式", v: `${esc(c.type)} · ${esc(c._region)} · ${esc(c._mode)}${c.city && c.city !== "线上" ? ` (${esc(c.city)})` : ""}` },
       { k: "报名截止", v: c.deadline ? fmtDate(c.deadline) : "以官方页面为准", cls: "mono" },
       { k: "完整赛程", v: `${fmtDate(c.start)} → ${fmtDate(c.end || c.deadline)}`, cls: "mono" },
-      { k: "采集平台", v: (c.sources || []).map((s) => esc(s.name)).join(" / ") }
+      { k: "采集平台", v: esc(c._sourceName) }
     ];
     if (c.participants) infoCells.push({ k: "参与热度", v: `${Number(c.participants).toLocaleString()} 人/队` });
     if (c.tags && c.tags.length) infoCells.push({ k: "赛题标签", v: c.tags.map(tagBtn).join(" "), full: true });
 
     document.getElementById("modal-body").innerHTML =
-      `<h3 id="modal-title">${esc(c.name)}</h3>` +
+      `<h3 id="modal-title">${esc(c.name)}</h3>` + englishAlias(c) +
       `<div class="modal-highlight-grid">` +
         `<div class="hl-box prize-box">` +
           `<div class="hl-k">💰 奖金池与分名次明细</div>` +
