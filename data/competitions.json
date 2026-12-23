@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "total": 292,
+  "total": 289,
   "sources": [
     {
       "key": "devpost",
@@ -2631,7 +2631,10 @@
         "CANNJudge",
         "Ascend C",
         "月度天梯赛",
-        "12道算子题"
+        "12道算子题",
+        "14道算子题",
+        "25道算子题",
+        "20道算子题"
       ],
       "city": "线上",
       "region": "国内",
@@ -2682,7 +2685,19 @@
       ],
       "mode": "线上",
       "prize_cny": 0,
-      "prize_tiers": []
+      "prize_tiers": [],
+      "aliases": [
+        "CANN 算子天梯赛（8月赛）",
+        "CANN 算子天梯赛（12月赛）",
+        "CANN算子天梯赛（10-11月赛）",
+        "CANN 算子天梯赛（9月赛）"
+      ],
+      "merged_ids": [
+        "cannjudge-ladder_august",
+        "cannjudge-ladder_december",
+        "cannjudge-ladder_october",
+        "cannjudge-ladder_september"
+      ]
     },
     {
       "id": "cannjudge-mat-chem-sim-pred",
@@ -2695,7 +2710,11 @@
         "CANNJudge",
         "Ascend C",
         "行业算子专场",
-        "14道算子题"
+        "14道算子题",
+        "CANN Judge",
+        "Agent",
+        "量化",
+        "其他"
       ],
       "city": "线上",
       "region": "国内",
@@ -2726,7 +2745,13 @@
       ],
       "mode": "线上",
       "prize_cny": 508000,
-      "prize_tiers": []
+      "prize_tiers": [],
+      "aliases": [
+        "总奖金50.8万元｜第二届石油和化工行业人工智能创新大赛：算子赛道线上打榜，学生和社会人员均可报名"
+      ],
+      "merged_ids": [
+        "checkagent-246"
+      ]
     },
     {
       "id": "cannjudge-north_china_final",
@@ -3698,7 +3723,7 @@
       "deadline": "2026-12-30",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 116,
+      "participants": 117,
       "description": "Devfolio 国际黑客松",
       "sources": [
         {
@@ -3831,7 +3856,9 @@
         "Devfolio",
         "AI",
         "HealthTech",
-        "Hardware"
+        "Hardware",
+        "MLH",
+        "黑客松"
       ],
       "city": "海外线下",
       "region": "国际",
@@ -3859,7 +3886,10 @@
         "status": "low",
         "label": "轻量 / API 即可",
         "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
+      },
+      "merged_ids": [
+        "mlh-techacks-tech"
+      ]
     },
     {
       "id": "devpost-29135",
@@ -3943,7 +3973,9 @@
         "Devpost",
         "AI/ML",
         "Beginner Friendly",
-        "Social Good"
+        "Social Good",
+        "MLH",
+        "黑客松"
       ],
       "city": "UC Santa Cruz - Stevenson Event Center",
       "region": "国际",
@@ -3971,7 +4003,13 @@
         "status": "low",
         "label": "轻量 / API 即可",
         "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
+      },
+      "aliases": [
+        "Cruzhacks"
+      ],
+      "merged_ids": [
+        "mlh-cruzhacks-com"
+      ]
     },
     {
       "id": "devpost-30463",
@@ -4100,7 +4138,7 @@
       "deadline": "2027-01-15",
       "end": "2027-01-15",
       "signup": "open",
-      "participants": 1288,
+      "participants": 1289,
       "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Web",
       "sources": [
         {
@@ -4136,7 +4174,7 @@
       "deadline": "2027-01-14",
       "end": "2027-01-14",
       "signup": "open",
-      "participants": 568,
+      "participants": 569,
       "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Robotic Process Automation",
       "sources": [
         {
@@ -4313,7 +4351,7 @@
       "deadline": "2027-01-12",
       "end": "2027-01-12",
       "signup": "open",
-      "participants": 5152,
+      "participants": 5158,
       "description": "Devpost 黑客松，主题：Databases、Gaming、Machine Learning/AI",
       "sources": [
         {
@@ -4636,7 +4674,7 @@
       "deadline": "2027-02-01",
       "end": "2027-02-01",
       "signup": "open",
-      "participants": 1801,
+      "participants": 1802,
       "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Web",
       "sources": [
         {
@@ -4672,7 +4710,7 @@
       "deadline": "2027-01-25",
       "end": "2027-01-25",
       "signup": "open",
-      "participants": 7064,
+      "participants": 7068,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Communication、Voice skills",
       "sources": [
         {
@@ -4708,7 +4746,7 @@
       "deadline": "2027-02-15",
       "end": "2027-02-15",
       "signup": "open",
-      "participants": 558,
+      "participants": 559,
       "description": "Devpost 黑客松，主题：Databases、Web、Beginner Friendly",
       "sources": [
         {
@@ -4780,7 +4818,7 @@
       "deadline": "2026-12-25",
       "end": "2026-12-25",
       "signup": "open",
-      "participants": 1750,
+      "participants": 1751,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Open Ended、Machine Learning/AI",
       "sources": [
         {
@@ -4852,7 +4890,7 @@
       "deadline": "2027-01-11",
       "end": "2027-01-11",
       "signup": "open",
-      "participants": 8159,
+      "participants": 8164,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Web、Social Good",
       "sources": [
         {
@@ -4987,7 +5025,9 @@
         "Devpost",
         "AI/ML",
         "Beginner Friendly",
-        "IoT"
+        "IoT",
+        "MLH",
+        "黑客松"
       ],
       "city": "Bossone Research Ctr - Drexel University",
       "region": "国际",
@@ -5015,7 +5055,13 @@
         "status": "low",
         "label": "轻量 / API 即可",
         "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
+      },
+      "aliases": [
+        "DragonHacks"
+      ],
+      "merged_ids": [
+        "mlh-dragonhacks-xyz"
+      ]
     },
     {
       "id": "devpost-32082",
@@ -5252,7 +5298,7 @@
       "deadline": "2027-03-11",
       "end": "2027-03-11",
       "signup": "open",
-      "participants": 972,
+      "participants": 974,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Robotic Process Automation",
       "sources": [
         {
@@ -5288,7 +5334,7 @@
       "deadline": "2027-02-01",
       "end": "2027-02-01",
       "signup": "upcoming",
-      "participants": 332,
+      "participants": 333,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
       "sources": [
         {
@@ -5360,7 +5406,7 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 721,
+      "participants": 722,
       "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Machine Learning/AI",
       "sources": [
         {
@@ -5648,7 +5694,7 @@
       "deadline": "2027-02-07",
       "end": "2027-02-07",
       "signup": "upcoming",
-      "participants": 17,
+      "participants": 18,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
       "sources": [
         {
@@ -5792,7 +5838,7 @@
       "deadline": "2026-12-27",
       "end": "2026-12-27",
       "signup": "open",
-      "participants": 2004,
+      "participants": 2005,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -6222,7 +6268,7 @@
       "deadline": "2027-01-25",
       "end": "2027-01-25",
       "signup": "open",
-      "participants": 103,
+      "participants": 106,
       "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Design",
       "sources": [
         {
@@ -6518,7 +6564,7 @@
       "start": "2026-11-07",
       "deadline": "2027-01-17",
       "end": "2027-01-17",
-      "participants": 3350,
+      "participants": 3354,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
       "sources": [
         {
@@ -6551,7 +6597,7 @@
       "start": "2026-12-16",
       "deadline": "2027-02-14",
       "end": "2027-02-14",
-      "participants": 321,
+      "participants": 322,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
       "sources": [
         {
@@ -6617,7 +6663,7 @@
       "start": "2026-12-23",
       "deadline": "2026-12-31",
       "end": "2026-12-31",
-      "participants": 1479,
+      "participants": 1480,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
       "sources": [
         {
@@ -7077,6 +7123,7 @@
           "url": "https://mlcontests.com/"
         }
       ],
+      "platform_id": "kaggle:generalist-gaming-agent",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -7088,7 +7135,7 @@
     },
     {
       "id": "mlc-www-kaggle-com-competitions-google-verifiable-quantum-circuit-compilation",
-      "name": "Optimise Quantum Circuits",
+      "name": "Google Quantum AI｜可验证量子电路编译打榜",
       "organizer": "Google Quantum AI",
       "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
       "type": "数据算法赛",
@@ -7096,21 +7143,27 @@
         "Kaggle",
         "computer science",
         "agents",
-        "code"
+        "code",
+        "其他"
       ],
       "city": "线上",
       "region": "国际",
       "prize": "$150,000",
-      "start": "2026-10-22",
-      "deadline": "2027-01-13",
-      "end": "2027-01-20",
+      "start": "2026-10-23",
+      "deadline": "2027-01-14",
+      "end": "2027-01-21",
       "description": "Kaggle 平台赛事",
       "sources": [
         {
           "name": "ML Contests",
           "url": "https://mlcontests.com/"
+        },
+        {
+          "name": "CheckAgent",
+          "url": "https://www.checkagent.cn/article/122"
         }
       ],
+      "platform_id": "kaggle:google-verifiable-quantum-circuit-compilation",
       "mode": "线上",
       "prize_cny": 1080000,
       "prize_tiers": [],
@@ -7118,11 +7171,17 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
+      },
+      "aliases": [
+        "Optimise Quantum Circuits"
+      ],
+      "merged_ids": [
+        "checkagent-122"
+      ]
     },
     {
       "id": "mlc-www-kaggle-com-competitions-name-that-llm",
-      "name": "Identify Which LLM Generated Text Samples",
+      "name": "Kaggle 新赛｜18 个大模型文本溯源，总奖金 5 万美元",
       "organizer": "Kaggle",
       "official_url": "https://www.kaggle.com/competitions/name-that-llm",
       "type": "数据算法赛",
@@ -7130,14 +7189,17 @@
         "Kaggle",
         "classification",
         "measurable",
-        "llm"
+        "llm",
+        "NLP",
+        "数据挖掘",
+        "LLM"
       ],
       "city": "线上",
       "region": "国际",
       "prize": "$50,000",
       "start": "2026-10-14",
       "deadline": "2027-01-07",
-      "end": "2027-01-13",
+      "end": "2027-01-14",
       "description": "Kaggle 平台赛事",
       "sources": [
         {
@@ -7149,6 +7211,7 @@
           "url": "https://www.checkagent.cn/article/262"
         }
       ],
+      "platform_id": "kaggle:name-that-llm",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -7156,7 +7219,13 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
+      },
+      "aliases": [
+        "Identify Which LLM Generated Text Samples"
+      ],
+      "merged_ids": [
+        "checkagent-262"
+      ]
     },
     {
       "id": "mlc-www-kaggle-com-competitions-nfl-big-data-bowl-2027",
@@ -7183,6 +7252,7 @@
           "url": "https://mlcontests.com/"
         }
       ],
+      "platform_id": "kaggle:nfl-big-data-bowl-2027",
       "mode": "线上",
       "prize_cny": 720000,
       "prize_tiers": [],
@@ -7194,7 +7264,7 @@
     },
     {
       "id": "mlc-www-kaggle-com-competitions-novartis-breastcancer",
-      "name": "Predict Cancer Risk from Clinical and Biomarker Factors",
+      "name": "Kaggle × Novartis｜乳腺癌进展风险排序，奖池 5 万美元",
       "organizer": "Novartis ",
       "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
       "type": "数据算法赛",
@@ -7202,14 +7272,15 @@
         "Kaggle",
         "healthcare",
         "medicine",
-        "tabular"
+        "tabular",
+        "数据挖掘"
       ],
       "city": "线上",
       "region": "国际",
       "prize": "$50,000",
-      "start": "2026-12-17",
-      "deadline": "2027-03-11",
-      "end": "2027-03-18",
+      "start": "2026-12-18",
+      "deadline": "2027-03-12",
+      "end": "2027-03-19",
       "description": "Kaggle 平台赛事",
       "sources": [
         {
@@ -7221,6 +7292,7 @@
           "url": "https://www.checkagent.cn/article/278"
         }
       ],
+      "platform_id": "kaggle:novartis-breastcancer",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -7228,25 +7300,32 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
+      },
+      "aliases": [
+        "Predict Cancer Risk from Clinical and Biomarker Factors"
+      ],
+      "merged_ids": [
+        "checkagent-278"
+      ]
     },
     {
       "id": "mlc-www-kaggle-com-competitions-petfinder-ai-fur-good",
-      "name": "Build a Fundraising System for Pet Shelters",
+      "name": "Kaggle PetFinder.my｜AI Fur Good 宠物公益募资赛，奖池 5 万美元",
       "organizer": "PetFinder.my",
       "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
       "type": "数据算法赛",
       "tags": [
         "Kaggle",
         "hackathon",
-        "subjective"
+        "subjective",
+        "数据挖掘"
       ],
       "city": "线上",
       "region": "国际",
       "prize": "$50,000",
       "start": "2026-12-15",
       "deadline": "2027-02-22",
-      "end": "2027-02-28",
+      "end": "2027-03-01",
       "description": "Kaggle 平台赛事",
       "sources": [
         {
@@ -7258,6 +7337,7 @@
           "url": "https://www.checkagent.cn/article/277"
         }
       ],
+      "platform_id": "kaggle:petfinder-ai-fur-good",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -7265,7 +7345,13 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
+      },
+      "aliases": [
+        "Build a Fundraising System for Pet Shelters"
+      ],
+      "merged_ids": [
+        "checkagent-277"
+      ]
     },
     {
       "id": "mlc-www-kaggle-com-competitions-physical-engineerings-last-exam",
@@ -7292,6 +7378,7 @@
           "url": "https://mlcontests.com/"
         }
       ],
+      "platform_id": "kaggle:physical-engineerings-last-exam",
       "mode": "线上",
       "prize_cny": 2880000,
       "prize_tiers": [],
@@ -7303,7 +7390,7 @@
     },
     {
       "id": "mlc-www-kaggle-com-competitions-santa-2026",
-      "name": "Santa 2026: Write Short Programs To Solve Arithmetic Puzzles",
+      "name": "Kaggle 圣诞赛｜算术程序搜索生成目标数，总奖金 5 万美元",
       "organizer": "Kaggle",
       "official_url": "https://www.kaggle.com/competitions/santa-2026",
       "type": "数据算法赛",
@@ -7311,14 +7398,15 @@
         "Kaggle",
         "optimisation",
         "efficiency",
-        "programming"
+        "programming",
+        "其他"
       ],
       "city": "线上",
       "region": "国际",
       "prize": "$50,000",
       "start": "2026-11-18",
-      "deadline": "2027-01-21",
-      "end": "2027-01-28",
+      "deadline": "2027-01-22",
+      "end": "2027-01-29",
       "description": "Kaggle 平台赛事",
       "sources": [
         {
@@ -7330,6 +7418,7 @@
           "url": "https://www.checkagent.cn/article/265"
         }
       ],
+      "platform_id": "kaggle:santa-2026",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -7337,11 +7426,17 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
+      },
+      "aliases": [
+        "Santa 2026: Write Short Programs To Solve Arithmetic Puzzles"
+      ],
+      "merged_ids": [
+        "checkagent-265"
+      ]
     },
     {
       "id": "mlc-www-kaggle-com-competitions-squares-in-squares",
-      "name": "Optimal Square Packing",
+      "name": "Kaggle 新赛｜正方形最优装填，总奖金 5 万美元",
       "organizer": "Kaggle",
       "official_url": "https://www.kaggle.com/competitions/squares-in-squares",
       "type": "数据算法赛",
@@ -7349,14 +7444,15 @@
         "Kaggle",
         "optimisation",
         "mathematics",
-        "measurable"
+        "measurable",
+        "其他"
       ],
       "city": "线上",
       "region": "国际",
       "prize": "$50,000",
       "start": "2026-10-21",
-      "deadline": "2027-07-11",
-      "end": "2027-07-18",
+      "deadline": "2027-07-12",
+      "end": "2027-07-19",
       "description": "Kaggle 平台赛事",
       "sources": [
         {
@@ -7368,6 +7464,7 @@
           "url": "https://www.checkagent.cn/article/263"
         }
       ],
+      "platform_id": "kaggle:squares-in-squares",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -7375,7 +7472,13 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
+      },
+      "aliases": [
+        "Optimal Square Packing"
+      ],
+      "merged_ids": [
+        "checkagent-263"
+      ]
     },
     {
       "id": "mlc-www-synapse-org-Synapse-syn68634259-wiki-633407",
@@ -8143,6 +8246,7 @@
           "url": "https://tianchi.aliyun.com/competition/activeList"
         }
       ],
+      "platform_id": "tianchi:231573",
       "mode": "线上",
       "prize_cny": 0,
       "prize_tiers": [],
@@ -8177,6 +8281,7 @@
           "url": "https://tianchi.aliyun.com/competition/activeList"
         }
       ],
+      "platform_id": "tianchi:532338",
       "mode": "线上",
       "prize_cny": 5000,
       "prize_tiers": [],
@@ -8195,7 +8300,11 @@
       "tags": [
         "天池",
         "自然语言处理",
-        "大语言模型"
+        "大语言模型",
+        "阿里云天池",
+        "CV",
+        "NLP",
+        "LLM"
       ],
       "city": "线上",
       "region": "国内",
@@ -8204,14 +8313,19 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 3809,
+      "participants": 3810,
       "description": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取\n题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取\n或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
       "sources": [
         {
           "name": "阿里云天池",
           "url": "https://tianchi.aliyun.com/competition/activeList"
+        },
+        {
+          "name": "CheckAgent",
+          "url": "https://www.checkagent.cn/article/117"
         }
       ],
+      "platform_id": "tianchi:532510",
       "mode": "线上",
       "prize_cny": 20000,
       "prize_tiers": [],
@@ -8219,7 +8333,13 @@
         "status": "self",
         "label": "部分自备算力",
         "note": "天池部分赛题提供 PAI-DSW 试用算力，但主流大模型/视觉算法赛冲榜通常需要自备 GPU 或云算力。"
-      }
+      },
+      "aliases": [
+        "天池 × 知乎知学堂｜复杂表格识别与内容理解"
+      ],
+      "merged_ids": [
+        "checkagent-117"
+      ]
     },
     {
       "id": "tianchi-532512",
@@ -8248,6 +8368,7 @@
           "url": "https://tianchi.aliyun.com/competition/activeList"
         }
       ],
+      "platform_id": "tianchi:532512",
       "mode": "线上",
       "prize_cny": 0,
       "prize_tiers": [],
@@ -8267,7 +8388,10 @@
         "天池",
         "机器人",
         "工业制造",
-        "第三方竞赛"
+        "第三方竞赛",
+        "阿里云天池",
+        "CV",
+        "Agent"
       ],
       "city": "线上",
       "region": "国内",
@@ -8288,6 +8412,7 @@
           "url": "https://www.checkagent.cn/article/45"
         }
       ],
+      "platform_id": "tianchi:532515",
       "mode": "线上",
       "prize_cny": 500000,
       "prize_tiers": [],
@@ -8295,7 +8420,13 @@
         "status": "self",
         "label": "部分自备算力",
         "note": "天池部分赛题提供 PAI-DSW 试用算力，但主流大模型/视觉算法赛冲榜通常需要自备 GPU 或云算力。"
-      }
+      },
+      "aliases": [
+        "OpenLET 具身智能挑战赛｜冬季仿真榜"
+      ],
+      "merged_ids": [
+        "checkagent-45"
+      ]
     },
     {
       "id": "tianchi-532537",
@@ -8304,7 +8435,9 @@
       "official_url": "https://tianchi.aliyun.com/competition/entrance/532537",
       "type": "数据算法赛",
       "tags": [
-        "天池"
+        "天池",
+        "阿里云天池",
+        "CV"
       ],
       "city": "线上",
       "region": "国内",
@@ -8319,16 +8452,33 @@
         {
           "name": "阿里云天池",
           "url": "https://tianchi.aliyun.com/competition/activeList"
+        },
+        {
+          "name": "CheckAgent",
+          "url": "https://www.checkagent.cn/article/258"
         }
       ],
+      "platform_id": "tianchi:532537",
       "mode": "线上",
       "prize_cny": 100000,
-      "prize_tiers": [],
+      "prize_tiers": [
+        {
+          "rank": "一等奖",
+          "amount": "¥2.5万",
+          "slots": null
+        }
+      ],
       "compute": {
         "status": "self",
         "label": "部分自备算力",
         "note": "天池部分赛题提供 PAI-DSW 试用算力，但主流大模型/视觉算法赛冲榜通常需要自备 GPU 或云算力。"
-      }
+      },
+      "aliases": [
+        "天池新赛｜扫描图纸变 SVG，单题奖池 5 万元，学生和社会人员都能报"
+      ],
+      "merged_ids": [
+        "checkagent-258"
+      ]
     },
     {
       "id": "tianchi-532538",
@@ -8337,7 +8487,9 @@
       "official_url": "https://tianchi.aliyun.com/competition/entrance/532538",
       "type": "数据算法赛",
       "tags": [
-        "天池"
+        "天池",
+        "阿里云天池",
+        "3D"
       ],
       "city": "线上",
       "region": "国内",
@@ -8346,7 +8498,7 @@
       "deadline": "2027-02-15",
       "end": "2027-03-11",
       "signup": "open",
-      "participants": 459,
+      "participants": 460,
       "description": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、门、窗与幕墙、楼梯、栏杆八类构件。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
       "sources": [
         {
@@ -8358,6 +8510,7 @@
           "url": "https://www.checkagent.cn/article/264"
         }
       ],
+      "platform_id": "tianchi:532538",
       "mode": "线上",
       "prize_cny": 100000,
       "prize_tiers": [],
@@ -8365,7 +8518,13 @@
         "status": "self",
         "label": "部分自备算力",
         "note": "天池部分赛题提供 PAI-DSW 试用算力，但主流大模型/视觉算法赛冲榜通常需要自备 GPU 或云算力。"
-      }
+      },
+      "aliases": [
+        "天池新赛｜CAD 图纸重建 BIM 模型，单赛道奖池 5 万元"
+      ],
+      "merged_ids": [
+        "checkagent-264"
+      ]
     },
     {
       "id": "modelscope-342",
@@ -8940,7 +9099,8 @@
       "type": "黑客松",
       "tags": [
         "机器学习/AI",
-        "计算机视觉"
+        "计算机视觉",
+        "智能体"
       ],
       "city": "135宪法大道，门洛帕克，加州，94025，美国",
       "prize": null,
@@ -8968,7 +9128,10 @@
         "status": "low",
         "label": "轻量 / API 即可",
         "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
+      },
+      "merged_ids": [
+        "ch-lumaevt-iOKzO5QEKBA1yjI"
+      ]
     },
     {
       "id": "ch-lumaevt-E7jy1KFGDI23ObH",
@@ -9075,39 +9238,6 @@
       }
     },
     {
-      "id": "checkagent-117",
-      "name": "天池 × 知乎知学堂｜复杂表格识别与内容理解",
-      "official_url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
-      "type": "数据算法赛",
-      "tags": [
-        "阿里云天池",
-        "CV",
-        "NLP",
-        "LLM"
-      ],
-      "city": "线上",
-      "region": "国内",
-      "prize": "每季度 ¥20,000",
-      "start": "2026-10-01",
-      "deadline": "2026-12-31",
-      "end": "2026-12-31",
-      "signup": "open",
-      "sources": [
-        {
-          "name": "CheckAgent",
-          "url": "https://www.checkagent.cn/article/117"
-        }
-      ],
-      "mode": "线上",
-      "prize_cny": 20000,
-      "prize_tiers": [],
-      "compute": {
-        "status": "self",
-        "label": "部分自备算力",
-        "note": "天池部分赛题提供 PAI-DSW 试用算力，但主流大模型/视觉算法赛冲榜通常需要自备 GPU 或云算力。"
-      }
-    },
-    {
       "id": "checkagent-119",
       "name": "SemEval 2027 CLaS｜大模型跨语言内部干预打榜",
       "official_url": "https://clas-semeval2027.github.io/clas.semeval2027/register/",
@@ -9203,37 +9333,6 @@
         "status": "self",
         "label": "建议自备算力",
         "note": "外部算法建模或大模型微调/评测类赛事一般不统一提供免费 GPU，建议提前准备本地或云端算力。"
-      }
-    },
-    {
-      "id": "checkagent-122",
-      "name": "Google Quantum AI｜可验证量子电路编译打榜",
-      "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview",
-      "type": "数据算法赛",
-      "tags": [
-        "Kaggle",
-        "其他"
-      ],
-      "city": "线上",
-      "region": "国际",
-      "prize": "US$150,000",
-      "start": "2026-10-23",
-      "deadline": "2027-01-14",
-      "end": "2027-01-21",
-      "signup": "open",
-      "sources": [
-        {
-          "name": "CheckAgent",
-          "url": "https://www.checkagent.cn/article/122"
-        }
-      ],
-      "mode": "线上",
-      "prize_cny": 1080000,
-      "prize_tiers": [],
-      "compute": {
-        "status": "provided",
-        "label": "官方提供算力",
-        "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
       }
     },
     {
@@ -9361,6 +9460,7 @@
           "url": "https://www.checkagent.cn/article/240"
         }
       ],
+      "platform_id": "zindi:genai-for-good-challenge",
       "mode": "线上",
       "prize_cny": 288000,
       "prize_tiers": [],
@@ -9391,6 +9491,7 @@
           "url": "https://www.checkagent.cn/article/241"
         }
       ],
+      "platform_id": "zindi:telcoretrieve-challenge-unlocking-telco-knowledge",
       "mode": "线上",
       "prize_cny": 62400,
       "prize_tiers": [
@@ -9506,43 +9607,6 @@
       }
     },
     {
-      "id": "checkagent-258",
-      "name": "天池新赛｜扫描图纸变 SVG，单题奖池 5 万元，学生和社会人员都能报",
-      "official_url": "https://tianchi.aliyun.com/competition/entrance/532537/information",
-      "type": "数据算法赛",
-      "tags": [
-        "阿里云天池",
-        "CV"
-      ],
-      "city": "线上",
-      "region": "国内",
-      "prize": "单题奖池 ¥5 万 · 一等奖 ¥2.5 万",
-      "start": "2026-11-30",
-      "deadline": "2027-02-15",
-      "end": "2027-03-11",
-      "signup": "open",
-      "sources": [
-        {
-          "name": "CheckAgent",
-          "url": "https://www.checkagent.cn/article/258"
-        }
-      ],
-      "mode": "线上",
-      "prize_cny": 50000,
-      "prize_tiers": [
-        {
-          "rank": "一等奖",
-          "amount": "¥2.5万",
-          "slots": null
-        }
-      ],
-      "compute": {
-        "status": "self",
-        "label": "部分自备算力",
-        "note": "天池部分赛题提供 PAI-DSW 试用算力，但主流大模型/视觉算法赛冲榜通常需要自备 GPU 或云算力。"
-      }
-    },
-    {
       "id": "checkagent-259",
       "name": "$50,000奖金池！MIT联合发起的多模态语音算法新赛《Where the Wild Features Are》",
       "official_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
@@ -9573,7 +9637,7 @@
     {
       "id": "checkagent-260",
       "name": "Kaggle 脑机接口新赛｜从小鼠脑信号重建汉字，总奖金 1 万美元",
-      "official_url": "https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge/overview",
+      "official_url": "https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge",
       "type": "数据算法赛",
       "tags": [
         "Kaggle",
@@ -9592,6 +9656,7 @@
           "url": "https://www.checkagent.cn/article/260"
         }
       ],
+      "platform_id": "kaggle:siclink-mouse-visual-reconstruction-bci-challenge",
       "mode": "线上",
       "prize_cny": 72000,
       "prize_tiers": [],
@@ -9643,7 +9708,7 @@
       ],
       "city": "线上",
       "region": "国际",
-      "prize": "US$1,000",
+      "prize": "$1,000",
       "start": "2026-12-04",
       "deadline": null,
       "end": "2027-03-02",
@@ -9654,6 +9719,7 @@
           "url": "https://www.checkagent.cn/article/273"
         }
       ],
+      "platform_id": "zindi:farmedge-tinyml-challenge",
       "mode": "线上",
       "prize_cny": 7200,
       "prize_tiers": [],
@@ -9674,7 +9740,7 @@
       ],
       "city": "线上",
       "region": "国际",
-      "prize": "US$10,000",
+      "prize": "$10,000",
       "start": null,
       "deadline": "2027-01-20",
       "end": "2027-01-20",
@@ -9759,7 +9825,7 @@
     {
       "id": "checkagent-46",
       "name": "Enveda CASMI 2026｜从串联质谱识别分子结构打榜",
-      "official_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview",
+      "official_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
       "type": "数据算法赛",
       "tags": [
         "Kaggle",
@@ -9768,7 +9834,7 @@
       ],
       "city": "线上",
       "region": "国际",
-      "prize": "US$5万",
+      "prize": "$5万",
       "start": "2026-09-14",
       "deadline": "2026-12-08",
       "end": "2026-12-15",
@@ -9779,6 +9845,7 @@
           "url": "https://www.checkagent.cn/article/46"
         }
       ],
+      "platform_id": "kaggle:enveda-casmi26-molecule-id-mass-spectra",
       "mode": "线上",
       "prize_cny": 360000,
       "prize_tiers": [],
@@ -9791,7 +9858,7 @@
     {
       "id": "checkagent-47",
       "name": "Smart Buildings 2026｜建筑暖通控制策略打榜",
-      "official_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview",
+      "official_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
       "type": "数据算法赛",
       "tags": [
         "Kaggle",
@@ -9810,6 +9877,7 @@
           "url": "https://www.checkagent.cn/article/47"
         }
       ],
+      "platform_id": "kaggle:neurips-2026-smart-buildings",
       "mode": "线上",
       "prize_cny": 180000,
       "prize_tiers": [],
@@ -9830,7 +9898,7 @@
       ],
       "city": "线上",
       "region": "国际",
-      "prize": "US$5,000",
+      "prize": "$5,000",
       "start": "2026-10-16",
       "deadline": "2026-12-13",
       "end": "2026-12-13",
@@ -9841,6 +9909,7 @@
           "url": "https://www.checkagent.cn/article/54"
         }
       ],
+      "platform_id": "zindi:french-embassy-underwater-vessel-noise-challenge",
       "mode": "线上",
       "prize_cny": 36000,
       "prize_tiers": [],
@@ -9917,7 +9986,7 @@
     {
       "id": "checkagent-59",
       "name": "DrivenData 文档摘要练习榜｜用本地大模型写论文摘要",
-      "official_url": "https://www.drivendata.org/competitions/297/whats-up-docs/",
+      "official_url": "https://www.drivendata.org/competitions/297/",
       "type": "数据算法赛",
       "tags": [
         "DrivenData",
@@ -9937,6 +10006,7 @@
           "url": "https://www.checkagent.cn/article/59"
         }
       ],
+      "platform_id": "drivendata:297",
       "mode": "线上",
       "prize_cny": 0,
       "prize_tiers": [],
@@ -9969,6 +10039,7 @@
           "url": "https://www.checkagent.cn/article/60"
         }
       ],
+      "platform_id": "codabench:18457",
       "mode": "线上",
       "prize_cny": 0,
       "prize_tiers": [],
