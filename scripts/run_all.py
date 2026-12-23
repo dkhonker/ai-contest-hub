@@ -26,6 +26,7 @@ FETCHERS = [
     ("hack2skill", ["fetch_hack2skill.py"]),
     ("hackerearth", ["fetch_hackerearth.py"]),
     ("competehub", ["fetch_competehub.py", "50"]),
+    ("checkagent", ["fetch_checkagent.py"]),
 ]
 
 

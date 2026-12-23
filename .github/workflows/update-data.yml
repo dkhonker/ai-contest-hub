@@ -5,13 +5,17 @@ on:
     - cron: "17 23 * * *" # 每天北京时间 07:17 自动抓取
   workflow_dispatch:
 
-permissions:
-  contents: write
+concurrency:
+  group: contest-data-pages
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
+      TZ: Asia/Shanghai
       FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
     steps:
       - name: Checkout repository
@@ -24,6 +28,16 @@ jobs:
 
       - name: Run all fetchers and build dataset
         run: python3 scripts/run_all.py
+
+      - name: Package static site
+        run: |
+          mkdir -p _site/data
+          cp -r index.html assets LICENSE NOTICE _site/
+          cp data/data.js data/competitions.json _site/data/
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
 
       - name: Send deadline reminders (optional)
         run: python3 scripts/notify.py || echo "::warning::notify failed"
@@ -41,3 +55,17 @@ jobs:
       - name: Failure alert (optional)
         if: failure()
         run: python3 scripts/notify.py --fail "AI 赛事雷达每日自动抓取失败，请检查 GitHub Actions 日志。"
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

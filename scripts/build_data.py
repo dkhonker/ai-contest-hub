@@ -33,7 +33,7 @@ NOT_CONTEST_RE = re.compile(
 CHINESE_RE = re.compile(r"[\u4e00-\u9fff]")
 
 # Secondary aggregators rank after first-party official platforms during deduplication
-SECONDARY_SOURCES = ("modelscope", "competehub")
+SECONDARY_SOURCES = ("modelscope", "competehub", "checkagent")
 
 SOURCE_LABELS = {
     "cannjudge": "CANNJudge",
@@ -52,6 +52,7 @@ SOURCE_LABELS = {
     "hack2skill": "Hack2Skill",
     "hackerearth": "HackerEarth",
     "competehub": "AI赛事通",
+    "checkagent": "CheckAgent",
 }
 
 

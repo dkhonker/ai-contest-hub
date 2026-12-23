@@ -1,0 +1,1418 @@
+{
+ "updated": "2026-12-23",
+ "source": "checkagent",
+ "count": 60,
+ "competitions": [
+  {
+   "id": "checkagent-116",
+   "name": "Universal Cup × 华为冬季赛｜低误码 LDPC 译码打榜",
+   "official_url": "https://challenge.ucup.ac/",
+   "type": "数据算法赛",
+   "tags": [
+    "Universal Cup",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "38,000 欧元",
+   "start": "2026-11-06",
+   "deadline": null,
+   "end": "2026-12-08",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/116"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-117",
+   "name": "天池 × 知乎知学堂｜复杂表格识别与内容理解",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
+   "type": "数据算法赛",
+   "tags": [
+    "阿里云天池",
+    "CV",
+    "NLP",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "每季度 ¥20,000",
+   "start": "2026-10-01",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/117"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-118",
+   "name": "Artix AI Contest Fall 2026｜三小时机器学习打榜",
+   "official_url": "https://ioai.artix.tech/contest",
+   "type": "数据算法赛",
+   "tags": [
+    "Artix IOAI Training",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖金 US$200",
+   "start": "2026-11-28",
+   "deadline": null,
+   "end": "2026-11-28",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/118"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-119",
+   "name": "SemEval 2027 CLaS｜大模型跨语言内部干预打榜",
+   "official_url": "https://clas-semeval2027.github.io/clas.semeval2027/register/",
+   "type": "数据算法赛",
+   "tags": [
+    "SemEval",
+    "NLP",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-10",
+   "deadline": "2026-12-31",
+   "end": "2027-01-31",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/119"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-120",
+   "name": "SemEval 2027 MMCultureQA｜语音与文本的多模态文化问答",
+   "official_url": "https://mmcultureqa-semeval27.github.io/participate/",
+   "type": "数据算法赛",
+   "tags": [
+    "EvalAI",
+    "CV",
+    "NLP",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-10",
+   "deadline": null,
+   "end": "2027-01-31",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/120"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-121",
+   "name": "SemEval 2027 AgentRisk｜多轮智能体风险识别与干预",
+   "official_url": "https://agentrisk-semeval.lovable.app/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "NLP",
+    "LLM",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-10",
+   "deadline": null,
+   "end": "2027-01-31",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/121"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-122",
+   "name": "Google Quantum AI｜可验证量子电路编译打榜",
+   "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$150,000",
+   "start": "2026-10-23",
+   "deadline": "2027-01-14",
+   "end": "2027-01-21",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/122"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-123",
+   "name": "SemEval 2027 ArtEmotion-28｜28 种语言的图文情感打榜",
+   "official_url": "https://github.com/artemotion-28/artemotion-28",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "CV",
+    "NLP",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-10-24",
+   "deadline": null,
+   "end": "2027-02-01",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/123"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-124",
+   "name": "SemEval 2027 VAKRA-Advanced｜多跳工具调用与证据整合",
+   "official_url": "https://sites.google.com/view/vakrasemeval2027",
+   "type": "数据算法赛",
+   "tags": [
+    "SemEval",
+    "推荐搜索",
+    "LLM",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/124"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-237",
+   "name": "Muse Spark Open Kernel Challenge｜Meta 大模型推理加速打榜赛",
+   "official_url": "https://openkernelchallenge.dev/",
+   "type": "数据算法赛",
+   "tags": [
+    "Open Kernel Challenge",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "US$100,000＋签名 H200",
+   "start": "2026-11-13",
+   "deadline": null,
+   "end": "2026-11-20",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/237"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-238",
+   "name": "全年奖池120万，年榜冠军20万！PandaAI第四届因子大赛，高校学生和社会人士都能打",
+   "official_url": "https://www.pandaaiquant.com/factorhub/fourthFactorCompetition/",
+   "type": "数据算法赛",
+   "tags": [
+    "PandaAI",
+    "数据挖掘",
+    "量化"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "全年奖池 ¥120万 · 年榜冠军 ¥20万",
+   "start": "2026-09-01",
+   "deadline": null,
+   "end": null,
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/238"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-240",
+   "name": "算法比赛推荐｜UNDP × IEEE 城市生成式 AI 挑战，最高 4 万美元项目经费",
+   "official_url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE Funding Portal + Zindi"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "最高 $40,000 项目经费，非现金名次奖",
+   "start": "2026-11-05",
+   "deadline": "2026-12-14",
+   "end": null,
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/240"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-241",
+   "name": "算法比赛推荐｜GSMA TelcoRetrieve RAG 挑战，冠军 €8,000 现金",
+   "official_url": "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "冠军 €8,000 现金，约 5.89 万元",
+   "start": "2026-11-13",
+   "deadline": "2027-01-06",
+   "end": "2027-01-13",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/241"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-245",
+   "name": "学生、社会人员都能参加！FrontierOR Challenge 报名中，奖金池 21,000 美元",
+   "official_url": "https://frontieror-challenge.com/",
+   "type": "数据算法赛",
+   "tags": [
+    "FrontierOR Challenge",
+    "LLM",
+    "Agent",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "主赛道总奖池 $21,000",
+   "start": null,
+   "deadline": "2026-12-28",
+   "end": null,
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/245"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-246",
+   "name": "总奖金50.8万元｜第二届石油和化工行业人工智能创新大赛：算子赛道线上打榜，学生和社会人员均可报名",
+   "official_url": null,
+   "type": "数据算法赛",
+   "tags": [
+    "CANN Judge",
+    "Agent",
+    "量化",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "总奖金50.8万元，最高单项8万元",
+   "start": null,
+   "deadline": "2026-12-08",
+   "end": "2026-12-11",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/246"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-251",
+   "name": "搜索领域顶会竞赛推荐｜WSDM Cup 2027，学生和社会人员均可参赛，奖金池 2 万美元",
+   "official_url": null,
+   "type": "数据算法赛",
+   "tags": [
+    "ACM WSDM",
+    "推荐搜索",
+    "数据挖掘",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "总奖金池 20,000 美元",
+   "start": "2026-11-11",
+   "deadline": "2027-02-05",
+   "end": "2027-02-05",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/251"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-253",
+   "name": "WSDM Cup 2027 智能体轨迹检索赛道 Baseline 分享",
+   "official_url": null,
+   "type": "数据算法赛",
+   "tags": [
+    "ACM WSDM",
+    "推荐搜索",
+    "数据挖掘",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "本赛道奖金池 10,000 美元",
+   "start": "2026-11-18",
+   "deadline": "2026-12-27",
+   "end": "2027-02-05",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/253"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-258",
+   "name": "天池新赛｜扫描图纸变 SVG，单题奖池 5 万元，学生和社会人员都能报",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532537/information",
+   "type": "数据算法赛",
+   "tags": [
+    "阿里云天池",
+    "CV"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "单题奖池 ¥5 万 · 一等奖 ¥2.5 万",
+   "start": "2026-11-30",
+   "deadline": "2027-02-15",
+   "end": "2027-03-11",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/258"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-259",
+   "name": "$50,000奖金池！MIT联合发起的多模态语音算法新赛《Where the Wild Features Are》",
+   "official_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+   "type": "数据算法赛",
+   "tags": [],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/259"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-260",
+   "name": "Kaggle 脑机接口新赛｜从小鼠脑信号重建汉字，总奖金 1 万美元",
+   "official_url": "https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge/overview",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "CV"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "总奖金 10,000 美元",
+   "start": "2026-11-21",
+   "deadline": null,
+   "end": "2027-01-20",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/260"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-262",
+   "name": "Kaggle 新赛｜18 个大模型文本溯源，总奖金 5 万美元",
+   "official_url": "https://www.kaggle.com/competitions/name-that-llm",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "NLP",
+    "数据挖掘",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "总奖金 $50,000（前 10 名各 $5,000）",
+   "start": "2026-10-14",
+   "deadline": "2027-01-07",
+   "end": "2027-01-14",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/262"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-263",
+   "name": "Kaggle 新赛｜正方形最优装填，总奖金 5 万美元",
+   "official_url": "https://www.kaggle.com/competitions/squares-in-squares",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "总奖金 $50,000（含里程碑奖）",
+   "start": "2026-10-21",
+   "deadline": "2027-07-12",
+   "end": "2027-07-19",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/263"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-264",
+   "name": "天池新赛｜CAD 图纸重建 BIM 模型，单赛道奖池 5 万元",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532538",
+   "type": "数据算法赛",
+   "tags": [
+    "阿里云天池",
+    "3D"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "单赛道奖池 ¥50,000（冠军 2.5 万、亚军 1.",
+   "start": "2026-12-01",
+   "deadline": "2027-02-15",
+   "end": "2027-03-12",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/264"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-265",
+   "name": "Kaggle 圣诞赛｜算术程序搜索生成目标数，总奖金 5 万美元",
+   "official_url": "https://www.kaggle.com/competitions/santa-2026",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "总奖金 $50,000",
+   "start": "2026-11-18",
+   "deadline": "2027-01-22",
+   "end": "2027-01-29",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/265"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-272",
+   "name": "昇腾算子挑战赛 S10｜Ascend C 性能优化，单项冠军 1 万元",
+   "official_url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e?channelCode=S24",
+   "type": "数据算法赛",
+   "tags": [
+    "昇腾社区",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "5 题奖项合计 ¥12 万",
+   "start": "2026-10-27",
+   "deadline": "2027-02-01",
+   "end": "2027-02-01",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/272"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-273",
+   "name": "Zindi FarmEdge TinyML｜用 ESP32 离线识别作物长势",
+   "official_url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "CV"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$1,000",
+   "start": "2026-12-04",
+   "deadline": null,
+   "end": "2027-03-02",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/273"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-274",
+   "name": "Mozilla × DrivenData 语音算法赛｜把英语放慢，保留说话人的声音",
+   "official_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/",
+   "type": "数据算法赛",
+   "tags": [
+    "DrivenData",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$10,000",
+   "start": null,
+   "deadline": "2027-01-20",
+   "end": "2027-01-20",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/274"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-275",
+   "name": "2027 人工智能与太空计算挑战赛｜遥感模型与应用方案双赛制",
+   "official_url": "https://ascc.app.workspace.zero2x.org/2027.html",
+   "type": "数据算法赛",
+   "tags": [
+    "ITU AI for Good",
+    "CV"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "线上金奖 CHF 3,000/名",
+   "start": "2026-12-10",
+   "deadline": null,
+   "end": "2027-03-20",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/275"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-276",
+   "name": "第九届码蹄杯开始报名｜程序设计赛试行 AI 辅助编程赛道",
+   "official_url": "https://matiji.net/matibei",
+   "type": "数据算法赛",
+   "tags": [
+    "码蹄集",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "省赛及国赛获奖证书",
+   "start": "2027-03-06",
+   "deadline": null,
+   "end": null,
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/276"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-277",
+   "name": "Kaggle PetFinder.my｜AI Fur Good 宠物公益募资赛，奖池 5 万美元",
+   "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good/",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$50,000",
+   "start": "2026-12-15",
+   "deadline": "2027-02-22",
+   "end": "2027-03-01",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/277"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-278",
+   "name": "Kaggle × Novartis｜乳腺癌进展风险排序，奖池 5 万美元",
+   "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$50,000",
+   "start": "2026-12-18",
+   "deadline": "2027-03-12",
+   "end": "2027-03-19",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/278"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-45",
+   "name": "OpenLET 具身智能挑战赛｜冬季仿真榜",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
+   "type": "数据算法赛",
+   "tags": [
+    "阿里云天池",
+    "CV",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥50万",
+   "start": "2026-09-24",
+   "deadline": "2026-12-31",
+   "end": "2026-12-31",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/45"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-46",
+   "name": "Enveda CASMI 2026｜从串联质谱识别分子结构打榜",
+   "official_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "数据挖掘",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$5万",
+   "start": "2026-09-14",
+   "deadline": "2026-12-08",
+   "end": "2026-12-15",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/46"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-47",
+   "name": "Smart Buildings 2026｜建筑暖通控制策略打榜",
+   "official_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "主榜 US$2.5万",
+   "start": "2026-10-13",
+   "deadline": "2026-12-04",
+   "end": "2027-01-16",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/47"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-48",
+   "name": "Kaggle 11 月打榜练习｜信用卡欺诈预测",
+   "official_url": "https://www.kaggle.com/competitions/playground-series-s6e11/overview",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-11-01",
+   "deadline": "2026-12-01",
+   "end": "2026-12-01",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/48"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-49",
+   "name": "Google DeepMind Gemma 4 编程智能体挑战赛｜Kaggle 打榜",
+   "official_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/overview",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "LLM",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "主榜 US$6.5万",
+   "start": "2026-09-23",
+   "deadline": "2026-11-26",
+   "end": "2026-12-03",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/49"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-50",
+   "name": "华为嵌入式软件大赛算法组｜摄像机自动对焦打榜",
+   "official_url": "https://developer.huaweicloud.com/competition/information/1300000312",
+   "type": "数据算法赛",
+   "tags": [
+    "华为云",
+    "CV"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "冠军 ¥5万",
+   "start": "2026-10-22",
+   "deadline": "2026-11-18",
+   "end": "2026-11-18",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/50"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-51",
+   "name": "临策脑机接口打榜｜记忆状态跨个体跨天解码",
+   "official_url": "https://developer.huaweicloud.com/competition/information/1300000345",
+   "type": "数据算法赛",
+   "tags": [
+    "华为云",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥10万",
+   "start": "2026-10-01",
+   "deadline": "2026-11-20",
+   "end": "2026-11-20",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/51"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-52",
+   "name": "临策脑机接口打榜｜运动行为跨天解码",
+   "official_url": "https://developer.huaweicloud.com/competition/information/1300000347",
+   "type": "数据算法赛",
+   "tags": [
+    "华为云",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥10万",
+   "start": "2026-10-01",
+   "deadline": "2026-11-20",
+   "end": "2026-11-20",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/52"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-53",
+   "name": "全国高校计算机能力挑战赛｜胸部 X 光多标签分类打榜",
+   "official_url": "https://www.ncccu.org.cn/index/Paper/case1.html",
+   "type": "数据算法赛",
+   "tags": [
+    "全国高校计算机能力挑战赛",
+    "CV"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "国赛前三 ¥1,000/队",
+   "start": "2026-10-15",
+   "deadline": "2026-11-13",
+   "end": "2026-11-24",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/53"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-54",
+   "name": "Zindi 水下船舶噪声挑战｜用频带能量做回归打榜",
+   "official_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "US$5,000",
+   "start": "2026-10-16",
+   "deadline": "2026-12-13",
+   "end": "2026-12-13",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/54"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-55",
+   "name": "LangCode 2027 任务一｜多语言代码生成自动评测",
+   "official_url": "https://langcode2027.github.io/task1/participate/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "NLP",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-10-27",
+   "deadline": "2027-01-18",
+   "end": "2027-01-25",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/55"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-56",
+   "name": "LangCode 2027 任务二｜代码场景对抗提示检测",
+   "official_url": "https://langcode2027.github.io/task2/participate/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "NLP",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-10-29",
+   "deadline": "2027-01-18",
+   "end": "2027-01-25",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/56"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-57",
+   "name": "NeurIPS 2026 SimulacraBench｜调查数据概率预测打榜",
+   "official_url": "https://simulacrabench.org/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "数据挖掘",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": "总榜冠军 US$1万",
+   "start": "2026-08-18",
+   "deadline": "2026-11-14",
+   "end": "2026-11-19",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/57"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-58",
+   "name": "DataFountain 6G/B6G 无线通信 AI 大赛｜多用户 MIMO",
+   "official_url": "https://www.datafountain.cn/competitions/1176",
+   "type": "数据算法赛",
+   "tags": [
+    "DataFountain",
+    "数据挖掘",
+    "其他"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "¥30万",
+   "start": "2026-08-18",
+   "deadline": null,
+   "end": "2026-11-29",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/58"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-59",
+   "name": "DrivenData 文档摘要练习榜｜用本地大模型写论文摘要",
+   "official_url": "https://www.drivendata.org/competitions/297/whats-up-docs/",
+   "type": "数据算法赛",
+   "tags": [
+    "DrivenData",
+    "NLP",
+    "LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2025-04-03",
+   "deadline": "2028-04-04",
+   "end": "2028-04-04",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/59"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-60",
+   "name": "ICASSP 2027 CTG Agent Challenge｜胎心监护智能体打榜",
+   "official_url": "https://www.codabench.org/competitions/18457/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "数据挖掘",
+    "Agent"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-11-02",
+   "deadline": null,
+   "end": "2027-03-01",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/60"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-61",
+   "name": "ICASSP 2027 RoboHEARD｜机器人多说话人语音识别",
+   "official_url": "https://roboheard.github.io/#registration",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "CV",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-09-15",
+   "deadline": "2026-11-30",
+   "end": "2026-12-21",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/61"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-62",
+   "name": "启元实验室算法挑战赛｜遥感文搜图与无人机图搜图定位",
+   "official_url": "http://115.190.64.207/portal",
+   "type": "数据算法赛",
+   "tags": [
+    "启元实验室",
+    "CV",
+    "推荐搜索"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-10-01",
+   "deadline": "2026-10-30",
+   "end": "2026-11-14",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/62"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-63",
+   "name": "Wunder Fund Alfa Connectome｜高频订单簿预测挑战赛",
+   "official_url": "https://wundernn.io/connectome/leaderboard",
+   "type": "数据算法赛",
+   "tags": [
+    "Wunder Fund",
+    "数据挖掘",
+    "量化"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": "US$13,600",
+   "start": "2026-09-11",
+   "deadline": null,
+   "end": "2026-11-16",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/63"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-64",
+   "name": "ICASSP 2027 Signal Processing Grand Challenges｜17 项赛题与报名入口",
+   "official_url": "https://2027.ieeeicassp.org/sp-grand-challenges/",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "CV",
+    "数据挖掘",
+    "Agent",
+    "视频",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": null,
+   "deadline": null,
+   "end": null,
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/64"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-65",
+   "name": "ICASSP 2027 EAR-1｜移动麦克风多人语音识别打榜",
+   "official_url": "https://earchallenge.github.io/ear1/",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "Agent",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-09-01",
+   "deadline": "2026-11-25",
+   "end": "2026-12-16",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/65"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-66",
+   "name": "ICASSP 2027 RTC-SDD｜实时通信语音伪造检测打榜",
+   "official_url": "https://www.junxue.tech/rtc-sdd-challenge/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-09-01",
+   "deadline": null,
+   "end": "2026-11-17",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/66"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-67",
+   "name": "ICASSP 2027 DOSE-I｜多模态生理信号预测镇静程度",
+   "official_url": "https://safe-ai-research.github.io/DOSE-I-Challenge/",
+   "type": "数据算法赛",
+   "tags": [
+    "Codabench",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-10-01",
+   "deadline": "2026-12-01",
+   "end": "2026-12-01",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/67"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-68",
+   "name": "ICASSP 2027 HEARTBEAT｜实时语音与视听 Agent 决策打榜",
+   "official_url": "https://heartbeat-challenge.github.io/",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "Agent",
+    "视频",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-10-07",
+   "deadline": null,
+   "end": "2026-12-24",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/68"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-69",
+   "name": "ICASSP 2027 LRAC 2.0｜低资源神经语音编解码挑战",
+   "official_url": "https://crowdsourcing.cisco.com/lrac-challenge/2026/",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-08-25",
+   "deadline": "2026-11-18",
+   "end": "2026-12-02",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/69"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-70",
+   "name": "ICASSP 2027 Lunar Pathloss｜月球无线传播损耗地图预测",
+   "official_url": "https://lunarradiomapchallenge.github.io/registration.html",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "CV",
+    "数据挖掘"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-16",
+   "deadline": "2026-12-10",
+   "end": "2026-12-20",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/70"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-71",
+   "name": "ICASSP 2027 ADD 2026｜真人模仿与可解释音频伪造检测",
+   "official_url": "http://addchallenge.cn/add2026",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-09-28",
+   "deadline": "2026-11-23",
+   "end": "2026-12-07",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/71"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-72",
+   "name": "ICASSP 2027 RMS-AQA｜真实场景多跳空间音频问答",
+   "official_url": "https://rmsaqachallenge.github.io/",
+   "type": "数据算法赛",
+   "tags": [
+    "IEEE ICASSP",
+    "Agent",
+    "语音"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-09-01",
+   "deadline": null,
+   "end": "2026-12-10",
+   "signup": "closed",
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/article/72"
+    }
+   ]
+  },
+  {
+   "id": "checkagent-hosted-1",
+   "name": "生成式推荐入门赛｜下一条技术内容预测",
+   "official_url": "https://www.checkagent.cn/contest/1",
+   "organizer": "CheckAgent",
+   "type": "数据算法赛",
+   "city": "线上",
+   "end": "2027-03-31",
+   "signup": null,
+   "sources": [
+    {
+     "name": "CheckAgent",
+     "url": "https://www.checkagent.cn/contest/1"
+    }
+   ]
+  }
+ ]
+}
