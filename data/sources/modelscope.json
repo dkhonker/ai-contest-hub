@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "modelscope",
- "count": 8,
+ "count": 9,
  "competitions": [
   {
    "id": "modelscope-342",
@@ -188,6 +188,30 @@
    "deadline": "2027-01-15",
    "end": null,
    "description": "VentureD黑客松2027上海站正式开启招募！",
+   "sources": [
+    {
+     "name": "魔搭社区",
+     "url": "https://modelscope.cn/active"
+    }
+   ]
+  },
+  {
+   "id": "modelscope-468",
+   "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
+   "organizer": "智谷未来",
+   "official_url": "https://modelscope.cn/events/468",
+   "type": "创意应用赛",
+   "tags": [
+    "魔搭",
+    "application"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "prize": null,
+   "start": "2026-12-22",
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
    "sources": [
     {
      "name": "魔搭社区",

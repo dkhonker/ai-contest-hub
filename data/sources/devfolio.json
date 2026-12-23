@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "devfolio",
- "count": 7,
+ "count": 6,
  "competitions": [
   {
    "id": "devfolio-chiangmai",
@@ -22,7 +22,7 @@
    "deadline": "2026-12-26",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 496,
+   "participants": 519,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -44,39 +44,11 @@
    "city": "线上",
    "region": "国际",
    "prize": null,
-   "start": "2026-12-29",
-   "deadline": "2026-12-29",
-   "end": "2026-12-30",
+   "start": "2026-12-30",
+   "deadline": "2026-12-30",
+   "end": "2026-12-31",
    "signup": "open",
-   "participants": 63,
-   "description": "Devfolio 国际黑客松",
-   "sources": [
-    {
-     "name": "Devfolio",
-     "url": "https://devfolio.co/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devfolio-hackpulse-the-heist",
-   "name": "Hackpulse : The heist",
-   "organizer": "Devfolio 社区",
-   "official_url": "https://hackpulse-the-heist.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "Devfolio",
-    "FinTech",
-    "AI",
-    "HealthTech"
-   ],
-   "city": "海外线下",
-   "region": "国际",
-   "prize": null,
-   "start": "2027-01-29",
-   "deadline": "2027-01-29",
-   "end": "2027-01-30",
-   "signup": "open",
-   "participants": 72,
+   "participants": 116,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -104,7 +76,7 @@
    "deadline": "2027-02-04",
    "end": "2027-02-05",
    "signup": "open",
-   "participants": 843,
+   "participants": 847,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -131,7 +103,7 @@
    "deadline": "2027-02-13",
    "end": "2027-02-14",
    "signup": "open",
-   "participants": 517,
+   "participants": 535,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -158,7 +130,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 109,
+   "participants": 127,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -186,7 +158,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 719,
+   "participants": 760,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {

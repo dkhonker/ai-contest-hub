@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "competehub",
- "count": 19,
+ "count": 17,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -104,28 +104,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/baidu803"
-    }
-   ]
-  },
-  {
-   "id": "ch-devpost31572",
-   "name": "代码精神2026：以情境构建，自信交付。",
-   "organizer": "ATLASSIAN",
-   "official_url": "https://codegeist2026.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥864,000",
-   "start": "2026-10-27",
-   "deadline": null,
-   "end": "2026-12-22",
-   "signup": "open",
-   "description": "",
-   "detail": "暂无内容",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost31572"
     }
    ]
   },
@@ -304,32 +282,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-E7jy1KFGDI23ObH"
-    }
-   ]
-  },
-  {
-   "id": "ch-lumaevt-Lx5sFsxC7cBSG3i",
-   "name": "自由度：具身AI建造者之夜 @ 使命机器人",
-   "organizer": "MISSION ROBOTICS、MATTIE FAIRCHILD",
-   "official_url": "https://luma.com/mission-915y",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "机器人",
-    "计算机视觉"
-   ],
-   "city": "旧金山，加州",
-   "prize": null,
-   "start": "2026-12-22",
-   "deadline": null,
-   "end": "2026-12-22",
-   "signup": "upcoming",
-   "description": "",
-   "detail": "# Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics\n\n## 1. 比赛简介\n🚀 **Degrees of Freedom** 是每月第二个周一举办的 Embodied AI 社区建造者之夜活动。该活动旨在为对实体人工智能（Embodied AI）感兴趣的参与者提供一个互动的平台，共同探讨、构建和展示他们的项目。活动背景是实体人工智能领域的快速发展，以及社区成员对这一领域的热情和参与度。活动目的是促进参与者之间的知识分享、技能提升和项目合作，共同推动实体人工智能技术的发展。\n\n活动主要内容包括：\n- **项目展示**：参与者可以展示他们在厨房桌上制作的夹爪、运行良好的模拟或笔记本电脑上训练的政策等。\n- **互动交流**：活动期间，参与者可以互相介绍、交流心得，共同解决问题。\n- **技能提升**：通过与其他参与者的互动，参与者可以学习到新的技能和知识。\n- **合作机会**：活动为参与者提供了合作的机会，共同推进项目的发展。\n\n## 2. 时间安排\n📅 12月21日星期一，下午6-9点\n\n## 4. 要求\n✅ 参与者需具备一定的实体人工智能知识或兴趣。\n✅ 参与者需准备好自己的项目或问题，以便与其他参与者交流。\n\n## 5. 重要细节\n- **地点**：请注册以查看此活动的具体地点。\n- **免费参加**：活动免费，无需报名费。\n- **主办人**：Mattie Fairchild\n- **参与人数**：72人\n- **联系方式**：[联系主办人](https://luma.com/user/scav)",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-Lx5sFsxC7cBSG3i"
     }
    ]
   },
