@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-23",
  "source": "devpost",
- "count": 67,
+ "count": 69,
  "competitions": [
   {
    "id": "devpost-29135",
@@ -22,7 +22,7 @@
    "deadline": "2028-03-27",
    "end": "2028-03-27",
    "signup": "upcoming",
-   "participants": 129,
+   "participants": 130,
    "description": "Devpost 黑客松，主题：Low/No Code、Machine Learning/AI、Web",
    "sources": [
     {
@@ -50,7 +50,7 @@
    "deadline": "2027-01-23",
    "end": "2027-01-23",
    "signup": "upcoming",
-   "participants": 185,
+   "participants": 187,
    "description": "Devpost 黑客松，主题：Education、Fintech、Machine Learning/AI",
    "sources": [
     {
@@ -106,7 +106,7 @@
    "deadline": "2027-02-11",
    "end": "2027-02-11",
    "signup": "upcoming",
-   "participants": 954,
+   "participants": 962,
    "description": "Devpost 黑客松，主题：Enterprise、IoT、Machine Learning/AI",
    "sources": [
     {
@@ -190,7 +190,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-15",
    "signup": "open",
-   "participants": 1289,
+   "participants": 1292,
    "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Web",
    "sources": [
     {
@@ -218,7 +218,7 @@
    "deadline": "2027-01-14",
    "end": "2027-01-14",
    "signup": "open",
-   "participants": 569,
+   "participants": 568,
    "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Robotic Process Automation",
    "sources": [
     {
@@ -244,7 +244,7 @@
    "deadline": "2027-03-31",
    "end": "2027-03-31",
    "signup": "upcoming",
-   "participants": 308,
+   "participants": 318,
    "description": "Devpost 黑客松，主题：Machine Learning/AI",
    "sources": [
     {
@@ -299,7 +299,7 @@
    "deadline": "2027-01-10",
    "end": "2027-01-10",
    "signup": "upcoming",
-   "participants": 382,
+   "participants": 391,
    "description": "Devpost 黑客松，主题：Gaming、Machine Learning/AI、Social Good",
    "sources": [
     {
@@ -355,7 +355,7 @@
    "deadline": "2027-01-12",
    "end": "2027-01-12",
    "signup": "open",
-   "participants": 5158,
+   "participants": 5299,
    "description": "Devpost 黑客松，主题：Databases、Gaming、Machine Learning/AI",
    "sources": [
     {
@@ -410,7 +410,7 @@
    "deadline": "2027-02-12",
    "end": "2027-02-12",
    "signup": "open",
-   "participants": 86,
+   "participants": 89,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Productivity",
    "sources": [
     {
@@ -494,7 +494,7 @@
    "deadline": "2026-12-26",
    "end": "2026-12-26",
    "signup": "open",
-   "participants": 1902,
+   "participants": 1918,
    "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
    "sources": [
     {
@@ -522,7 +522,7 @@
    "deadline": "2027-02-13",
    "end": "2027-02-13",
    "signup": "upcoming",
-   "participants": 162,
+   "participants": 165,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
    "sources": [
     {
@@ -606,7 +606,7 @@
    "deadline": "2027-02-01",
    "end": "2027-02-01",
    "signup": "open",
-   "participants": 1802,
+   "participants": 1857,
    "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Web",
    "sources": [
     {
@@ -634,7 +634,7 @@
    "deadline": "2027-01-25",
    "end": "2027-01-25",
    "signup": "open",
-   "participants": 7068,
+   "participants": 7226,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Communication、Voice skills",
    "sources": [
     {
@@ -662,7 +662,7 @@
    "deadline": "2027-02-15",
    "end": "2027-02-15",
    "signup": "open",
-   "participants": 559,
+   "participants": 567,
    "description": "Devpost 黑客松，主题：Databases、Web、Beginner Friendly",
    "sources": [
     {
@@ -690,7 +690,7 @@
    "deadline": "2027-01-31",
    "end": "2027-01-31",
    "signup": "open",
-   "participants": 150,
+   "participants": 157,
    "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Web",
    "sources": [
     {
@@ -718,7 +718,7 @@
    "deadline": "2026-12-25",
    "end": "2026-12-25",
    "signup": "open",
-   "participants": 1751,
+   "participants": 1777,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Open Ended、Machine Learning/AI",
    "sources": [
     {
@@ -774,7 +774,7 @@
    "deadline": "2027-01-11",
    "end": "2027-01-11",
    "signup": "open",
-   "participants": 8164,
+   "participants": 8305,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Web、Social Good",
    "sources": [
     {
@@ -942,7 +942,7 @@
    "deadline": "2026-12-24",
    "end": "2026-12-24",
    "signup": "open",
-   "participants": 483,
+   "participants": 500,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Low/No Code",
    "sources": [
     {
@@ -970,7 +970,7 @@
    "deadline": "2026-12-23",
    "end": "2026-12-23",
    "signup": "open",
-   "participants": 394,
+   "participants": 400,
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
     {
@@ -998,7 +998,7 @@
    "deadline": "2027-04-11",
    "end": "2027-04-11",
    "signup": "upcoming",
-   "participants": 33,
+   "participants": 34,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Databases、Machine Learning/AI",
    "sources": [
     {
@@ -1082,7 +1082,7 @@
    "deadline": "2027-03-11",
    "end": "2027-03-11",
    "signup": "open",
-   "participants": 974,
+   "participants": 1040,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Robotic Process Automation",
    "sources": [
     {
@@ -1110,7 +1110,7 @@
    "deadline": "2027-02-01",
    "end": "2027-02-01",
    "signup": "upcoming",
-   "participants": 333,
+   "participants": 337,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
    "sources": [
     {
@@ -1138,7 +1138,7 @@
    "deadline": "2026-12-29",
    "end": "2026-12-29",
    "signup": "open",
-   "participants": 579,
+   "participants": 592,
    "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Open Ended",
    "sources": [
     {
@@ -1166,7 +1166,7 @@
    "deadline": "2026-12-31",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 722,
+   "participants": 738,
    "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Machine Learning/AI",
    "sources": [
     {
@@ -1194,7 +1194,7 @@
    "deadline": "2026-12-31",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 1292,
+   "participants": 1313,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Web",
    "sources": [
     {
@@ -1222,7 +1222,7 @@
    "deadline": "2027-02-12",
    "end": "2027-02-12",
    "signup": "upcoming",
-   "participants": 97,
+   "participants": 99,
    "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Open Ended",
    "sources": [
     {
@@ -1250,7 +1250,7 @@
    "deadline": "2026-12-27",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 107,
+   "participants": 113,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
    "sources": [
     {
@@ -1278,7 +1278,7 @@
    "deadline": "2026-12-28",
    "end": "2026-12-28",
    "signup": "open",
-   "participants": 207,
+   "participants": 211,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
    "sources": [
     {
@@ -1306,7 +1306,7 @@
    "deadline": "2026-12-27",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 217,
+   "participants": 225,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
    "sources": [
     {
@@ -1334,7 +1334,7 @@
    "deadline": "2026-12-27",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 274,
+   "participants": 281,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
    "sources": [
     {
@@ -1418,7 +1418,7 @@
    "deadline": "2027-01-14",
    "end": "2027-01-14",
    "signup": "upcoming",
-   "participants": 72,
+   "participants": 79,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
    "sources": [
     {
@@ -1474,7 +1474,7 @@
    "deadline": "2027-01-17",
    "end": "2027-01-17",
    "signup": "upcoming",
-   "participants": 122,
+   "participants": 127,
    "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Beginner Friendly",
    "sources": [
     {
@@ -1502,7 +1502,7 @@
    "deadline": "2026-12-27",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 2005,
+   "participants": 2051,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
    "sources": [
     {
@@ -1530,7 +1530,7 @@
    "deadline": "2027-01-07",
    "end": "2027-01-07",
    "signup": "upcoming",
-   "participants": 94,
+   "participants": 95,
    "description": "Devpost 黑客松，主题：Cybersecurity、E-commerce/Retail、Machine Learning/AI",
    "sources": [
     {
@@ -1558,7 +1558,7 @@
    "deadline": "2026-12-26",
    "end": "2026-12-26",
    "signup": "open",
-   "participants": 199,
+   "participants": 201,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Health、Machine Learning/AI",
    "sources": [
     {
@@ -1586,7 +1586,7 @@
    "deadline": "2027-01-10",
    "end": "2027-01-10",
    "signup": "open",
-   "participants": 115,
+   "participants": 122,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
    "sources": [
     {
@@ -1612,7 +1612,7 @@
    "deadline": "2026-12-31",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 79,
+   "participants": 81,
    "description": "Devpost 黑客松，主题：Machine Learning/AI",
    "sources": [
     {
@@ -1640,7 +1640,7 @@
    "deadline": "2027-01-22",
    "end": "2027-01-22",
    "signup": "upcoming",
-   "participants": 42,
+   "participants": 43,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Web、Machine Learning/AI",
    "sources": [
     {
@@ -1696,7 +1696,7 @@
    "deadline": "2027-01-31",
    "end": "2027-01-31",
    "signup": "upcoming",
-   "participants": 2,
+   "participants": 3,
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
    "sources": [
     {
@@ -1724,7 +1724,7 @@
    "deadline": "2026-12-26",
    "end": "2026-12-26",
    "signup": "open",
-   "participants": 112,
+   "participants": 119,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Machine Learning/AI",
    "sources": [
     {
@@ -1752,7 +1752,7 @@
    "deadline": "2027-01-19",
    "end": "2027-01-19",
    "signup": "upcoming",
-   "participants": 82,
+   "participants": 83,
    "description": "Devpost 黑客松，主题：Databases、Machine Learning/AI、Robotic Process Automation",
    "sources": [
     {
@@ -1780,7 +1780,7 @@
    "deadline": "2026-12-27",
    "end": "2026-12-27",
    "signup": "open",
-   "participants": 107,
+   "participants": 111,
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
    "sources": [
     {
@@ -1836,7 +1836,7 @@
    "deadline": "2027-01-25",
    "end": "2027-01-25",
    "signup": "open",
-   "participants": 106,
+   "participants": 130,
    "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Design",
    "sources": [
     {
@@ -1864,8 +1864,64 @@
    "deadline": "2027-06-17",
    "end": "2027-06-17",
    "signup": "upcoming",
-   "participants": 2,
+   "participants": 3,
    "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Web",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32454",
+   "name": "AiXelerate Build Sprint 2027",
+   "organizer": "AiXelerate",
+   "official_url": "https://aixelerate-build-sprint-2027.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "AI/ML",
+    "Beginner Friendly",
+    "Low/No Code"
+   ],
+   "city": "University of Portland",
+   "region": "国际",
+   "prize": "$25",
+   "start": "2027-03-20",
+   "deadline": "2027-03-20",
+   "end": "2027-03-20",
+   "signup": "upcoming",
+   "participants": null,
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Low/No Code、Machine Learning/AI",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32455",
+   "name": "Neighborhood Hacks: Accessibility Challenge 2027",
+   "organizer": "Neighborhood Hacks",
+   "official_url": "https://neighborhood-hacks-access-27.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "AI/ML",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-01-15",
+   "deadline": "2027-01-19",
+   "end": "2027-01-19",
+   "signup": "upcoming",
+   "participants": 2,
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
    "sources": [
     {
      "name": "Devpost",
