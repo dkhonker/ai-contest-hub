@@ -27,6 +27,8 @@ FETCHERS = [
     ("hackerearth", ["fetch_hackerearth.py"]),
     ("competehub", ["fetch_competehub.py", "50"]),
     ("checkagent", ["fetch_checkagent.py"]),
+    ("aicontest", ["fetch_aicontest.py"]),
+    ("openmlcomp", ["fetch_openml_competitions.py"]),
 ]
 
 

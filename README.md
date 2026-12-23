@@ -38,7 +38,7 @@
   - **非对称观测台 Hero + 2×2 实时遥测看板**：点击「在轨活跃赛事 / 开放报名通道 / 7天内紧急截止 / 现金奖池赛事」即刻联动过滤。
   - **左侧固定多维过滤控制台 + 右侧三视图舞台**：支持 **赛事看板**、**名次奖金与算力对比表**、**截止月历** 三视图无缝切换，并提供实验白 / 深空黑双主题。
   - **效率工具**：快捷键 `/` 秒搜、一键导出 `.ics` 日程文件、一键复制含名次奖金与算力说明的情报卡片、本地追踪列表。
-- **13 大国内外公开平台零依赖同步**：纯 Python 3 标准库并发抓取（无需安装第三方依赖或浏览器驱动），每日由 GitHub Actions 自动同步并输出 [`data/competitions.json`](data/competitions.json)，同时内置 [`skills/ai-contest-hub/SKILL.md`](skills/ai-contest-hub/SKILL.md) 供 AI Agent 直接检索。
+- **19 个公开数据源**。用 Python 3 标准库并发采集，每日由 GitHub Actions 自动同步并输出 [`data/competitions.json`](data/competitions.json)。仓库还包含 [AI Agent 检索说明](skills/ai-contest-hub/SKILL.md)。
 
 ---
 
@@ -62,6 +62,13 @@
 | **国际** | **Hack2Skill** | 国际企业旗舰黑客松与创新挑战赛 | 公开 REST API |
 | **国际** | **HackerEarth** | 企业级在线黑客松与技术挑战 | 公开 JSON API |
 | **综合** | **AI 赛事通 (CompeteHub)** | 国内外 AI 赛事补充聚合（自动过滤非赛事沙龙，失败自动降级） | 公开页面解析 |
+| 综合 | [CheckAgent](https://www.checkagent.cn/content/notice) | 算法竞赛公告及自办赛 | 公开页面解析 |
+| 综合 | [全球AI大赛](https://aicontest.nietzsci.com/) | 赛事官网、主办方、参赛资格和提交截止时间 | 官方每日清单 |
+| 国际 | [Open ML Competitions](https://alexchilton.github.io/ml-competitions/) | 机器学习、医学影像和数据科学挑战 | 公开赛事表格 |
+
+全球AI大赛和 Open ML Competitions 在合并前过滤艺术创作赛、练习赛和课程任务，保留视频理解、目标检测、音频识别等技术赛。其余来源沿用各自的收录规则。两个新增来源提供的结束日期写入 `end`，不替代报名截止日期 `deadline`。
+
+NietzSci 发布的[全球AI大赛清单](https://github.com/nietzsci/AiContestInfo/blob/main/README.zh-CN.md)采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。本站对清单进行了筛选、格式转换和跨来源合并，并在赛事详情保留来源链接。
 
 > 支持在 [`data/manual.json`](data/manual.json) 中手动补充官方重点赛事（可自定义 `prize_tiers` 与 `compute` 字段），欢迎提 PR。
 
@@ -72,7 +79,7 @@
 无需 `pip install`，Python 3.10+ 直接运行：
 
 ```bash
-# 1. 并发抓取 13 个数据源并生成 data/data.js 与 data/competitions.json
+# 1. 并发抓取 19 个数据源并生成 data/data.js 与 data/competitions.json
 python3 scripts/run_all.py
 
 # 2. 启动本地静态服务预览

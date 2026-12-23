@@ -33,7 +33,8 @@ NOT_CONTEST_RE = re.compile(
 CHINESE_RE = re.compile(r"[\u4e00-\u9fff]")
 
 # Secondary aggregators rank after first-party official platforms during deduplication
-SECONDARY_SOURCES = ("modelscope", "competehub", "checkagent")
+SECONDARY_SOURCES = ("modelscope", "competehub", "checkagent", "aicontest", "openmlcomp")
+FILTERED_FEEDS = ("aicontest-", "openmlcomp-")
 
 SOURCE_LABELS = {
     "cannjudge": "CANNJudge",
@@ -53,6 +54,8 @@ SOURCE_LABELS = {
     "hackerearth": "HackerEarth",
     "competehub": "AI赛事通",
     "checkagent": "CheckAgent",
+    "aicontest": "全球AI大赛",
+    "openmlcomp": "Open ML Competitions",
 }
 
 
@@ -84,7 +87,8 @@ def platform_link(url: str | None) -> tuple[str, str] | None:
         parts = urlsplit(url or "")
     except ValueError:
         return None
-    rule = PLATFORMS.get((parts.hostname or "").removeprefix("www."))
+    host = (parts.hostname or "").removeprefix("www.")
+    rule = PLATFORMS.get("zindi.world" if host == "zindi.africa" else host)
     if not rule or parts.scheme not in ("http", "https"):
         return None
     platform, route, homepage = rule
@@ -127,6 +131,8 @@ def infer_region(c: dict) -> str:
 
 
 def infer_mode(c: dict) -> str:
+    if c.get("id", "").startswith("aicontest-") and c.get("mode"):
+        return c["mode"]
     city = (c.get("city") or "").strip()
     if not city:
         return "线上"
@@ -151,6 +157,12 @@ def enrich(c: dict) -> dict:
     item["region"] = infer_region(item)
     item["mode"] = infer_mode(item)
     item["prize_cny"] = estimate_prize_cny(item.get("prize"))
+    # The generic estimator treats unrecognized currencies as CNY. Keep the
+    # original reward text without ranking e.g. Korean won as Chinese yuan.
+    if item.get("id", "").startswith(FILTERED_FEEDS):
+        reward = item.get("prize") or ""
+        if not re.search(r"(?<![A-Za-z])[$¥€£]|HK\$|USD\b|CNY\b|人民币|美元", reward) or "USDC" in reward:
+            item["prize_cny"] = 0
     if not item.get("prize_tiers_manual"):
         item["prize_tiers"] = extract_prize_tiers(item.get("prize"), item.get("detail"), item.get("description"))
     if not item.get("compute_manual"):
@@ -232,6 +244,10 @@ def deduplicate(candidates: list[dict]) -> list[dict]:
             for existing_name, existing in names:
                 if pid and existing.get("platform_id"):
                     continue
+                # Separate editions or cities often share a title prefix.
+                if (cid.startswith(FILTERED_FEEDS) and
+                        primary_source(c) == primary_source(existing) and url != url_key(existing.get("official_url"))):
+                    continue
                 if name == existing_name:
                     match = existing
                     break
@@ -290,7 +306,10 @@ def main():
         final = c.get("end") or c.get("deadline")
         return not final or final >= cutoff
 
-    candidates = [x for x in manual if alive(x)] + [x for x in scraped + prev if alive(x) and not off_topic(x)]
+    # These two feeds are snapshots. Do not resurrect removed/filtered rows
+    # from yesterday's merged output. Failed fetches retain the source cache.
+    history = [x for x in prev if not x["id"].startswith(FILTERED_FEEDS)]
+    candidates = [x for x in manual if alive(x)] + [x for x in scraped + history if alive(x) and not off_topic(x)]
     merged = deduplicate(candidates)
 
     # Archive expired items (>14 days past deadline/end)

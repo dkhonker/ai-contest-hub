@@ -1,0 +1,1067 @@
+{
+ "updated": "2026-12-23",
+ "source": "openmlcomp",
+ "count": 53,
+ "competitions": [
+  {
+   "id": "openmlcomp-09ccb59196fe69c21e1c",
+   "name": "Santa 2026 - The Elf Calculator",
+   "official_url": "https://www.kaggle.com/competitions/santa-2026",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "optimisation / combinatorial"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-28",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-1082688f2fba1ba6de5f",
+   "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532538",
+   "type": "数据算法赛",
+   "tags": [
+    "Tianchi",
+    "computer vision"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "end": "2027-03-11",
+   "prize": "¥100,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-15747234668deadd71d2",
+   "name": "Synth: Synthetic Price Data",
+   "official_url": "https://hub.crunchdao.com/competitions/synth",
+   "type": "数据算法赛",
+   "tags": [
+    "CrunchDAO",
+    "finance / quant"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": "30k $USDC and Ongoing Mining Rewards",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-204869433ddede1eca64",
+   "name": "Name That LLM",
+   "official_url": "https://www.kaggle.com/competitions/name-that-llm",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "NLP / LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-14",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-36e99c331bf38a1c3b73",
+   "name": "Generalist Gaming Agent",
+   "official_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "LLM agents / reasoning"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-03-01",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-38fd7b4168058bac1fe2",
+   "name": "Multi-Modality Abdominal Multi-Organ Segmentation Challenge 2022",
+   "official_url": "https://amos22.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2060-12-31",
+   "prize": "Monetary, Publication, Speaking Engagement",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-3fff20e0bf57b07083c6",
+   "name": "Data to Discovery: Advancing Space Crops & Astronaut Health",
+   "official_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose",
+   "type": "数据算法赛",
+   "tags": [
+    "DrivenData",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-19",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-43530116ad748f1057d8",
+   "name": "Google Play Store Rating Prediction",
+   "official_url": "https://www.datasource.ai/en/home/data-science-competitions-for-startups/google-play-store-rating-prediction/description",
+   "type": "数据算法赛",
+   "tags": [
+    "DataSource.ai",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-4493a992408beed16e6c",
+   "name": "Metabolic Liver Disease ML Competition - Part 1",
+   "official_url": "https://hub.crunchdao.com/competitions/broad-liver-1",
+   "type": "数据算法赛",
+   "tags": [
+    "CrunchDAO",
+    "bio / chem / protein"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-03-01",
+   "prize": "Part 1: $7,000\nPart 2: $10,500\nPart 3: $10,500\nPart 4: $22,000\nTotal: $50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-4bb957b410d1e339b5e4",
+   "name": "Numerai Crypto",
+   "official_url": "https://crypto.numer.ai",
+   "type": "数据算法赛",
+   "tags": [
+    "Numerai",
+    "finance / quant"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": "NMR staking payouts",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-54b347463e46c0669cfe",
+   "name": "Code The Light Fantastic Level 2",
+   "official_url": "https://www.datasource.ai/en/home/data-science-competitions-for-startups/code-the-light-fantastic-level-2/description",
+   "type": "数据算法赛",
+   "tags": [
+    "DataSource.ai",
+    "other"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-58a35c6a6a8b52757ab4",
+   "name": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+   "official_url": "https://www.aphp-data-challenges.org/en/myocardia",
+   "type": "数据算法赛",
+   "tags": [
+    "Independent",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-03-31",
+   "prize": "$27,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-5f1c003735e80e8d4a18",
+   "name": "Scroll Prize 2026 open problems (2D parameterization and flattening, ...)",
+   "official_url": "https://scrollprize.org/2026_open_problems",
+   "type": "数据算法赛",
+   "tags": [
+    "Vesuvius Challenge",
+    "computer vision"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": "progress prizes",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-688931998fffcad07fde",
+   "name": "AMD Global Physical AI Behavioral Safety Challenge",
+   "official_url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "RL / control / simulation"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-02-14",
+   "prize": "$10,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-6de655db658592852852",
+   "name": "TrackRad: Real-time tumor tracking for MRI-guided radiotherapy",
+   "official_url": "https://trackrad2025.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2026-12-30",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-7475eadc9170e034d192",
+   "name": "DataCrunch #2",
+   "official_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+   "type": "数据算法赛",
+   "tags": [
+    "CrunchDAO",
+    "finance / quant"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2026-12-31",
+   "prize": "1,000 $USDC/week",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-76c06dc605d2b66d518c",
+   "name": "SynthRAD2023",
+   "official_url": "https://synthrad2023.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2028-09-20",
+   "prize": "Publication, Speaking Engagement",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-7aebc8e066982ef4201a",
+   "name": "AI & Social Science Prediction League",
+   "official_url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league",
+   "type": "数据算法赛",
+   "tags": [
+    "DrivenData",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2028-01-28",
+   "prize": "$500,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-7d8d45493b2a7dd82e0a",
+   "name": "TopBrain Segmentation Challenge Version 2",
+   "official_url": "https://topbrain2026.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2026-12-31",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-7da178d0b36ee1206bb2",
+   "name": "Smart Buildings Competition",
+   "official_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "RL / control / simulation"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-15",
+   "prize": "$40,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-80be485dae2434b766ec",
+   "name": "SynthRAD2025",
+   "official_url": "https://synthrad2025.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2030-03-16",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-854fdb19dab050bdd679",
+   "name": "Code The Light Fantastic Final Level 3",
+   "official_url": "https://www.datasource.ai/en/home/data-science-competitions-for-startups/code-the-light-fantastic-final-level-3/description",
+   "type": "数据算法赛",
+   "tags": [
+    "DataSource.ai",
+    "other"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-89c71189ed8ad52e73af",
+   "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532537",
+   "type": "数据算法赛",
+   "tags": [
+    "Tianchi",
+    "computer vision"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "end": "2027-03-11",
+   "prize": "¥100,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-8b4be8b71ba60e2c807f",
+   "name": "AI Agents for RAN Challenge",
+   "official_url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "LLM agents / reasoning"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-02-05",
+   "prize": "€30,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-8bb8ea0abd9eb32a144f",
+   "name": "OpenLET 具身智能挑战赛",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532515",
+   "type": "数据算法赛",
+   "tags": [
+    "Tianchi",
+    "robotics / autonomous driving"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "end": "2027-05-31",
+   "prize": "¥500,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-8be40a10fcee750c1291",
+   "name": "PetFinder.my - AI Fur Good",
+   "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "NLP / LLM"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-02-28",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-92cce822c7491edec601",
+   "name": "PANTHER Challenge",
+   "official_url": "https://panther.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-04-13",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-9a9333ceb5f741f090c3",
+   "name": "Vn1 Forecasting Accuracy Challenge Phase 1",
+   "official_url": "https://www.datasource.ai/en/home/data-science-competitions-for-startups/vn1-forecasting-accuracy-challenge-phase-1/description",
+   "type": "数据算法赛",
+   "tags": [
+    "DataSource.ai",
+    "time series / forecasting"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-9a9530ee6c364ecbfaa3",
+   "name": "Structural Break: Real-Time Edition",
+   "official_url": "https://hub.crunchdao.com/competitions/structural-break-real-time",
+   "type": "数据算法赛",
+   "tags": [
+    "CrunchDAO",
+    "time series / forecasting"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-31",
+   "prize": "100,000 $USDC",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-9d54fb219e9bc38f1c73",
+   "name": "Anthropic x Adaptyv protein design competition 2026",
+   "official_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+   "type": "数据算法赛",
+   "tags": [
+    "Proteinbase",
+    "bio / chem / protein"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-ae512467533a0d30b62b",
+   "name": "ToothFairy2: Multi-Structure Segmentation in CBCT Volumes",
+   "official_url": "https://toothfairy2.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2028-09-30",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-b418e947c466fe48ac27",
+   "name": "ToothFairy3: Multi-Class Segmentation in CBCT Volumes",
+   "official_url": "https://toothfairy3.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2030-12-31",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-be8af25bdeec82de1ebc",
+   "name": "Light My Cells 2 : Transmitted Light to Fluorescence Challenge",
+   "official_url": "https://lightmycells2.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-17",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-ce8e79e39c2df043b05d",
+   "name": "Code The Light Fantastic",
+   "official_url": "https://www.datasource.ai/en/home/data-science-competitions-for-startups/code-the-light-fantastic-cdd4094f-59de-46a4-b0d5-eacd8c752219/description",
+   "type": "数据算法赛",
+   "tags": [
+    "DataSource.ai",
+    "other"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-d5bbfef0487886b2b4eb",
+   "name": "Real-time dose calculation in radiotherapy",
+   "official_url": "https://doserad2026.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-d5cc27fe6d91f3809bc4",
+   "name": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
+   "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "optimisation / combinatorial"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-20",
+   "prize": "$150,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-d75a652096bd78449487",
+   "name": "Squares in Squares",
+   "official_url": "https://www.kaggle.com/competitions/squares-in-squares",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "optimisation / combinatorial"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-07-18",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-d83dc58005e103a0b431",
+   "name": "Cone-beam CT reconstruction for radiation therapy challenge",
+   "official_url": "https://cobra2026.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-02-15",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-dbbfc68c13ca28b2e8a0",
+   "name": "Green Rising Methane Innovation Challenge",
+   "official_url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "time series / forecasting"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-04-18",
+   "prize": "$10,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-dc1547cc49a355c71fee",
+   "name": "Lung Nodule Volumetry 2026 Challenge",
+   "official_url": "https://lunovo26.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-31",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-de995c73d9c6f89caef3",
+   "name": "BEETLE",
+   "official_url": "https://beetle.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-e2be29d51624e6f53727",
+   "name": "Novartis - Breast Cancer Progression Prediction",
+   "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-03-18",
+   "prize": "$50,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-e553df01ab9aa6b801cd",
+   "name": "Predict Cognitive Outcomes from Digital Clock Drawings",
+   "official_url": "https://www.synapse.org/Synapse:syn68634259/wiki/633407",
+   "type": "数据算法赛",
+   "tags": [
+    "Synapse",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-02-17",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-e71bb1d7c522049b8a40",
+   "name": "Google - Agent Harness on Physical-Engineering's Last Exam",
+   "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "RL / control / simulation"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-05",
+   "prize": "$400,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-e7d7ae891db0503170d8",
+   "name": "DALPHIN",
+   "official_url": "https://dalphin.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-e8293a945ded7be3114e",
+   "name": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532510",
+   "type": "数据算法赛",
+   "tags": [
+    "Tianchi",
+    "NLP / LLM"
+   ],
+   "city": "线上",
+   "region": "国内",
+   "end": "2026-12-31",
+   "prize": "¥20,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-e97a24a26d8604ef4329",
+   "name": "Ischemic Stroke Lesion Segmentation Challenge 2024",
+   "official_url": "https://isles-24.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2026-12-31",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-eb12369680ab312e8876",
+   "name": "Phase 2 Vn1 Forecasting Accuracy Challenge",
+   "official_url": "https://www.datasource.ai/en/home/data-science-competitions-for-startups/phase-2-vn1-forecasting-accuracy-challenge/description",
+   "type": "数据算法赛",
+   "tags": [
+    "DataSource.ai",
+    "time series / forecasting"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-f33598df31f2ebf41070",
+   "name": "FarmEdge TinyML Challenge",
+   "official_url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "computer vision"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-03-01",
+   "prize": "$1,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-f41ee8c47f1b84357a52",
+   "name": "Numerai Signals",
+   "official_url": "https://signals.numer.ai",
+   "type": "数据算法赛",
+   "tags": [
+    "Numerai",
+    "finance / quant"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": "NMR staking payouts",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-f68917f6f35190fe6118",
+   "name": "NFL Big Data Bowl 2027",
+   "official_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-06",
+   "prize": "$100,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-f902a01f47cf2c40a6a1",
+   "name": "Numerai Tournament (Classic)",
+   "official_url": "https://numer.ai/tournament",
+   "type": "数据算法赛",
+   "tags": [
+    "Numerai",
+    "finance / quant"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": null,
+   "prize": "NMR staking payouts",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-fb8f31a74b6cfb17b3f5",
+   "name": "TelcoRetrieve Challenge: Unlocking Telco Knowledge",
+   "official_url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "type": "数据算法赛",
+   "tags": [
+    "Zindi",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-13",
+   "prize": "€25,000",
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  }
+ ]
+}

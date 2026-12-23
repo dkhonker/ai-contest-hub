@@ -336,7 +336,7 @@
       if (state.type !== "all" && c.type !== state.type) return false;
       if (state.region === "国内" || state.region === "国际") { if (c._region !== state.region) return false; }
       else if (state.region === "线上") { if (c._mode !== "线上") return false; }
-      else if (state.region === "线下") { if (c._mode === "线上") return false; }
+      else if (state.region === "线下") { if (!["线下", "混合"].includes(c._mode)) return false; }
       if (state.freeComputeOnly && c._compute.status === "self") return false;
       if (state.compute !== "all" && c._compute.status !== state.compute) return false;
       if (state.source !== "all" && !c._sources.includes(state.source)) return false;
