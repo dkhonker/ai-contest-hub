@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "checkagent",
  "count": 60,
  "competitions": [
@@ -1296,7 +1296,7 @@
    "start": "2026-10-07",
    "deadline": null,
    "end": "2026-12-24",
-   "signup": null,
+   "signup": "closed",
    "sources": [
     {
      "name": "CheckAgent",

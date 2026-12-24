@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "devfolio",
  "count": 6,
  "competitions": [
-  {
-   "id": "devfolio-chiangmai",
-   "name": "ETHChiangmai & Longevity Hackathon 2026",
-   "organizer": "Devfolio 社区",
-   "official_url": "https://chiangmai.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "Devfolio",
-    "Blockchain",
-    "AI",
-    "HealthTech"
-   ],
-   "city": "海外线下",
-   "region": "国际",
-   "prize": null,
-   "start": "2026-12-26",
-   "deadline": "2026-12-26",
-   "end": "2026-12-27",
-   "signup": "open",
-   "participants": 533,
-   "description": "Devfolio 国际黑客松",
-   "sources": [
-    {
-     "name": "Devfolio",
-     "url": "https://devfolio.co/hackathons"
-    }
-   ]
-  },
   {
    "id": "devfolio-hack-mas",
    "name": "hack-mas",
@@ -48,7 +20,7 @@
    "deadline": "2026-12-30",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 138,
+   "participants": 177,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -76,7 +48,7 @@
    "deadline": "2027-02-04",
    "end": "2027-02-05",
    "signup": "open",
-   "participants": 847,
+   "participants": 852,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -103,7 +75,7 @@
    "deadline": "2027-02-13",
    "end": "2027-02-14",
    "signup": "open",
-   "participants": 545,
+   "participants": 560,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -130,7 +102,33 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 132,
+   "participants": 142,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-susegad-sprint-1",
+   "name": "Susegad Sprint 2027",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://susegad-sprint-1.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "No Restrictions"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-04-21",
+   "deadline": "2027-04-21",
+   "end": "2027-05-14",
+   "signup": "open",
+   "participants": null,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -158,7 +156,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 776,
+   "participants": 802,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
