@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "source": "modelscope",
  "count": 9,
  "competitions": [
@@ -139,7 +139,7 @@
    "start": "2026-12-11",
    "deadline": "2027-01-10",
    "end": null,
-   "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。\n参赛要求：1–3 人组队。如需组队，请点击【组队】。\n不止于使用。来魔搭 AI 公开赛，去贡献，去引领。",
+   "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、26 道真实课题。\n你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。\n选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。",
    "sources": [
     {
      "name": "魔搭社区",
@@ -209,7 +209,7 @@
    "region": "国内",
    "prize": null,
    "start": "2026-12-22",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "end": null,
    "description": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
    "sources": [

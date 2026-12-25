@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "hackerearth",
  "count": 4,
  "competitions": [
@@ -19,7 +19,7 @@
    "start": "2026-11-07",
    "deadline": "2027-01-17",
    "end": "2027-01-17",
-   "participants": 3476,
+   "participants": 3587,
    "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
    "sources": [
     {
@@ -44,7 +44,7 @@
    "start": "2026-12-16",
    "deadline": "2027-02-14",
    "end": "2027-02-14",
-   "participants": 447,
+   "participants": 639,
    "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
    "sources": [
     {
@@ -69,7 +69,7 @@
    "start": "2026-12-23",
    "deadline": "2026-12-31",
    "end": "2026-12-31",
-   "participants": 2364,
+   "participants": 2584,
    "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
    "sources": [
     {
@@ -94,7 +94,7 @@
    "start": "2026-12-23",
    "deadline": "2026-12-31",
    "end": "2026-12-31",
-   "participants": 1692,
+   "participants": 1855,
    "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
    "sources": [
     {

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "aicontest",
  "count": 174,
  "competitions": [
   {
    "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
    "name": "第三届「金种子杯」大学生创业大赛",
-   "official_url": "https://hnjzz.hunan-data.com/#/competition/seed",
+   "official_url": "https://hnjzz.hunan-data.com/?utm_source=aicontest.info&utm_medium=referral#/competition/seed",
    "organizer": "湖南省人民政府",
    "type": "创意应用赛",
    "tags": [],
@@ -25,7 +25,7 @@
   {
    "id": "aicontest-8th-ict-management-association-student-essay-award",
    "name": "ICT マネジメント研究会懸賞論文アワード 第 8 回",
-   "official_url": "https://compe.japandesign.ne.jp/ict-student-essay-2026/",
+   "official_url": "https://compe.japandesign.ne.jp/ict-student-essay-2026/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ICT マネジメント研究会",
    "type": "AI综合赛",
    "tags": [],
@@ -44,7 +44,7 @@
   {
    "id": "aicontest-africa-aipreneur-prize-2027",
    "name": "Africa AiPreneur Prize 2027",
-   "official_url": "https://www.aiscafrica.org/aipreneur-prize",
+   "official_url": "https://www.aiscafrica.org/aipreneur-prize?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Cassava Technologies",
    "type": "AI综合赛",
    "tags": [],
@@ -63,7 +63,7 @@
   {
    "id": "aicontest-agents-apis-hackathon-london",
    "name": "Agents & APIs Hackathon London",
-   "official_url": "https://luma.com/anthropic-postman-LDN-hack",
+   "official_url": "https://luma.com/anthropic-postman-LDN-hack?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Postman",
    "type": "黑客松",
    "tags": [],
@@ -82,7 +82,7 @@
   {
    "id": "aicontest-agents-apis-hackathon-postman-anthropic",
    "name": "Agents & APIs Hackathon",
-   "official_url": "https://luma.com/anthropic-postman-SF-hackathon",
+   "official_url": "https://luma.com/anthropic-postman-SF-hackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Postman",
    "type": "黑客松",
    "tags": [],
@@ -101,7 +101,7 @@
   {
    "id": "aicontest-ahrq-clinical-evidence-synthesis-challenge",
    "name": "AHRQ 临床证据合成挑战赛",
-   "official_url": "https://www.ahrq.gov/si/sihealthcareimprovement.html",
+   "official_url": "https://www.ahrq.gov/si/sihealthcareimprovement.html?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "AHRQ",
    "type": "AI综合赛",
    "tags": [],
@@ -120,7 +120,7 @@
   {
    "id": "aicontest-ai-agents-for-ran-challenge",
    "name": "AI Agents for RAN Challenge",
-   "official_url": "https://zindi.world/competitions/ai-agents-for-ran-challenge",
+   "official_url": "https://zindi.world/competitions/ai-agents-for-ran-challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ITU",
    "type": "AI Agent赛",
    "tags": [
@@ -141,14 +141,14 @@
   {
    "id": "aicontest-ai-and-space-computing-challenge-2027",
    "name": "AI and Space Computing Challenge 2027",
-   "official_url": "https://ascc.app.workspace.zero2x.org/2027.html",
+   "official_url": "https://ascc.app.workspace.zero2x.org/2027.html?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ITU",
    "type": "AI综合赛",
    "tags": [],
    "mode": "待确认",
-   "description": "用卫星遥感数据做交通、溢油、森林监测的太空 AI 模型和方案。中国大陆参赛资格：可以。提交截止（北京时间）：2027-03-21 07:59。",
+   "description": "用卫星遥感数据做交通、溢油、森林监测的太空 AI 模型和方案。中国大陆参赛资格：可以。提交截止（北京时间）：2027-03-20 23:59。",
    "prize": "CHF 8,400",
-   "end": "2027-03-21",
+   "end": "2027-03-20",
    "signup": "open",
    "sources": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "aicontest-ai-co-scientist-challenge-korea-2027",
    "name": "AI Co-Scientist Challenge Korea 2027（ASK 2027）",
-   "official_url": "https://aifactory.space/page/ask",
+   "official_url": "https://aifactory.space/page/ask?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "韩国科学技术信息通信部",
    "type": "AI Agent赛",
    "tags": [],
@@ -179,7 +179,7 @@
   {
    "id": "aicontest-ai-for-human-impact-a-global-basis-hackathon",
    "name": "AI for Human Impact",
-   "official_url": "https://aiforhumanimpact.devpost.com/",
+   "official_url": "https://aiforhumanimpact.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "BASIS Independent Silicon Valley",
    "type": "AI综合赛",
    "tags": [
@@ -200,7 +200,7 @@
   {
    "id": "aicontest-ai-hardware-creative-challenge",
    "name": "AI Hardware Creative Challenge",
-   "official_url": "https://www.tindie.com/campaigns/ai-hardware-2026/",
+   "official_url": "https://www.tindie.com/campaigns/ai-hardware-2026/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Tindie",
    "type": "AI综合赛",
    "tags": [],
@@ -219,7 +219,7 @@
   {
    "id": "aicontest-ai-or-behind-2026-2027",
    "name": "AI or Behind 2026-2027",
-   "official_url": "https://aiorbehind.vn/the-le",
+   "official_url": "https://aiorbehind.vn/the-le?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Viettel",
    "type": "AI综合赛",
    "tags": [],
@@ -238,7 +238,7 @@
   {
    "id": "aicontest-ai-social-science-prediction-league",
    "name": "AI & Social Science Prediction League",
-   "official_url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+   "official_url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "The Agency Fund",
    "type": "数据算法赛",
    "tags": [
@@ -259,7 +259,7 @@
   {
    "id": "aicontest-algonauts-project-2027-challenge",
    "name": "Algonauts Project 2027 Challenge",
-   "official_url": "https://algonautsproject.com/2027/",
+   "official_url": "https://algonautsproject.com/2027/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Algonauts Project",
    "type": "数据算法赛",
    "tags": [],
@@ -278,7 +278,7 @@
   {
    "id": "aicontest-alibaba-agent-ctf-2027",
    "name": "阿里 Agent 攻防挑战赛",
-   "official_url": "https://xz.aliyun.com/agent",
+   "official_url": "https://xz.aliyun.com/agent?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "阿里云",
    "type": "AI Agent赛",
    "tags": [],
@@ -297,7 +297,7 @@
   {
    "id": "aicontest-amd-global-physical-ai-behavioral-safety-challenge",
    "name": "AMD Global Physical AI Behavioral Safety Challenge",
-   "official_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "official_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "AMD",
    "type": "数据算法赛",
    "tags": [
@@ -318,7 +318,7 @@
   {
    "id": "aicontest-amplify-your-ideas",
    "name": "Amplify Your Ideas",
-   "official_url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas",
+   "official_url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "AWS",
    "type": "创意应用赛",
    "tags": [],
@@ -337,7 +337,7 @@
   {
    "id": "aicontest-arab-ai-developers-excellence-award-2027",
    "name": "Arab AI Developers Competition and Excellence Award 2027",
-   "official_url": "https://uoitc.edu.iq/2026/launch-of-registration-for-the-5th-arab-ai-developers-competition-and-excellence-award-2027/",
+   "official_url": "https://uoitc.edu.iq/2026/launch-of-registration-for-the-5th-arab-ai-developers-competition-and-excellence-award-2027/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "UoITC",
    "type": "创意应用赛",
    "tags": [],
@@ -356,7 +356,7 @@
   {
    "id": "aicontest-ascend-operator-challenge-s10",
    "name": "昇腾算子挑战赛 S10 赛季",
-   "official_url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e",
+   "official_url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华为",
    "type": "算子优化赛",
    "tags": [],
@@ -375,7 +375,7 @@
   {
    "id": "aicontest-atf-ai-challenge",
    "name": "ATF AI Challenge",
-   "official_url": "https://www.atfchallenge.org/",
+   "official_url": "https://www.atfchallenge.org/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "African Technology Forum",
    "type": "AI综合赛",
    "tags": [],
@@ -394,7 +394,7 @@
   {
    "id": "aicontest-banyan-propulsion-prize",
    "name": "Banyan Propulsion Prize",
-   "official_url": "https://banyansoftwarefoundation.com/propulsion-prize",
+   "official_url": "https://banyansoftwarefoundation.com/propulsion-prize?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Banyan Software Foundation",
    "type": "AI综合赛",
    "tags": [],
@@ -413,7 +413,7 @@
   {
    "id": "aicontest-barcelona-build-2027",
    "name": "The Barcelona Build",
-   "official_url": "https://mainloopai.com/en/events/barcelona-build/",
+   "official_url": "https://mainloopai.com/en/events/barcelona-build/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Mainloop",
    "type": "AI综合赛",
    "tags": [],
@@ -432,7 +432,7 @@
   {
    "id": "aicontest-baton-ignite-2027",
    "name": "BATON IGNITE 2027",
-   "official_url": "https://unstop.com/competitions/baton-ignite-baton-systems-1869350",
+   "official_url": "https://unstop.com/competitions/baton-ignite-baton-systems-1869350?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Baton Systems",
    "type": "AI综合赛",
    "tags": [],
@@ -451,7 +451,7 @@
   {
    "id": "aicontest-bharat-ai-launchpad-2027",
    "name": "Bharat AI Launchpad 2027",
-   "official_url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+   "official_url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "KJSCE",
    "type": "AI综合赛",
    "tags": [],
@@ -470,7 +470,7 @@
   {
    "id": "aicontest-br41n-io-designers-hackathon-2027",
    "name": "BR41N.IO Designers’ Hackathon 2027",
-   "official_url": "https://www.gtec.at/hackathon/2027-spring-school/",
+   "official_url": "https://www.gtec.at/hackathon/2027-spring-school/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "g.tec",
    "type": "黑客松",
    "tags": [],
@@ -489,7 +489,7 @@
   {
    "id": "aicontest-breast-cancer-progression-prediction",
    "name": "Breast Cancer Progression Prediction",
-   "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+   "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Novartis",
    "type": "数据算法赛",
    "tags": [
@@ -510,7 +510,7 @@
   {
    "id": "aicontest-build-break-ai-hackathon",
    "name": "Build & Break AI Hackathon",
-   "official_url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
+   "official_url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "IIT Roorkee",
    "type": "黑客松",
    "tags": [],
@@ -529,7 +529,7 @@
   {
    "id": "aicontest-build-on-sglang-2027",
    "name": "Build on SGLang 线上黑客松",
-   "official_url": "https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/",
+   "official_url": "https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Datawhale",
    "type": "黑客松",
    "tags": [],
@@ -548,7 +548,7 @@
   {
    "id": "aicontest-byob-iim-ranchi-business-ai-case-2027",
    "name": "BYOB 1.0 全国商业 AI 案例赛（IIM Ranchi）",
-   "official_url": "https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450",
+   "official_url": "https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "IIM Ranchi",
    "type": "AI综合赛",
    "tags": [],
@@ -567,7 +567,7 @@
   {
    "id": "aicontest-callin-io-voice-agent-hackathon-1",
    "name": "Callin.io 电话智能体黑客松 第 1 期",
-   "official_url": "https://callin.io/hackathon",
+   "official_url": "https://callin.io/hackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Callin.io",
    "type": "黑客松",
    "tags": [],
@@ -586,7 +586,7 @@
   {
    "id": "aicontest-cheonan-ai-basic-society-ideas-2026",
    "name": "2026 天安市 AI 基本社会点子赛",
-   "official_url": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
+   "official_url": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "韩国技术教育大学",
    "type": "AI综合赛",
    "tags": [],
@@ -605,7 +605,7 @@
   {
    "id": "aicontest-cloud9-jetbrains-2026",
    "name": "Cloud9 x JetBrains: Sky’s The Limit",
-   "official_url": "https://cloud9.devpost.com/",
+   "official_url": "https://cloud9.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Cloud9",
    "type": "AI综合赛",
    "tags": [
@@ -626,7 +626,7 @@
   {
    "id": "aicontest-cmbb-biotech-bridge-hackathon-2027",
    "name": "CMBB Biotech Bridge Hackathon 2027",
-   "official_url": "https://www.fau.edu/science/research/cmbb/hackathon/index.php",
+   "official_url": "https://www.fau.edu/science/research/cmbb/hackathon/index.php?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "FAU",
    "type": "黑客松",
    "tags": [],
@@ -645,7 +645,7 @@
   {
    "id": "aicontest-contest-4bdbaaa2",
    "name": "第 1 届 iCoRP 创意大赛 2027",
-   "official_url": "https://contest.icorp.i-u.ac.jp/",
+   "official_url": "https://contest.icorp.i-u.ac.jp/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "iU 情報経営イノベーション専門職大学",
    "type": "创意应用赛",
    "tags": [],
@@ -664,7 +664,7 @@
   {
    "id": "aicontest-contest-5009c828",
    "name": "UGA Generative AI Competition 第 4 届",
-   "official_url": "https://instruction.uga.edu/genai/",
+   "official_url": "https://instruction.uga.edu/genai/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "UGA",
    "type": "AI综合赛",
    "tags": [],
@@ -681,9 +681,28 @@
    ]
   },
   {
+   "id": "aicontest-contest-731ade98",
+   "name": "微博「AI 再现中国之美」创意大赛",
+   "official_url": "https://www.sina.cn/news/detail/5377191586039795.html?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "微博",
+   "type": "创意应用赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "用 AI 视频讲历史故事、复原古迹文物或拍家乡风物，发微博参赛。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-16 23:59。",
+   "prize": "¥105,000",
+   "end": "2027-01-16",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/contest-731ade98/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-contest-7767d2ae",
    "name": "SCHARE 智能设备与传感技术大挑战",
-   "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/smart-devices-and-sensing-technologies",
+   "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/smart-devices-and-sensing-technologies?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NIH",
    "type": "AI综合赛",
    "tags": [],
@@ -702,7 +721,7 @@
   {
    "id": "aicontest-contest-7acdfa66",
    "name": "AI 온이음 DREAM 챌린지",
-   "official_url": "https://dream-challenge.baze.cloud/",
+   "official_url": "https://dream-challenge.baze.cloud/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "韩国教育部",
    "type": "AI Agent赛",
    "tags": [],
@@ -721,7 +740,7 @@
   {
    "id": "aicontest-contest-9b83716d",
    "name": "SCHARE 数字孪生与合成人群建模大挑战",
-   "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/digital-twins-and-synthetic-data-population-modeling",
+   "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/digital-twins-and-synthetic-data-population-modeling?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NIH",
    "type": "AI综合赛",
    "tags": [],
@@ -740,7 +759,7 @@
   {
    "id": "aicontest-contest-b667c1bc",
    "name": "学生データ分析AWARD 2026",
-   "official_url": "https://studentdataaward.org/",
+   "official_url": "https://studentdataaward.org/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "学生データ分析AWARD",
    "type": "AI综合赛",
    "tags": [],
@@ -759,7 +778,7 @@
   {
    "id": "aicontest-contest-bac828f0",
    "name": "Kstory.ai AI 绘本创作大赛",
-   "official_url": "https://kstory.ai/event/challenge",
+   "official_url": "https://kstory.ai/event/challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "TILONSOFT",
    "type": "AI综合赛",
    "tags": [],
@@ -778,7 +797,7 @@
   {
    "id": "aicontest-contest-d7d3d385",
    "name": "SCHARE 全人数据整合与计算分析大挑战",
-   "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/advance-whole-person-data-integration-and-analytics",
+   "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/advance-whole-person-data-integration-and-analytics?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NIH",
    "type": "AI综合赛",
    "tags": [],
@@ -797,7 +816,7 @@
   {
    "id": "aicontest-contest-fd1a8bc2",
    "name": "第二十届全国大学生软件创新大赛",
-   "official_url": "https://www.swcontest.com.cn/information?activeTab=notice&detailId=3ecbb4eb0077464fbdfba2bbbefb31a0",
+   "official_url": "https://www.swcontest.com.cn/information?activeTab=notice&detailId=3ecbb4eb0077464fbdfba2bbbefb31a0&utm_source=aicontest.info&utm_medium=referral",
    "organizer": "示范性软件学院联盟",
    "type": "AI综合赛",
    "tags": [],
@@ -816,7 +835,7 @@
   {
    "id": "aicontest-contextcon",
    "name": "ContextCon",
-   "official_url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+   "official_url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Yugabyte",
    "type": "创意应用赛",
    "tags": [],
@@ -835,7 +854,7 @@
   {
    "id": "aicontest-converge-challenge-2027",
    "name": "CONVERGE Challenge 2027",
-   "official_url": "https://converge-challenge.github.io/",
+   "official_url": "https://converge-challenge.github.io/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "EURECOM",
    "type": "数据算法赛",
    "tags": [],
@@ -854,7 +873,7 @@
   {
    "id": "aicontest-csai-research-winter-26",
    "name": "CSAI Research Winter 26",
-   "official_url": "https://csai-research-winter-26.devpost.com/",
+   "official_url": "https://csai-research-winter-26.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Cal Poly CSAI",
    "type": "AI综合赛",
    "tags": [
@@ -875,7 +894,7 @@
   {
    "id": "aicontest-data-for-good-work-hackathon",
    "name": "Data for Good Work Hackathon",
-   "official_url": "https://globalhackathon.clickhouse.com/",
+   "official_url": "https://globalhackathon.clickhouse.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ClickHouse",
    "type": "黑客松",
    "tags": [],
@@ -894,7 +913,7 @@
   {
    "id": "aicontest-dataforge-2027",
    "name": "DataForge 2027",
-   "official_url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
+   "official_url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "IIT Roorkee",
    "type": "AI综合赛",
    "tags": [],
@@ -913,7 +932,7 @@
   {
    "id": "aicontest-deepx-npu-physical-ai-challenge-2027",
    "name": "DEEPX NPU Physical AI Challenge 2027",
-   "official_url": "https://challenge.deepx.ai/2027/",
+   "official_url": "https://challenge.deepx.ai/2027/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "DEEPX",
    "type": "AI综合赛",
    "tags": [],
@@ -932,7 +951,7 @@
   {
    "id": "aicontest-developerweek-2027-hackathon",
    "name": "DeveloperWeek 2027 Hackathon",
-   "official_url": "https://developerweek-2027-hackathon.devpost.com/",
+   "official_url": "https://developerweek-2027-hackathon.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "DevNetwork",
    "type": "黑客松",
    "tags": [
@@ -953,7 +972,7 @@
   {
    "id": "aicontest-developerweek-new-york-2027-hackathon",
    "name": "DeveloperWeek New York 2027 Hackathon",
-   "official_url": "https://developerweek-new-york-2027.devpost.com/",
+   "official_url": "https://developerweek-new-york-2027.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "DevNetwork",
    "type": "黑客松",
    "tags": [
@@ -974,7 +993,7 @@
   {
    "id": "aicontest-devnetwork-api-cloud-ai-hackathon-2027",
    "name": "DevNetwork [API + Cloud + AI] Hackathon 2027",
-   "official_url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+   "official_url": "https://devnetwork-api-hackathon-2027.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "DevNetwork",
    "type": "黑客松",
    "tags": [
@@ -995,7 +1014,7 @@
   {
    "id": "aicontest-dotslash-10-0",
    "name": "DotSlash 10.0",
-   "official_url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
+   "official_url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "SVNIT",
    "type": "黑客松",
    "tags": [],
@@ -1014,7 +1033,7 @@
   {
    "id": "aicontest-draper-data-science-business-plan-competition-2027",
    "name": "Draper Data Science Business Plan Competition 2027",
-   "official_url": "https://caicc.utsa.edu/draper/",
+   "official_url": "https://caicc.utsa.edu/draper/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "UTSA",
    "type": "数据算法赛",
    "tags": [],
@@ -1033,7 +1052,7 @@
   {
    "id": "aicontest-envisioning-the-future-of-computing-prize-2027",
    "name": "Envisioning the Future of Computing Prize 2027",
-   "official_url": "https://computing.mit.edu/ethics-ai/social-and-ethical-responsibilities-of-computing/envisioning-the-future-of-computing-prize/",
+   "official_url": "https://computing.mit.edu/ethics-ai/social-and-ethical-responsibilities-of-computing/envisioning-the-future-of-computing-prize/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "MIT",
    "type": "AI综合赛",
    "tags": [],
@@ -1052,7 +1071,7 @@
   {
    "id": "aicontest-enyugma-27-ml-open",
    "name": "Enyugma ’27 ML Open",
-   "official_url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+   "official_url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "IIIT Bhagalpur",
    "type": "AI综合赛",
    "tags": [],
@@ -1071,7 +1090,7 @@
   {
    "id": "aicontest-ey-techathon-7-0",
    "name": "EY Techathon 7.0",
-   "official_url": "https://unstop.com/competitions/crp-ey-techathon-70-ey-1839992",
+   "official_url": "https://unstop.com/competitions/crp-ey-techathon-70-ey-1839992?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "EY",
    "type": "AI综合赛",
    "tags": [],
@@ -1090,7 +1109,7 @@
   {
    "id": "aicontest-farmedge-tinyml-challenge",
    "name": "FarmEdge TinyML Challenge",
-   "official_url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+   "official_url": "https://zindi.world/competitions/farmedge-tinyml-challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ITU",
    "type": "数据算法赛",
    "tags": [
@@ -1111,7 +1130,7 @@
   {
    "id": "aicontest-fondation-sopra-steria-grand-prix-2027",
    "name": "Fondation Sopra Steria Grand Prix 2027",
-   "official_url": "https://fondations.institutdefrance.fr/fondation-sopra-steria-grand-prix",
+   "official_url": "https://fondations.institutdefrance.fr/fondation-sopra-steria-grand-prix?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Sopra Steria",
    "type": "AI综合赛",
    "tags": [],
@@ -1130,7 +1149,7 @@
   {
    "id": "aicontest-foundry-for-good-social-good-hackathon",
    "name": "Foundry for Good Social Good Hackathon",
-   "official_url": "https://venturestudio.foundryforgood.com/hackathon",
+   "official_url": "https://venturestudio.foundryforgood.com/hackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Foundry for Good",
    "type": "黑客松",
    "tags": [],
@@ -1149,7 +1168,7 @@
   {
    "id": "aicontest-frontieror-challenge",
    "name": "FrontierOR Challenge",
-   "official_url": "https://frontieror-challenge.com/",
+   "official_url": "https://frontieror-challenge.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Alpha Z",
    "type": "AI Agent赛",
    "tags": [],
@@ -1168,7 +1187,7 @@
   {
    "id": "aicontest-fuxing-cup-ai-security-2027",
    "name": "「复兴杯」第六届全国大学生智能安全精英赛",
-   "official_url": "https://www.nisp.org.cn/wads",
+   "official_url": "https://www.nisp.org.cn/wads?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "学习强国强国教育",
    "type": "创意应用赛",
    "tags": [],
@@ -1187,7 +1206,7 @@
   {
    "id": "aicontest-g2f-maize-gxe-prediction-2026",
    "name": "G2F Maize GxE Prediction 2026",
-   "official_url": "https://eval.ai/web/challenges/challenge-page/2742/overview",
+   "official_url": "https://eval.ai/web/challenges/challenge-page/2742/overview?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Genomes to Fields",
    "type": "数据算法赛",
    "tags": [],
@@ -1206,7 +1225,7 @@
   {
    "id": "aicontest-generalist-gaming-agent",
    "name": "Generalist Gaming Agent",
-   "official_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+   "official_url": "https://www.kaggle.com/competitions/generalist-gaming-agent?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Princeton",
    "type": "数据算法赛",
    "tags": [
@@ -1227,7 +1246,7 @@
   {
    "id": "aicontest-ghana-ai-innovation-challenge-2027",
    "name": "Ghana AI Innovation Challenge 2027",
-   "official_url": "https://ghanaaisummit.com/research",
+   "official_url": "https://ghanaaisummit.com/research?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Data Nyansa",
    "type": "AI综合赛",
    "tags": [],
@@ -1246,7 +1265,7 @@
   {
    "id": "aicontest-gitam-national-ai-challenge-2027",
    "name": "GITAM National AI Challenge 2027",
-   "official_url": "https://unstop.com/competitions/gitam-national-ai-challenge-2026-gitam-university-1748554",
+   "official_url": "https://unstop.com/competitions/gitam-national-ai-challenge-2026-gitam-university-1748554?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "GITAM",
    "type": "AI综合赛",
    "tags": [],
@@ -1265,7 +1284,7 @@
   {
    "id": "aicontest-google-verifiable-quantum-circuit-compilation",
    "name": "Google 量子线路编译",
-   "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+   "official_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Google",
    "type": "AI Agent赛",
    "tags": [
@@ -1286,7 +1305,7 @@
   {
    "id": "aicontest-green-rising-methane-innovation-challenge",
    "name": "Green Rising Methane Innovation Challenge",
-   "official_url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
+   "official_url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Green Rising Barbados",
    "type": "数据算法赛",
    "tags": [
@@ -1307,7 +1326,7 @@
   {
    "id": "aicontest-greenmind-sustainable-ai-hackathon-2",
    "name": "GreenMind Sustainable AI Hackathon 2.0",
-   "official_url": "https://greencomputingfoundation.org/greenmind-hackathon/",
+   "official_url": "https://greencomputingfoundation.org/greenmind-hackathon/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Green Computing Foundation",
    "type": "黑客松",
    "tags": [],
@@ -1326,7 +1345,7 @@
   {
    "id": "aicontest-gs1hk-iot-data-hackathon-2027",
    "name": "IoT 数据黑客松 2027",
-   "official_url": "https://www.gs1hk.org/iotdatahackathon",
+   "official_url": "https://www.gs1hk.org/iotdatahackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "GS1 Hong Kong",
    "type": "黑客松",
    "tags": [],
@@ -1345,7 +1364,7 @@
   {
    "id": "aicontest-guanou-hackathon-kunming-2026",
    "name": "2026 官鸥黑客松",
-   "official_url": "https://hackathon.sparko.cn/",
+   "official_url": "https://hackathon.sparko.cn/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "昆明市官渡区",
    "type": "黑客松",
    "tags": [],
@@ -1364,7 +1383,7 @@
   {
    "id": "aicontest-hack-nation-8th-global-ai-hackathon",
    "name": "Hack-Nation 第 8 届全球 AI 黑客松",
-   "official_url": "https://luma.com/9j6zoc6n",
+   "official_url": "https://luma.com/9j6zoc6n?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Hack-Nation",
    "type": "黑客松",
    "tags": [],
@@ -1383,7 +1402,7 @@
   {
    "id": "aicontest-hackcwru-2027",
    "name": "HackCWRU 2027",
-   "official_url": "https://hackcwru2027.devpost.com/",
+   "official_url": "https://hackcwru2027.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "HackCWRU",
    "type": "黑客松",
    "tags": [
@@ -1404,7 +1423,7 @@
   {
    "id": "aicontest-hackrare-2027",
    "name": "HackRare 2027",
-   "official_url": "https://www.hackrare.org/the-hackathon",
+   "official_url": "https://www.hackrare.org/the-hackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Harvard",
    "type": "AI综合赛",
    "tags": [],
@@ -1423,7 +1442,7 @@
   {
    "id": "aicontest-hackstorm-3-0",
    "name": "HackStorm 3.0",
-   "official_url": "https://www.hackstorm.ai",
+   "official_url": "https://www.hackstorm.ai?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "HackStorm",
    "type": "AI综合赛",
    "tags": [],
@@ -1442,7 +1461,7 @@
   {
    "id": "aicontest-healthcare-challengerobocup-2027",
    "name": "Healthcare Challenge@RoboCup 2027",
-   "official_url": "https://robotics-institute-germany.de/healthcare-challenge-robocup-2027/",
+   "official_url": "https://robotics-institute-germany.de/healthcare-challenge-robocup-2027/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Siemens Healthineers",
    "type": "AI综合赛",
    "tags": [],
@@ -1461,7 +1480,7 @@
   {
    "id": "aicontest-hk-ai-agent-challenge-2027",
    "name": "智赋香江 AI 智能体应用大赛",
-   "official_url": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/",
+   "official_url": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "香港数码港",
    "type": "AI Agent赛",
    "tags": [],
@@ -1480,7 +1499,7 @@
   {
    "id": "aicontest-hong-kong-techathon-2027",
    "name": "Hong Kong Techathon+ 2027",
-   "official_url": "https://www.hktechathon.com/zh-hk",
+   "official_url": "https://www.hktechathon.com/zh-hk?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "香港科技园",
    "type": "创意应用赛",
    "tags": [],
@@ -1499,7 +1518,7 @@
   {
    "id": "aicontest-huawei-1300000410",
    "name": "华为算法挑战赛：推理请求内核图在线调度",
-   "official_url": "https://developer.huaweicloud.com/competition/information/1300000410/introduction",
+   "official_url": "https://developer.huaweicloud.com/competition/information/1300000410/introduction?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华为",
    "type": "AI大模型赛",
    "tags": [],
@@ -1518,7 +1537,7 @@
   {
    "id": "aicontest-huawei-olympus-mons-awards-2026",
    "name": "奥林帕斯奖 2026",
-   "official_url": "https://e.huawei.com/cn/topic/storage/olympus-mons-awards",
+   "official_url": "https://e.huawei.com/cn/topic/storage/olympus-mons-awards?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华为",
    "type": "AI综合赛",
    "tags": [],
@@ -1537,7 +1556,7 @@
   {
    "id": "aicontest-huawei-power-electronics-2027",
    "name": "第七届华为大学生电力电子创新大赛",
-   "official_url": "https://developer.huaweicloud.com/competition/information/1300000382/introduction",
+   "official_url": "https://developer.huaweicloud.com/competition/information/1300000382/introduction?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华为",
    "type": "AI综合赛",
    "tags": [],
@@ -1556,7 +1575,7 @@
   {
    "id": "aicontest-huntr-lockdown-agent-jailbreak",
    "name": "Lockdown 智能体越狱挑战",
-   "official_url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules",
+   "official_url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "huntr",
    "type": "AI Agent赛",
    "tags": [],
@@ -1575,7 +1594,7 @@
   {
    "id": "aicontest-imagine-cup-2027",
    "name": "Imagine Cup 2027",
-   "official_url": "https://imaginecup.microsoft.com/en-us",
+   "official_url": "https://imaginecup.microsoft.com/en-us?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Microsoft",
    "type": "创意应用赛",
    "tags": [],
@@ -1594,7 +1613,7 @@
   {
    "id": "aicontest-imperial-ai-ventures-hackathon",
    "name": "Imperial AI Ventures Hackathon",
-   "official_url": "https://www.c2d3.cam.ac.uk/events/imperial-ai-ventures-hackathon",
+   "official_url": "https://www.c2d3.cam.ac.uk/events/imperial-ai-ventures-hackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Imperial",
    "type": "黑客松",
    "tags": [],
@@ -1613,7 +1632,7 @@
   {
    "id": "aicontest-india-ai-open-2026",
    "name": "India AI Open 2026",
-   "official_url": "https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502",
+   "official_url": "https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "AccioJob",
    "type": "AI综合赛",
    "tags": [],
@@ -1632,7 +1651,7 @@
   {
    "id": "aicontest-inter-ai-morality-prize",
    "name": "Inter-AI Morality Prize",
-   "official_url": "https://digitalminds.cam/inter-ai-morality-prize/",
+   "official_url": "https://digitalminds.cam/inter-ai-morality-prize/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Cambridge Digital Minds",
    "type": "AI综合赛",
    "tags": [],
@@ -1651,7 +1670,7 @@
   {
    "id": "aicontest-interloop-ai-hackathon",
    "name": "Interloop AI Hackathon",
-   "official_url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+   "official_url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Interloop",
    "type": "黑客松",
    "tags": [],
@@ -1670,7 +1689,7 @@
   {
    "id": "aicontest-iot-ai-inference-design-challenge-2026",
    "name": "IoT & AI Inference Design Challenge 2026",
-   "official_url": "https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/",
+   "official_url": "https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "CircuitDigest",
    "type": "AI综合赛",
    "tags": [],
@@ -1689,7 +1708,7 @@
   {
    "id": "aicontest-iris-5-sign-language-hackathon",
    "name": "IRIS 5 手语 AI 黑客松",
-   "official_url": "https://www.sign-speak.com/hackathon",
+   "official_url": "https://www.sign-speak.com/hackathon?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Sign-Speak",
    "type": "黑客松",
    "tags": [],
@@ -1708,7 +1727,7 @@
   {
    "id": "aicontest-jlceda-ai-hardware-tools-2027",
    "name": "嘉立创 EDA AI 驱动硬件开发工具生态热身赛",
-   "official_url": "https://oshwhub.com/activities/ai-hardware-tool-ecosystem",
+   "official_url": "https://oshwhub.com/activities/ai-hardware-tool-ecosystem?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "嘉立创",
    "type": "AI Agent赛",
    "tags": [],
@@ -1727,7 +1746,7 @@
   {
    "id": "aicontest-kaggle-182291",
    "name": "小鼠视觉重建 BCI 竞赛",
-   "official_url": "https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge",
+   "official_url": "https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "SiClink",
    "type": "数据算法赛",
    "tags": [
@@ -1748,7 +1767,7 @@
   {
    "id": "aicontest-kunpeng-hpc-challenge-s3",
    "name": "鲲鹏高性能计算全球挑战赛 S3 赛季",
-   "official_url": "https://www.hikunpeng.com/developer/contests/details/7dd2a94d2ce4489d95b295af4594e45a",
+   "official_url": "https://www.hikunpeng.com/developer/contests/details/7dd2a94d2ce4489d95b295af4594e45a?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华为",
    "type": "AI综合赛",
    "tags": [],
@@ -1767,7 +1786,7 @@
   {
    "id": "aicontest-laboratorio-per-limprenditorialita-2026-2027",
    "name": "Laboratorio per l’Imprenditorialità 2026/2027",
-   "official_url": "https://www.laboratorioimprenditorialita.it/sp/it/home.3sp",
+   "official_url": "https://www.laboratorioimprenditorialita.it/sp/it/home.3sp?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Invitalia",
    "type": "AI综合赛",
    "tags": [],
@@ -1786,7 +1805,7 @@
   {
    "id": "aicontest-lee-family-ai-prize-competition",
    "name": "Lee Family AI Prize Competition",
-   "official_url": "https://ai.lehigh.edu/lee-family-ai-prize-competition",
+   "official_url": "https://ai.lehigh.edu/lee-family-ai-prize-competition?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Lehigh",
    "type": "AI综合赛",
    "tags": [],
@@ -1805,7 +1824,7 @@
   {
    "id": "aicontest-low-cost-motor-imagery-decoding-for-rehab-cross-subject",
    "name": "Low Cost Motor Imagery Decoding for Rehab (Cross Subject)",
-   "official_url": "https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab-cross-subject",
+   "official_url": "https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab-cross-subject?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "UK BCI Consortium",
    "type": "数据算法赛",
    "tags": [
@@ -1826,7 +1845,7 @@
   {
    "id": "aicontest-low-cost-motor-imagery-decoding-for-rehab-single-subject",
    "name": "Low Cost Motor Imagery Decoding for Rehab (Single Subject)",
-   "official_url": "https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab",
+   "official_url": "https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "UK BCI Consortium",
    "type": "数据算法赛",
    "tags": [
@@ -1847,7 +1866,7 @@
   {
    "id": "aicontest-maekyung-aladdinx-ai-startup-contest",
    "name": "Maekyung AladdinX AI 创业大赛",
-   "official_url": "https://challenge.aladdinx.app/",
+   "official_url": "https://challenge.aladdinx.app/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "韩国每日经济",
    "type": "创意应用赛",
    "tags": [],
@@ -1866,7 +1885,7 @@
   {
    "id": "aicontest-mediqa-multirefeval-2027",
    "name": "MEDIQA-MULTIREFEVAL 2027",
-   "official_url": "https://sites.google.com/view/mediqa2027/mediqa-eval",
+   "official_url": "https://sites.google.com/view/mediqa2027/mediqa-eval?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ClinicalNLP",
    "type": "AI综合赛",
    "tags": [],
@@ -1885,7 +1904,7 @@
   {
    "id": "aicontest-mediqa-radeval-2027",
    "name": "MEDIQA-RADEVAL 2027",
-   "official_url": "https://sites.google.com/view/mediqa2027/mediqa-radeval",
+   "official_url": "https://sites.google.com/view/mediqa2027/mediqa-radeval?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ClinicalNLP",
    "type": "AI大模型赛",
    "tags": [],
@@ -1904,7 +1923,7 @@
   {
    "id": "aicontest-meditwin-extending-the-modalities-of-the-mesogeos-model",
    "name": "MeDiTwin: Extending the modalities of the MESOGEOS model",
-   "official_url": "https://www.kaggle.com/competitions/mesogeos-plus-one",
+   "official_url": "https://www.kaggle.com/competitions/mesogeos-plus-one?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "MeDiTwin",
    "type": "数据算法赛",
    "tags": [
@@ -1925,7 +1944,7 @@
   {
    "id": "aicontest-metabolic-liver-disease-ml-competition-part-1",
    "name": "Metabolic Liver Disease ML Competition Part 1",
-   "official_url": "https://hub.crunchdao.com/competitions/broad-liver-1",
+   "official_url": "https://hub.crunchdao.com/competitions/broad-liver-1?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Broad Institute",
    "type": "数据算法赛",
    "tags": [],
@@ -1944,7 +1963,7 @@
   {
    "id": "aicontest-minicpm-spark-s2-hardware",
    "name": "MiniCPM 火种计划 S2 智能硬件赛道",
-   "official_url": "https://openbmb.cn/docs/community/minicpm-spark-program-hardware",
+   "official_url": "https://openbmb.cn/docs/community/minicpm-spark-program-hardware?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "面壁智能",
    "type": "AI综合赛",
    "tags": [],
@@ -1963,7 +1982,7 @@
   {
    "id": "aicontest-mlit-geospatial-data-challenge-3",
    "name": "日本国土交通省地理空间数据挑战赛 第 3 届",
-   "official_url": "https://user.competition.signate.jp/ja/competition/detail/?competition=d97fc46b1b4841a090ce0d042c860e1d",
+   "official_url": "https://user.competition.signate.jp/ja/competition/detail/?competition=d97fc46b1b4841a090ce0d042c860e1d&utm_source=aicontest.info&utm_medium=referral",
    "organizer": "日本国土交通省",
    "type": "数据算法赛",
    "tags": [],
@@ -1982,7 +2001,7 @@
   {
    "id": "aicontest-modelscope-443",
    "name": "2026 高德空间智能开发者大赛",
-   "official_url": "https://www.modelscope.cn/events/443",
+   "official_url": "https://www.modelscope.cn/events/443?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "高德",
    "type": "创意应用赛",
    "tags": [],
@@ -2001,7 +2020,7 @@
   {
    "id": "aicontest-modelscope-452",
    "name": "云深处山猫 S10 开源悬赏",
-   "official_url": "https://www.modelscope.cn/events/452",
+   "official_url": "https://www.modelscope.cn/events/452?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "云深处科技",
    "type": "AI综合赛",
    "tags": [],
@@ -2020,7 +2039,7 @@
   {
    "id": "aicontest-modelscope-466",
    "name": "VentureD 黑客松 2027 上海站",
-   "official_url": "https://www.modelscope.cn/events/466",
+   "official_url": "https://www.modelscope.cn/events/466?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "VentureD",
    "type": "黑客松",
    "tags": [],
@@ -2039,7 +2058,7 @@
   {
    "id": "aicontest-modelscope-ai-open-2027",
    "name": "魔搭 AI 公开赛 2027",
-   "official_url": "https://www.modelscope.cn/events/455",
+   "official_url": "https://www.modelscope.cn/events/455?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "魔搭社区",
    "type": "AI综合赛",
    "tags": [],
@@ -2058,7 +2077,7 @@
   {
    "id": "aicontest-moss-inference-hackathon-bengaluru",
    "name": "Moss Inference Hackathon（班加罗尔站）",
-   "official_url": "https://moss-inference-hackathon-blb.devpost.com/",
+   "official_url": "https://moss-inference-hackathon-blb.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "HiDevs",
    "type": "黑客松",
    "tags": [
@@ -2079,7 +2098,7 @@
   {
    "id": "aicontest-most-promising-researcher-in-robotics-and-ai-2027",
    "name": "Most Promising Researcher in Robotics and AI 2027",
-   "official_url": "https://www.mondodigitale.org/bandi/most-promising-researcher-robotics-and-artificial-intelligence-2",
+   "official_url": "https://www.mondodigitale.org/bandi/most-promising-researcher-robotics-and-artificial-intelligence-2?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Fondazione Mondo Digitale",
    "type": "AI综合赛",
    "tags": [],
@@ -2098,7 +2117,7 @@
   {
    "id": "aicontest-myocardia-mri-challenge-2027",
    "name": "MYOCARDIA 心肌炎 MRI 分割挑战赛",
-   "official_url": "https://www.aphp-data-challenges.org/en/myocardia/",
+   "official_url": "https://www.aphp-data-challenges.org/en/myocardia/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "AP-HP",
    "type": "数据算法赛",
    "tags": [],
@@ -2117,7 +2136,7 @@
   {
    "id": "aicontest-name-that-llm",
    "name": "Name That LLM",
-   "official_url": "https://www.kaggle.com/competitions/name-that-llm",
+   "official_url": "https://www.kaggle.com/competitions/name-that-llm?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Kaggle",
    "type": "AI大模型赛",
    "tags": [
@@ -2138,7 +2157,7 @@
   {
    "id": "aicontest-nasa-data-to-discovery",
    "name": "NASA Data to Discovery：太空作物与航天员健康",
-   "official_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+   "official_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NASA",
    "type": "AI综合赛",
    "tags": [
@@ -2159,7 +2178,7 @@
   {
    "id": "aicontest-nebius-ai-builder-hackathon",
    "name": "Nebius AI Builder Hackathon",
-   "official_url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "official_url": "https://nebiusaibuilderhackathon.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Nebius",
    "type": "黑客松",
    "tags": [
@@ -2180,7 +2199,7 @@
   {
    "id": "aicontest-neurohack",
    "name": "NeuroHack",
-   "official_url": "https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449",
+   "official_url": "https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "IIT Madras",
    "type": "AI综合赛",
    "tags": [],
@@ -2199,7 +2218,7 @@
   {
    "id": "aicontest-nfl-big-data-bowl-2027",
    "name": "NFL Big Data Bowl 2027",
-   "official_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+   "official_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NFL",
    "type": "数据算法赛",
    "tags": [
@@ -2220,7 +2239,7 @@
   {
    "id": "aicontest-nih-kidney-ai-discovery-challenge",
    "name": "NIH 肾脏 AI 发现挑战赛",
-   "official_url": "https://www.herox.com/KidneyAI",
+   "official_url": "https://www.herox.com/KidneyAI?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NIH",
    "type": "AI综合赛",
    "tags": [],
@@ -2239,7 +2258,7 @@
   {
    "id": "aicontest-nlm-spark-challenge",
    "name": "NLM SPARK 生物医学检索挑战赛",
-   "official_url": "https://www.nlm.nih.gov/news/spark_challenge_launch.html",
+   "official_url": "https://www.nlm.nih.gov/news/spark_challenge_launch.html?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NIH",
    "type": "AI综合赛",
    "tags": [],
@@ -2258,7 +2277,7 @@
   {
    "id": "aicontest-nm-i-ai-2027",
    "name": "NM i AI 2027",
-   "official_url": "https://ainm.no/",
+   "official_url": "https://ainm.no/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Astar",
    "type": "AI综合赛",
    "tags": [],
@@ -2277,7 +2296,7 @@
   {
    "id": "aicontest-nourish-digital-health-challenge",
    "name": "NOURISH 自身免疫数字健康挑战赛",
-   "official_url": "https://www.nourishchallenge.org/",
+   "official_url": "https://www.nourishchallenge.org/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NIH",
    "type": "AI综合赛",
    "tags": [],
@@ -2296,7 +2315,7 @@
   {
    "id": "aicontest-ntu-eee-robotics-innovation-hackathon-2026",
    "name": "NTU EEE Robotics Innovation Hackathon 2026",
-   "official_url": "https://event.ntu.edu.sg/document/a369291b-5530-4844-a22d-7530cb5d4cba",
+   "official_url": "https://event.ntu.edu.sg/document/a369291b-5530-4844-a22d-7530cb5d4cba?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NTU",
    "type": "黑客松",
    "tags": [],
@@ -2315,7 +2334,7 @@
   {
    "id": "aicontest-odisha-energy-innovation-hackathon-2027",
    "name": "Odisha Energy Innovation Hackathon 2027",
-   "official_url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+   "official_url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "PanIIT",
    "type": "黑客松",
    "tags": [],
@@ -2334,7 +2353,7 @@
   {
    "id": "aicontest-open-agentic-web-challenge",
    "name": "Open Agentic Web Challenge",
-   "official_url": "https://cognizant-agenticweb.devpost.com/",
+   "official_url": "https://cognizant-agenticweb.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Cognizant",
    "type": "AI Agent赛",
    "tags": [
@@ -2355,7 +2374,7 @@
   {
    "id": "aicontest-open-data-euskadi-awards-2026-best-reuse-ideas",
    "name": "Open Data Euskadi 数据复用创意奖 2026",
-   "official_url": "https://www.euskadi.eus/premio_concurso/2026/ideas/web01-tramite/es/",
+   "official_url": "https://www.euskadi.eus/premio_concurso/2026/ideas/web01-tramite/es/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "巴斯克政府",
    "type": "创意应用赛",
    "tags": [],
@@ -2374,7 +2393,7 @@
   {
    "id": "aicontest-open-data-euskadi-awards-2026-best-reuse-of-open-data",
    "name": "Open Data Euskadi 数据复用奖 2026",
-   "official_url": "https://www.euskadi.eus/premio_concurso/2026/aplicaciones/web01-tramite/es/",
+   "official_url": "https://www.euskadi.eus/premio_concurso/2026/aplicaciones/web01-tramite/es/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "巴斯克政府",
    "type": "创意应用赛",
    "tags": [],
@@ -2393,7 +2412,7 @@
   {
    "id": "aicontest-openatom-a3621254e3edc1797e6600f43fe3d07d",
    "name": "Agentic OS 开源贡献赛",
-   "official_url": "https://competition.openatom.tech/competitionInfo/a3621254e3edc1797e6600f43fe3d07d",
+   "official_url": "https://competition.openatom.tech/competitionInfo/a3621254e3edc1797e6600f43fe3d07d?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "阿里云",
    "type": "AI综合赛",
    "tags": [],
@@ -2410,28 +2429,9 @@
    ]
   },
   {
-   "id": "aicontest-openclaw-challenge-round-2",
-   "name": "OpenClaw Challenge: Round 2",
-   "official_url": "https://dev.to/challenges/openclaw-2026-12-16",
-   "organizer": "OpenClaw",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "用 OpenClaw 做个解决真实问题的自动化流程。中国大陆参赛资格：不可以，32 个国家和地区能领实物奖。提交截止（北京时间）：2026-12-24 15:59。",
-   "prize": "NVIDIA DGX Spark",
-   "end": "2026-12-24",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/openclaw-challenge-round-2/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-opencsg-opc-pioneer-challenge-yancheng",
    "name": "开放引力 OPC 先锋挑战赛（盐城站）",
-   "official_url": "https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a",
+   "official_url": "https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "OpenCSG",
    "type": "创意应用赛",
    "tags": [],
@@ -2450,14 +2450,14 @@
   {
    "id": "aicontest-pcbway-9th-project-design-contest",
    "name": "PCBWay 第九届硬件项目设计大赛",
-   "official_url": "https://www.pcbway.com/activity/9th-project-design-contest.html",
+   "official_url": "https://www.pcbway.com/activity/9th-project-design-contest.html?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "PCBWay",
    "type": "AI综合赛",
    "tags": [],
    "mode": "待确认",
-   "description": "做一个原创硬件项目，5 个主题里有 Edge AI & IoT。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-25 07:59。",
+   "description": "做一个原创硬件项目，5 个主题里有 Edge AI & IoT。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-24 23:59。",
    "prize": "$8,400",
-   "end": "2027-01-25",
+   "end": "2027-01-24",
    "signup": "open",
    "sources": [
     {
@@ -2469,7 +2469,7 @@
   {
    "id": "aicontest-pendo-novus-product-challenge-2026",
    "name": "Pendo Novus Product Challenge 2026",
-   "official_url": "https://www.pendo.io/ja-jp/resources/product-agent-for-the-ai-era/",
+   "official_url": "https://www.pendo.io/ja-jp/resources/product-agent-for-the-ai-era/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Pendo",
    "type": "创意应用赛",
    "tags": [],
@@ -2488,7 +2488,7 @@
   {
    "id": "aicontest-petfinder-ai-fur-good",
    "name": "AI Fur Good 宠物救助筹款",
-   "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+   "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "PetFinder.my",
    "type": "数据算法赛",
    "tags": [
@@ -2509,7 +2509,7 @@
   {
    "id": "aicontest-physical-engineerings-last-exam",
    "name": "Physical Engineering’s Last Exam",
-   "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "official_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Google",
    "type": "AI大模型赛",
    "tags": [
@@ -2530,7 +2530,7 @@
   {
    "id": "aicontest-pico-space-program",
    "name": "PICO Space Program",
-   "official_url": "https://pico-space-program.devpost.com/",
+   "official_url": "https://pico-space-program.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "XR Bootcamp",
    "type": "创意应用赛",
    "tags": [
@@ -2551,7 +2551,7 @@
   {
    "id": "aicontest-presage-smartspectra-sdk-challenge-round-two",
    "name": "Presage SmartSpectra SDK Challenge Round Two",
-   "official_url": "https://dev.to/challenges/presage-2026-12-09",
+   "official_url": "https://dev.to/challenges/presage-2026-12-09?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Presage Technologies",
    "type": "创意应用赛",
    "tags": [],
@@ -2570,7 +2570,7 @@
   {
    "id": "aicontest-project-jupyter-ait-pune-2027",
    "name": "Project Jupyter",
-   "official_url": "https://unstop.com/hackathons/project-jupyter-solutions-2k27-army-institute-of-technology-pune-1799762",
+   "official_url": "https://unstop.com/hackathons/project-jupyter-solutions-2k27-army-institute-of-technology-pune-1799762?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "AIT Pune",
    "type": "AI综合赛",
    "tags": [],
@@ -2589,7 +2589,7 @@
   {
    "id": "aicontest-qiyuan-ai-contest-autumn-2026",
    "name": "2026 秋季启元人工智能大赛",
-   "official_url": "https://www.infinitensor.com/contests/autumn2026",
+   "official_url": "https://www.infinitensor.com/contests/autumn2026?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "启元实验室",
    "type": "算子优化赛",
    "tags": [],
@@ -2608,7 +2608,7 @@
   {
    "id": "aicontest-quackathon-coding-agent-2026",
    "name": "Quackathon 24 小时 Coding Agent 黑客松",
-   "official_url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+   "official_url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Produck",
    "type": "黑客松",
    "tags": [],
@@ -2627,7 +2627,7 @@
   {
    "id": "aicontest-quectel-developer-2027",
    "name": "2027 移远开发者大赛",
-   "official_url": "https://www.quectel.com.cn/qdc",
+   "official_url": "https://www.quectel.com.cn/qdc?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "移远通信",
    "type": "AI综合赛",
    "tags": [],
@@ -2646,7 +2646,7 @@
   {
    "id": "aicontest-railsanya-2027-problem-solving-competition",
    "name": "RailSanya 2027 Problem Solving Competition",
-   "official_url": "https://www.kaggle.com/competitions/rail-sanya-2027-problem-solving-competition",
+   "official_url": "https://www.kaggle.com/competitions/rail-sanya-2027-problem-solving-competition?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "IAROR",
    "type": "数据算法赛",
    "tags": [
@@ -2667,7 +2667,7 @@
   {
    "id": "aicontest-raise-27",
    "name": "RAISE-27",
-   "official_url": "https://sites.rutgers.edu/raise/raise-27/",
+   "official_url": "https://sites.rutgers.edu/raise/raise-27/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Rutgers",
    "type": "AI综合赛",
    "tags": [],
@@ -2686,7 +2686,7 @@
   {
    "id": "aicontest-rokid-spatial-joy-2026",
    "name": "Spatial Joy 2026 Rokid 全球开发大赛",
-   "official_url": "https://spatialjoy.rokid.com/2026",
+   "official_url": "https://spatialjoy.rokid.com/2026?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Rokid",
    "type": "AI Agent赛",
    "tags": [],
@@ -2705,7 +2705,7 @@
   {
    "id": "aicontest-rotary-taipei-essc-2027-ai-for-good",
    "name": "ESSC 2027 英语社会解决方案竞赛（AI for Good）",
-   "official_url": "https://rctaipei.org.tw/page/2027-essc-information",
+   "official_url": "https://rctaipei.org.tw/page/2027-essc-information?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "台北扶轮社",
    "type": "AI综合赛",
    "tags": [],
@@ -2724,7 +2724,7 @@
   {
    "id": "aicontest-sair-prize",
    "name": "SAIR Prize",
-   "official_url": "https://sair.foundation/prize/",
+   "official_url": "https://sair.foundation/prize/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "SAIR",
    "type": "AI综合赛",
    "tags": [],
@@ -2743,7 +2743,7 @@
   {
    "id": "aicontest-santa-2026",
    "name": "Santa 2026",
-   "official_url": "https://www.kaggle.com/competitions/santa-2026",
+   "official_url": "https://www.kaggle.com/competitions/santa-2026?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Kaggle",
    "type": "数据算法赛",
    "tags": [
@@ -2764,7 +2764,7 @@
   {
    "id": "aicontest-searchhack-2-0",
    "name": "SearchHack 2.0",
-   "official_url": "https://luma.com/telem-prtl",
+   "official_url": "https://luma.com/telem-prtl?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Telem AI",
    "type": "创意应用赛",
    "tags": [],
@@ -2783,7 +2783,7 @@
   {
    "id": "aicontest-sentry-agent-tracing-challenge",
    "name": "Sentry Agent Tracing Challenge",
-   "official_url": "https://dev.to/challenges/sentry-2026-12-02",
+   "official_url": "https://dev.to/challenges/sentry-2026-12-02?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Sentry",
    "type": "AI Agent赛",
    "tags": [],
@@ -2802,7 +2802,7 @@
   {
    "id": "aicontest-shanghai-opc-super-individual-2027",
    "name": "上海 OPC 超级个体创新创业大赛",
-   "official_url": "https://sopc.xy-nova.com/",
+   "official_url": "https://sopc.xy-nova.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "上海市经信委",
    "type": "创意应用赛",
    "tags": [],
@@ -2821,7 +2821,7 @@
   {
    "id": "aicontest-singapore-embodied-ai-challenge",
    "name": "Singapore Embodied AI Challenge",
-   "official_url": "https://nrp.gov.sg/SGEAIchallenge",
+   "official_url": "https://nrp.gov.sg/SGEAIchallenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "NTU",
    "type": "AI综合赛",
    "tags": [],
@@ -2840,7 +2840,7 @@
   {
    "id": "aicontest-smart-buildings",
    "name": "SMART Buildings",
-   "official_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+   "official_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "University of Washington",
    "type": "数据算法赛",
    "tags": [
@@ -2861,7 +2861,7 @@
   {
    "id": "aicontest-speaking-fast-and-slow",
    "name": "Speaking Fast and Slow",
-   "official_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+   "official_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Mozilla Data Collective",
    "type": "AI综合赛",
    "tags": [],
@@ -2880,7 +2880,7 @@
   {
    "id": "aicontest-speed-demon-2",
    "name": "Speed Demon II",
-   "official_url": "https://speeddemon.dev/2027/",
+   "official_url": "https://speeddemon.dev/2027/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Hackathon Raptors",
    "type": "AI Agent赛",
    "tags": [],
@@ -2899,7 +2899,7 @@
   {
    "id": "aicontest-squares-in-squares",
    "name": "Squares in Squares",
-   "official_url": "https://www.kaggle.com/competitions/squares-in-squares",
+   "official_url": "https://www.kaggle.com/competitions/squares-in-squares?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Kaggle",
    "type": "数据算法赛",
    "tags": [
@@ -2920,7 +2920,7 @@
   {
    "id": "aicontest-stossel-in-the-classroom-ai-challenge-2026-27",
    "name": "Stossel in the Classroom AI Challenge 2026-27",
-   "official_url": "https://stosselintheclassroom.org/ai-challenge/",
+   "official_url": "https://stosselintheclassroom.org/ai-challenge/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Stossel in the Classroom",
    "type": "AI综合赛",
    "tags": [],
@@ -2939,7 +2939,7 @@
   {
    "id": "aicontest-superb-ai-bdai-vision-hackathon-2",
    "name": "Superb AI × BDAI Vision AI Hackathon 第 2 届",
-   "official_url": "https://bdai.co.kr/lectures/contest/18/",
+   "official_url": "https://bdai.co.kr/lectures/contest/18/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Superb AI",
    "type": "黑客松",
    "tags": [],
@@ -2958,7 +2958,7 @@
   {
    "id": "aicontest-tabular-turing-test",
    "name": "Tabular Turing Test",
-   "official_url": "https://www.kaggle.com/competitions/dal-tabular-turing",
+   "official_url": "https://www.kaggle.com/competitions/dal-tabular-turing?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Dal",
    "type": "数据算法赛",
    "tags": [
@@ -2979,7 +2979,7 @@
   {
    "id": "aicontest-talentbank-tech-hackathon-cohort-2",
    "name": "Talentbank Tech Hackathon Cohort 2",
-   "official_url": "https://www.techhackathon.com/",
+   "official_url": "https://www.techhackathon.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Talentbank",
    "type": "黑客松",
    "tags": [],
@@ -2998,7 +2998,7 @@
   {
    "id": "aicontest-technovation-challenge-2027",
    "name": "Technovation Challenge 2027",
-   "official_url": "https://technovationchallenge.org/program-timeline/",
+   "official_url": "https://technovationchallenge.org/program-timeline/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Technovation",
    "type": "创意应用赛",
    "tags": [],
@@ -3017,7 +3017,7 @@
   {
    "id": "aicontest-telcoretrieve-challenge",
    "name": "TelcoRetrieve Challenge",
-   "official_url": "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "official_url": "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ITU",
    "type": "AI大模型赛",
    "tags": [
@@ -3038,7 +3038,7 @@
   {
    "id": "aicontest-the-big-bang-competition-2026-27",
    "name": "The Big Bang Competition 2026/27",
-   "official_url": "https://eukeducation.org.uk/about-us/our-activities-for-schools/the-big-bang-competition/enter-the-big-bang-competition/",
+   "official_url": "https://eukeducation.org.uk/about-us/our-activities-for-schools/the-big-bang-competition/enter-the-big-bang-competition/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "EngineeringUK",
    "type": "AI综合赛",
    "tags": [],
@@ -3057,7 +3057,7 @@
   {
    "id": "aicontest-tianchi-532510",
    "name": "知乎知学堂大模型挑战赛",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "知乎知学堂",
    "type": "AI大模型赛",
    "tags": [
@@ -3078,7 +3078,7 @@
   {
    "id": "aicontest-tianchi-532515",
    "name": "OpenLET 具身智能挑战赛",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532515/introduction?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "开放原子开源基金会",
    "type": "数据算法赛",
    "tags": [
@@ -3099,7 +3099,7 @@
   {
    "id": "aicontest-tianchi-532537",
    "name": "国际工程智能大赛：工程图纸矢量重建（PNG2SVG）",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532537/introduction",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532537/introduction?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华建集团",
    "type": "数据算法赛",
    "tags": [
@@ -3120,7 +3120,7 @@
   {
    "id": "aicontest-tianchi-532538",
    "name": "国际工程智能大赛：CAD 图纸 BIM 重建（CAD2BIM）",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532538/introduction",
+   "official_url": "https://tianchi.aliyun.com/competition/entrance/532538/introduction?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华建集团",
    "type": "数据算法赛",
    "tags": [
@@ -3141,7 +3141,7 @@
   {
    "id": "aicontest-trae-university-2026",
    "name": "TRAE AI 全国大学生创造力大赛",
-   "official_url": "https://forum.trae.cn/t/topic/604504",
+   "official_url": "https://forum.trae.cn/t/topic/604504?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "字节跳动",
    "type": "AI综合赛",
    "tags": [],
@@ -3160,7 +3160,7 @@
   {
    "id": "aicontest-tsmc-it-careerhack-2027",
    "name": "2027 台积电 CareerHack 校园黑客松",
-   "official_url": "https://www.tsmc.com/static/english/careers/Careerhack/index.html",
+   "official_url": "https://www.tsmc.com/static/english/careers/Careerhack/index.html?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "台积电",
    "type": "黑客松",
    "tags": [],
@@ -3179,7 +3179,7 @@
   {
    "id": "aicontest-twilio-voice-ai-hackathon",
    "name": "Twilio Voice AI Hackathon",
-   "official_url": "https://twilio.devpost.com/",
+   "official_url": "https://twilio.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Twilio",
    "type": "黑客松",
    "tags": [
@@ -3200,7 +3200,7 @@
   {
    "id": "aicontest-ucm-operator-challenge-2026",
    "name": "UCM 算子挑战赛",
-   "official_url": "https://competitions.atomgit.com/competition/2130662551922257921/intro",
+   "official_url": "https://competitions.atomgit.com/competition/2130662551922257921/intro?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "魔擎社区",
    "type": "算子优化赛",
    "tags": [],
@@ -3219,7 +3219,7 @@
   {
    "id": "aicontest-ultralytics-yolo27-challenge",
    "name": "Ultralytics YOLO27 Challenge",
-   "official_url": "https://www.ultralytics.com/challenge",
+   "official_url": "https://www.ultralytics.com/challenge?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Ultralytics",
    "type": "数据算法赛",
    "tags": [],
@@ -3238,7 +3238,7 @@
   {
    "id": "aicontest-vesuvius-challenge-2027",
    "name": "Vesuvius Challenge 2027",
-   "official_url": "https://scrollprize.org/prizes",
+   "official_url": "https://scrollprize.org/prizes?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Vesuvius Challenge",
    "type": "数据算法赛",
    "tags": [],
@@ -3257,7 +3257,7 @@
   {
    "id": "aicontest-where-the-wild-features-are",
    "name": "Where the Wild Features Are",
-   "official_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+   "official_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "MIT Gabrieli Lab",
    "type": "数据算法赛",
    "tags": [],
@@ -3276,7 +3276,7 @@
   {
    "id": "aicontest-wics-geaux-hack-2027",
    "name": "WiCS Geaux Hack 2027",
-   "official_url": "https://wics-geaux-hack-2027.devpost.com/",
+   "official_url": "https://wics-geaux-hack-2027.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "LSU WiCS",
    "type": "创意应用赛",
    "tags": [
@@ -3297,7 +3297,7 @@
   {
    "id": "aicontest-wiley-ai-impact-award",
    "name": "Wiley AI Impact Award",
-   "official_url": "https://www.wiley.com/en-us/campaign/ai-impact-award",
+   "official_url": "https://www.wiley.com/en-us/campaign/ai-impact-award?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Wiley",
    "type": "AI综合赛",
    "tags": [],
@@ -3316,7 +3316,7 @@
   {
    "id": "aicontest-wolfson-entrepreneurship-competition-2027",
    "name": "Wolfson Entrepreneurship Competition 2027",
-   "official_url": "https://www.wolfson.cam.ac.uk/wolfson-entrepreneurship-competition-2027",
+   "official_url": "https://www.wolfson.cam.ac.uk/wolfson-entrepreneurship-competition-2027?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Wolfson College",
    "type": "创意应用赛",
    "tags": [],
@@ -3335,7 +3335,7 @@
   {
    "id": "aicontest-wsdm-cup-2027-agentic-search",
    "name": "WSDM Cup 2027: Agentic Search",
-   "official_url": "https://wsdm2027-cup.github.io/agenticsearch/",
+   "official_url": "https://wsdm2027-cup.github.io/agenticsearch/?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "华为",
    "type": "AI Agent赛",
    "tags": [],
@@ -3354,7 +3354,7 @@
   {
    "id": "aicontest-xgen-ai-hackathon-2026",
    "name": "XGEN AI 工程黑客松",
-   "official_url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683",
+   "official_url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "Xiarch",
    "type": "黑客松",
    "tags": [],
@@ -3373,7 +3373,7 @@
   {
    "id": "aicontest-xiaohuanxiong-opc-ai-2027",
    "name": "长三角 OPC 人工智能应用创新技能大赛",
-   "official_url": "https://community.xiaohuanxiong.com/2026-winter/competition",
+   "official_url": "https://community.xiaohuanxiong.com/2026-winter/competition?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "商汤科技",
    "type": "创意应用赛",
    "tags": [],

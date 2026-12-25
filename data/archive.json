@@ -1,3 +1,3 @@
 [
-
+{"id":"checkagent-72","name":"ICASSP 2027 RMS-AQA｜真实场景多跳空间音频问答","official_url":"https://rmsaqachallenge.github.io/","type":"数据算法赛","tags":["IEEE ICASSP","Agent","语音"],"city":"线上","region":"国际","prize":null,"start":"2026-09-01","deadline":null,"end":"2026-12-10","signup":"closed","sources":[{"name":"CheckAgent","url":"https://www.checkagent.cn/article/72"}],"mode":"线上","prize_cny":0,"prize_tiers":[],"compute":{"status":"self","label":"建议自备算力","note":"外部算法建模或大模型微调/评测类赛事一般不统一提供免费 GPU，建议提前准备本地或云端算力。"}}
 ]

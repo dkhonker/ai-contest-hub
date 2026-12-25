@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "devfolio",
- "count": 6,
+ "count": 5,
  "competitions": [
   {
    "id": "devfolio-hack-mas",
@@ -20,7 +20,7 @@
    "deadline": "2026-12-30",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 177,
+   "participants": 228,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -48,7 +48,7 @@
    "deadline": "2027-02-04",
    "end": "2027-02-05",
    "signup": "open",
-   "participants": 852,
+   "participants": 859,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -75,7 +75,7 @@
    "deadline": "2027-02-13",
    "end": "2027-02-14",
    "signup": "open",
-   "participants": 560,
+   "participants": 593,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -102,33 +102,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 142,
-   "description": "Devfolio 国际黑客松",
-   "sources": [
-    {
-     "name": "Devfolio",
-     "url": "https://devfolio.co/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devfolio-susegad-sprint-1",
-   "name": "Susegad Sprint 2027",
-   "organizer": "Devfolio 社区",
-   "official_url": "https://susegad-sprint-1.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "Devfolio",
-    "No Restrictions"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "prize": null,
-   "start": "2027-04-21",
-   "deadline": "2027-04-21",
-   "end": "2027-05-14",
-   "signup": "open",
-   "participants": null,
+   "participants": 164,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -156,7 +130,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 802,
+   "participants": 867,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "source": "competehub",
- "count": 17,
+ "count": 22,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -159,6 +159,32 @@
    ]
   },
   {
+   "id": "ch-luma480eabccc4227f9fb82dbe475cba0fb9",
+   "name": "苔藓推断黑客松（普纳版）",
+   "organizer": "AI HOUSE",
+   "official_url": "https://luma.com/Moss-Inference-Hackathon-Pune",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "语音技能",
+    "计算机视觉"
+   ],
+   "city": "普纳",
+   "prize": "¥7,500",
+   "start": "2026-12-24",
+   "deadline": null,
+   "end": "2027-01-23",
+   "signup": "open",
+   "description": "",
+   "detail": "$14",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/luma480eabccc4227f9fb82dbe475cba0fb9"
+    }
+   ]
+  },
+  {
    "id": "ch-luma5bc01b356f7279d9752fe82be8f8ba8f",
    "name": "被YC拒绝？好。赢得Hackyard House座位",
    "organizer": "HACKYARD",
@@ -179,6 +205,30 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma5bc01b356f7279d9752fe82be8f8ba8f"
+    }
+   ]
+  },
+  {
+   "id": "ch-lumaecfaff6e3b05381d96e4a6c2820a52bb",
+   "name": "黑客园速跑启动：公开成长，赢得一席之地",
+   "organizer": "HACKYARD",
+   "official_url": "https://luma.com/g2hrbx8v",
+   "type": "数据算法赛",
+   "tags": [
+    "机器学习/AI"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-21",
+   "deadline": null,
+   "end": "2026-12-31",
+   "signup": "open",
+   "description": "",
+   "detail": "$14",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaecfaff6e3b05381d96e4a6c2820a52bb"
     }
    ]
   },
@@ -338,6 +388,32 @@
    ]
   },
   {
+   "id": "ch-lumaevt-jeDVfiW1QDBLiqM",
+   "name": "零人公司黑客松 - Terac",
+   "organizer": "TERAC、SARTHAK PAL MAHAJAN",
+   "official_url": "https://luma.com/jslnmugk",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "机器人",
+    "企业"
+   ],
+   "city": "人造，加州旧金山布莱恩特街655号，邮编94107",
+   "prize": null,
+   "start": "2027-01-23",
+   "deadline": null,
+   "end": "2027-01-24",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Zero-Human Company Hackathon by Terac\n\n## 1. 比赛简介\n🚀 **比赛概述**：Zero-Human Company Hackathon by Terac 是一场由Terac主办的前沿技术黑客马拉松活动。该活动旨在鼓励创新思维，推动人工智能和前沿技术在企业中的应用。\n\n🎯 **背景**：随着人工智能技术的快速发展，越来越多的企业开始探索如何将人工智能技术融入日常运营中，以提高效率和创新能力。\n\n✅ **目的**：本次黑客马拉松旨在提供一个平台，让开发者、创新者和企业代表共同探讨人工智能在商业领域的应用，激发创新思维，推动技术进步。\n\n📚 **主要内容**：\n- **主题**：人工智能在商业领域的应用\n- **活动形式**：参赛者需在规定时间内，围绕主题开发创新项目或解决方案。\n- **参赛对象**：开发者、创新者、企业代表等。\n\n## 2. 时间安排\n📅 **日期**：2027年1月23日\n🕒 **时间**：8:30 - 20:30\n\n## 3. 奖金\n💳 **奖金信息**：暂无\n\n## 4. 要求\n🛠️ **参赛要求**：\n- 参赛者需具备一定的编程能力和人工智能知识。\n- 参赛团队需在规定时间内完成项目开发。\n- 项目需围绕人工智能在商业领域的应用展开。\n\n## 5. 重要细节\n📍 **地点**：Humanmade, 655 Bryant St, San Francisco, CA 94107, USA\n📝 **报名**：需要审核，欢迎注册参加！\n📆 **活动日历**：请关注活动官方日历获取最新信息。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/lumaevt-jeDVfiW1QDBLiqM"
+    }
+   ]
+  },
+  {
    "id": "ch-lumaevt-ycJOyyLeDCDrmgG",
    "name": "搜索黑客2.0",
    "organizer": "TELEM AI EVENTS、TALIYAH HUANG、MOHAN ZHANG、VADIM VOZMITSEL",
@@ -431,6 +507,57 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/urls32a1116f2ac967074e60a54e8ea024a6"
+    }
+   ]
+  },
+  {
+   "id": "ch-urlse0d4b087ddff11e7a8c76e66adf6c78b",
+   "name": "最高5000元！邹城这场大赛即将开始报名！",
+   "organizer": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",
+   "official_url": "https://mp.weixin.qq.com/s/saA278Euy_3hreo9nISBHg",
+   "type": "AI大模型赛",
+   "tags": [
+    "机器学习/AI",
+    "艺术/设计"
+   ],
+   "city": "山东",
+   "prize": null,
+   "start": "2026-12-10",
+   "deadline": null,
+   "end": "2027-01-10",
+   "signup": "open",
+   "description": "",
+   "detail": "$14",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/urlse0d4b087ddff11e7a8c76e66adf6c78b"
+    }
+   ]
+  },
+  {
+   "id": "ch-urlse17ecf729ad6f64a56706838d14088bf",
+   "name": "TikTok全球AI创作大赛",
+   "organizer": "TIKTOK",
+   "official_url": "https://mp.weixin.qq.com/s/OCbHsQRJ8sEZKD1MEWf2dQ",
+   "type": "AI大模型赛",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "艺术/设计"
+   ],
+   "city": "线上",
+   "prize": "¥5,500,000",
+   "start": "2026-12-07",
+   "deadline": null,
+   "end": "2027-02-28",
+   "signup": "open",
+   "description": "",
+   "detail": "$14",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/urlse17ecf729ad6f64a56706838d14088bf"
     }
    ]
   }

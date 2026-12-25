@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "source": "openmlcomp",
- "count": 53,
+ "count": 54,
  "competitions": [
   {
    "id": "openmlcomp-09ccb59196fe69c21e1c",
@@ -294,7 +294,7 @@
    ],
    "city": "线上",
    "region": "国际",
-   "end": "2026-12-30",
+   "end": "2027-12-30",
    "prize": null,
    "sources": [
     {
@@ -755,6 +755,26 @@
    "city": "线上",
    "region": "国际",
    "end": "2027-02-15",
+   "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-d9ffff5ddad222471de5",
+   "name": "PRISMA Challenge",
+   "official_url": "https://prisma24.grand-challenge.org",
+   "type": "数据算法赛",
+   "tags": [
+    "Grand Challenge",
+    "medical"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-04",
    "prize": null,
    "sources": [
     {
