@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "source": "checkagent",
  "count": 60,
  "competitions": [
@@ -610,7 +610,7 @@
    "start": "2026-12-04",
    "deadline": null,
    "end": "2027-03-02",
-   "signup": "open",
+   "signup": null,
    "sources": [
     {
      "name": "CheckAgent",
@@ -656,7 +656,7 @@
    "start": "2026-12-10",
    "deadline": null,
    "end": "2027-03-20",
-   "signup": "open",
+   "signup": null,
    "sources": [
     {
      "name": "CheckAgent",
@@ -679,7 +679,7 @@
    "start": "2027-03-06",
    "deadline": null,
    "end": null,
-   "signup": "open",
+   "signup": null,
    "sources": [
     {
      "name": "CheckAgent",

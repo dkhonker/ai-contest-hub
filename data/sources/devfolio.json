@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "devfolio",
- "count": 5,
+ "count": 4,
  "competitions": [
   {
    "id": "devfolio-hack-mas",
@@ -20,7 +20,7 @@
    "deadline": "2026-12-30",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 228,
+   "participants": 290,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -48,34 +48,7 @@
    "deadline": "2027-02-04",
    "end": "2027-02-05",
    "signup": "open",
-   "participants": 859,
-   "description": "Devfolio 国际黑客松",
-   "sources": [
-    {
-     "name": "Devfolio",
-     "url": "https://devfolio.co/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devfolio-minefesto2k27",
-   "name": "Minefesto 2K27",
-   "organizer": "Devfolio 社区",
-   "official_url": "https://minefesto2k27.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "Devfolio",
-    "Blockchain",
-    "AI"
-   ],
-   "city": "海外线下",
-   "region": "国际",
-   "prize": null,
-   "start": "2027-02-13",
-   "deadline": "2027-02-13",
-   "end": "2027-02-14",
-   "signup": "open",
-   "participants": 593,
+   "participants": 863,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -102,7 +75,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 164,
+   "participants": 174,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -130,7 +103,7 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 867,
+   "participants": 945,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {

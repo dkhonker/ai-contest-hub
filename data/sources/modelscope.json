@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "modelscope",
- "count": 9,
+ "count": 8,
  "competitions": [
   {
    "id": "modelscope-342",
@@ -68,30 +68,6 @@
    "deadline": "2026-12-27",
    "end": null,
    "description": "今年高德空间智能开发者大赛迎来全新挑战，以「探图者计划」为赛事主题，开启面向高德千舆空间智能开放平台的特别挑战赛季，邀请开发者用 AI探索真实世界，将空间智能融入更多创新应用。",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-450",
-   "name": "AIGC 赏金猎人计划 · 第二期",
-   "organizer": "新影力人工智能公共数据平台",
-   "official_url": "https://modelscope.cn/events/450",
-   "type": "AI创作赛",
-   "tags": [
-    "魔搭",
-    "aigc-generation"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": "4,000 元奖金池",
-   "start": "2026-12-04",
-   "deadline": "2026-12-25",
-   "end": null,
-   "description": "用故事展示能力，带着作品谈合作。叙事自由创作 × 叙事广告双赛道，6 个获奖名额，双赛道现金奖金共 4,000 元，并提供 AIX 会员、征片咨询、发展咨询、联名周边及首页曝光权益。60 秒至 5 分钟横屏短片，至少 1080P。",
    "sources": [
     {
      "name": "魔搭社区",

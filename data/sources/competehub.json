@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "competehub",
- "count": 22,
+ "count": 34,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -108,6 +108,72 @@
    ]
   },
   {
+   "id": "ch-devpost30455",
+   "name": "宇宙黑客2026",
+   "organizer": "COSMO HACKS",
+   "official_url": "https://cosmohacks.devpost.com/",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥12,200",
+   "start": "2026-12-19",
+   "deadline": null,
+   "end": "2027-01-18",
+   "signup": "open",
+   "description": "",
+   "detail": "暂无内容",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devpost30455"
+    }
+   ]
+  },
+  {
+   "id": "ch-devpost32197",
+   "name": "Nebius AI构建者黑客松",
+   "organizer": "NEBIUS",
+   "official_url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥360,000",
+   "start": "2026-12-18",
+   "deadline": null,
+   "end": "2027-03-11",
+   "signup": "open",
+   "description": "",
+   "detail": "暂无内容",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devpost32197"
+    }
+   ]
+  },
+  {
+   "id": "ch-devpost32319",
+   "name": "ForgeHacks 2026年12月",
+   "organizer": "FORGEHACKS",
+   "official_url": "https://forgehacks-december-2026.devpost.com/",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥237,600",
+   "start": "2026-12-20",
+   "deadline": null,
+   "end": "2026-12-27",
+   "signup": "open",
+   "description": "",
+   "detail": "暂无内容",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devpost32319"
+    }
+   ]
+  },
+  {
    "id": "ch-hackculture_hackathons_tech4bharat_gavs_hackathon",
    "name": "GAVS黑客马拉松",
    "organizer": "AN INITIATIVE OF KARNATAKA ARYA VYSYA MAHASABHA、HACKCULTURE",
@@ -155,6 +221,28 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/innocentive8357837bcac442cb9d54c82c8545694b"
+    }
+   ]
+  },
+  {
+   "id": "ch-luma07e61a771b6763b94cc5e36e8a7b20e3",
+   "name": "Nebius AI构建者黑客松",
+   "organizer": "NEBIUS DEVELOPER COMMUNITY",
+   "official_url": "https://luma.com/nebius-1gx4",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥784,800",
+   "start": "2026-12-18",
+   "deadline": null,
+   "end": "2027-03-11",
+   "signup": "open",
+   "description": "",
+   "detail": "# Nebius AI Builder Hackathon 比赛内容概括\n\n## 1. 比赛简介\nNebius AI Builder Hackathon 是由 Nebius 团队、导师和全球合作伙伴举办的线上黑客马拉松活动。该比赛旨在鼓励开发者将他们的 AI 想法变为现实，并利用 Nebius AI Cloud 和 Nebius Token Factory 等工具构建或更新 AI 项目。比赛背景是推动 AI 技术的创新和应用，目的在于激发开发者的创造力和技术潜力。\n\n### 比赛内容\n- **比赛主题**：基于 NVIDIA 加速计算，将 AI 想法变为现实。\n- **参赛对象**：个人或团队。\n- **参赛工具**：Nebius AI Cloud、Nebius Token Factory 或两者结合。\n- **合作伙伴技术**：NVIDIA、Tavily 和 Composio。\n\n## 2. 时间安排\n- **报名截止**：GMT-8 04:19\n- **提交截止日期**：2027年3月11日 12:00 GMT-8\n\n## 3. 奖金\n- **一等奖**：20,000 美元现金\n- **亚军**：15,000 美元现金\n- **季军**：10,000 美元现金\n- **最佳使用 NVIDIA**：5,000 美元现金\n- **最佳使用 Tavily**：5,000 美元 Tavily 信用\n- **最佳使用 Composio**：一年 Composio Pro 和 4,000 美元即时信用\n\n## 4. 要求\n- **参赛资格**：个人或团队。\n- **项目要求**：使用 Nebius AI Cloud、Nebius Token Factory 或两者构建或更新 AI 项目。\n- **技术要求**：探索来自 Builder Program 合作伙伴的技术，包括 NVIDIA、Tavily 和 Composio。\n\n## 5. 重要细节\n- **格式**：线上\n- **参与方式**：在 Devpost 上注册参加。\n- **社区支持**：加入 Nebius Discord 社区获取技术支持和额外信用请求。\n- **额外信用**：通过 Nebius Discord 社区请求额外信用。\n- **资源**：加入免费的 Nebius Builder Program 获得AI基础设施和合作伙伴技术。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/luma07e61a771b6763b94cc5e36e8a7b20e3"
     }
    ]
   },
@@ -457,6 +545,206 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/modelscope437"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1851454",
+   "name": "技术官僚创新挑战2027",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454",
+   "type": "黑客松",
+   "tags": [],
+   "city": "TIT & 科学（技术官僚理工学院），安南纳格，邮政编码24，皮普拉尼邮政点，哈塔伊凯达大坝对面，BHEL，博帕尔，中央邦，印度 462021，博帕尔，中央邦，印度",
+   "prize": "¥100",
+   "start": "2027-02-23",
+   "deadline": null,
+   "end": "2027-03-05",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Technocrats Innovation Challenge 2k27 比赛内容概括\n\n## 1. 比赛简介\nTechnocrats Innovation Challenge 2k27 是一场由 Technocrats Institute of Technology & Science (TIT & Science) 举办的全国级离线黑客松活动。该比赛旨在提供一个平台，让有抱负的开发者、设计师、企业家和问题解决者聚集在一起，共同解决实际问题，推动创新和技术卓越。\n\n**背景**： \nTIC 2K27 是在首季度的成功基础上举办的，旨在扩大其影响力并加强其作为创新、合作和技术卓越平台的位置。\n\n**目的**：\n- 鼓励创新思维和问题解决能力\n- 促进跨学科合作\n- 展示技术解决方案的实际应用\n\n**主要内容**：\n- 参赛者需提交一个创新的想法和演示文稿，经过初步筛选后，入围团队将参加 48 小时的校园总决赛。\n- 团队需在总决赛期间将他们的提案解决方案开发成工作原型。\n- 最终，团队将在评审团面前展示和演示他们的项目。\n\n## 2. 时间安排\n- **注册截止日期**：2027年2月21日 04:00 AM\n- **入围团队公布**：2027年2月23日 08:30 PM\n- **总决赛签到 & 启动**：2027年3月2日 09:00 PM\n- **最终陈述 & 获胜者公布**：2027年3月5日 03:00 AM\n\n## 3. 奖金\n- 奖金池总额为 INR 3,00,000+\n- 包括现金、礼品、云服务积分、证书和 PPI 机会\n\n## 4. 要求\n- **团队规模**：2 - 4 名成员\n- **参赛资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等领域的学生均可参加\n\n## 5. 重要细节\n- 所有奖品和证书将在活动结束后 30 天内发布\n- 活动地点：Technocrats Institute of Technology & Science, Bhopal, Madhya Pradesh, India\n- 活动形式：48 小时全国级离线黑客松",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1851454"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1879955",
+   "name": "2026-27 Hack4Insights：24小时数据分析黑客马拉松 | ITM数据思维俱乐部",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "印度，IN",
+   "prize": "¥2,600",
+   "start": "2027-01-21",
+   "deadline": null,
+   "end": "2027-01-23",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Hack4Insights 2026–27：24小时数据分析黑客马拉松 | ITM DataMinds Club\n\n## 1. 比赛简介\nHack4Insights 2026–27是由ITM DataMinds Club举办的24小时数据分析黑客马拉松。ITM DataMinds Club是ITM技能大学的学术俱乐部，由商业分析系领导。此次比赛旨在提供一个平台，让参赛者将原始数据转化为洞察和决策，并展示他们的解决方案。\n\n**比赛背景**：\n- 比赛由ITM技能大学的学术俱乐部ITM DataMinds Club主办。\n- 参赛者将面临真实世界的数据挑战，需要在24小时内完成数据分析。\n\n**比赛目的**：\n- 培养数据分析技能。\n- 提高团队合作能力。\n- 展示参赛者的创新思维和解决问题的能力。\n\n**主要内容**：\n- 参赛者将获得一个真实世界的数据挑战。\n- 在24小时内，团队需要将原始数据转化为洞察和决策。\n- 最终，团队需要向专家评审团展示他们的解决方案。\n\n## 2. 时间安排\n- **2027年1月21日，上午9:00（第一天，启动）**：发布挑战包，24小时倒计时开始。\n- **2027年1月22日，上午9:00（第二天，构建和提交）**：上传窗口关闭。提交您的解决方案、文档和提案演示文稿。\n- **2027年1月23日，上午9:00（第三天，决赛）**：展示对决。团队向评委展示他们的解决方案。\n\n## 3. 奖金\n- **奖品价值**：₹ 30,000\n- **奖金分配**：\n  - 冠军：₹15,000\n  - 亚军：₹10,000\n  - 季军：₹5,000\n\n## 4. 要求\n- **团队规模**：2 - 6人\n- **报名资格**：\n  - 本科生\n  - 研究生\n  - 工程学生\n  - 管理\n  - 艺术、商业、科学及其他\n  - 法律\n  - 医学\n\n## 5. 重要细节\n- **注册截止日期**：2027年1月19日，上午10:30\n- **注册费**：₹ 250\n- **联系方式**：向组织者发送查询\n- **附件**：Hack4Insights 2026-27海报.pdf",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1879955"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1880095",
+   "name": "神经宝库：黑盒机器学习挑战 | 神经枢纽'27",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "印度，IN",
+   "prize": "¥600",
+   "start": "2026-12-23",
+   "deadline": null,
+   "end": "2027-01-01",
+   "signup": "open",
+   "description": "",
+   "detail": "# 神经库：黑盒机器学习挑战 | 神经枢纽'27\n\n## 1. 比赛简介\n神经库：黑盒机器学习挑战是一个基于机器学习的预测建模竞赛，由D.Y. Patil Ramrao Adik Institute of Technology (RAIT)主办。该比赛旨在提供一个平台，让参赛者展示他们的分析思维、技术熟练度和实用的机器学习技能。参赛者将分析一个不熟悉的数据库，并开发能够生成准确预测的模型。\n\n**背景**：\n- 比赛背景是机器学习领域，特别是黑盒预测建模。\n- 目的是评估参赛者开发有效预测解决方案的能力。\n\n**主要内容**：\n- 参赛者需要使用提供的数据，揭示隐藏的模式。\n- 进行数据预处理和特征工程。\n- 构建和优化机器学习模型。\n\n## 2. 时间安排\n- **注册截止日期**：2026年12月31日，上午10:30\n\n## 3. 奖金\n- **奖金池**：₹8,000 现金\n- **冠军**：₹4,000 现金 + 证书\n- **亚军**：₹3,000 现金 + 证书\n- **季军**：证书 + 奖杯\n- **参与证书**：所有参与者都将获得参与证书\n\n## 4. 要求\n- **团队规模**：1 - 2 名成员\n- **资格要求**：本科生、研究生、工程学生、管理、艺术、商业、科学及其他领域的学生均可参加。\n\n## 5. 重要细节\n- **活动流程**：\n  - 筛选轮：提交团队简历用于筛选，说明团队资格和比赛所需的技能集。\n  - 比赛期间，参赛者将根据在整个挑战期间保持不可访问的隐藏测试数据集进行评估。\n- **提交内容**：参赛者需要提交他们的机器学习模型和预测结果。\n- **评分标准**：根据模型的准确性和效率进行评分。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1880095"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1882095",
+   "name": "UNBound 1.0：24小时黑客马拉松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "开放式"
+   ],
+   "city": "印度中央邦，博帕尔-印多尔公路，塞霍尔，科特里卡兰，VIT博帕尔大学，466114",
+   "prize": null,
+   "start": "2027-01-02",
+   "deadline": null,
+   "end": "2027-01-03",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# UNBound 1.0：24小时黑客马拉松\n\n## 1. 比赛简介\nUNBound 1.0 是由 Mozilla Firefox 俱乐部 VIT Bhopal 举办的 24 小时黑客马拉松。该活动旨在提供一个平台，让学生们展示他们的创新能力和编程技能。比赛没有特定的问题陈述，参与者可以自由选择他们想要构建的项目。\n\n**背景**：随着科技的发展，编程和黑客马拉松已成为培养学生创新思维和实践能力的重要方式。UNBound 1.0 旨在激发学生的创造力，并为他们提供一个展示才华的舞台。\n\n**目的**：\n- 鼓励学生创新和编程技能。\n- 促进跨学科合作。\n- 提供一个实践平台，让学生将理论知识应用于实际项目中。\n\n**主要内容**：\n- 24 小时不间断的黑客马拉松。\n- 参与者可以自由选择项目主题。\n- 提供丰富的奖品和奖金。\n\n## 2. 时间安排\n- **日期**：2027年1月2日\n- **时间**：下午3:00 至 1月3日下午3:00\n- **地点**：VIT Bhopal大学，博帕尔-印多尔高速公路，科特里卡拉恩，谢霍尔，马哈拉施特拉邦466114，博帕尔，马哈拉施特拉邦，印度\n\n## 3. 奖金\n- **总奖金池**：16万卢比AI积分\n- **所有注册的参与者**：1个月的ElevenLabs Creator，价值22美元。\n- **获胜者**：\n  - 3个月的ElevenLabs Pro（价值297美元）和3个月的ElevenLabs Scale（价值897美元）。\n  - SSOJet商业许可证，每年价值948美元。\n  - ElevenLabs赛道奖。\n  - GitHub和AWS礼品，如贴纸、书籍和T恤。\n\n## 4. 要求\n- **团队规模**：1 - 6人\n- **参与者资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等领域的学生均可参加。\n\n## 5. 重要细节\n- **注册截止日期**：2026年12月31日\n- **注册费**：150卢比\n- **联系方式**：向组织者发送查询\n- **更多信息**：请访问比赛官网或联系组织者获取更多信息。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1882095"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1882198",
+   "name": "Algo15 - 24小时SDG挑战（软件版）",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "工程开发"
+   ],
+   "city": "印度，IN",
+   "prize": "¥2,600",
+   "start": "2027-02-13",
+   "deadline": null,
+   "end": "2027-02-27",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# Algo15 – 24小时SDG挑战（软件版）\n\n## 1. 比赛简介\nAlgo15 – 软件版是由科伊姆巴托尔的KPR工程学院（KPRIET）计算机科学与工程学院组织的为期24小时的跨校软件黑客马拉松。该比赛旨在鼓励学生团队通过创新和协作解决现实世界问题，同时提高他们的编程和软件开发技能。\n\n**背景**：\n- 比赛由KPR工程学院（KPRIET）计算机科学与工程学院主办。\n- 比赛主题围绕联合国可持续发展目标（SDG）。\n\n**目的**：\n- 鼓励学生团队通过编程和软件开发解决现实世界问题。\n- 提高学生的编程和软件开发技能。\n- 促进团队合作和创新思维。\n\n**主要内容**：\n- 比赛分为两轮：在线初赛和线下决赛。\n- 在线初赛要求团队在24小时内开发一个软件解决方案。\n- 决赛团队将在KPRIET进行现场24小时校园构建冲刺。\n\n## 2. 时间安排\n- 注册截止日期：2027年2月12日下午7:07 IST。\n- 第一轮 – 在线初赛：2027年2月13日至14日。\n- 提交截止日期：2027年2月14日下午7:07 IST。\n- 评估 & 结果：提交截止日期后2天内完成自动AI辅助评估。\n- 第二轮 – 线下决赛：2027年2月24日至27日。\n\n## 3. 奖金\n- 总现金奖金池为30,000卢比。\n- 获胜团队将获得证书。\n\n## 4. 要求\n- 团队规模：2 - 4人。\n- 参赛者资格：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等领域的学生。\n- 技能要求：编程和软件开发技能。\n\n## 5. 重要细节\n- 比赛将使用自动AI辅助评估。\n- 团队需在规定时间内提交完整的源代码、报告和聊天记录。\n- 所有文件不得包含个人API密钥、密码或敏感数据。\n- 决赛团队将获得Wi-Fi、电源和食物或饮料。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1882198"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1884677",
+   "name": "产品管理黑客松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
+   "type": "黑客松",
+   "tags": [
+    "生产力/效率",
+    "机器学习/AI",
+    "通信"
+   ],
+   "city": "印度，IN",
+   "prize": "¥1,300",
+   "start": "2027-01-20",
+   "deadline": null,
+   "end": "2027-01-27",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "# 产品管理黑客马拉松\n\n## 1. 比赛简介\n🚀 **产品管理黑客马拉松** 是由 LNM信息科技学院（LNMIIT）在斋普尔举办的一项比赛，旨在为有抱负的产品经理、设计师、策略师和商业人士提供一个展示其产品策略和创新思维的平台。\n\n该比赛要求参赛者以产品经理的思维思考，分析现实世界的产品挑战，构建以客户为中心的产品策略，并在专家评审团面前提出可执行的路线图。比赛分为两轮：第一轮通过 Unstop 在线进行，第二轮在 LNMIIT 斋普尔线下进行。\n\n## 2. 时间安排\n📅 **报名截止日期**：2023年1月20日，上午10:30\n\n## 3. 奖金\n💳 **奖金池**：15,000卢比\n\n## 4. 要求\n🤝 **团队规模**：2-4人，允许跨学院和跨专业团队\n📚 **资格**：印度本科生和研究生，包括MBA学生\n\n## 5. 重要细节\n✅ **活动详情**：\n- 第一轮：通过 Unstop 在线进行\n- 第二轮：在 LNMIIT 斋普尔线下进行\n- 报名费：免费\n\n🌍 **比赛概述**：\n- 参赛者需要分析现实世界的产品挑战，构建以客户为中心的产品策略\n- 比赛旨在培养参赛者的产品策略和创新思维\n- 评审团由专家组成，将根据参赛者的表现进行评分\n\n👨‍💻 **联系方式**：\n- 向组织者发送查询：![user_filled](https://cdn.unstop.com/assets/icons/user_filled.svg) _向组织者发送查询_\n\n📈 **类似机会**：\n- IPL拍卖\n- Astromemia\n- Brandwagon：商业问答\n- 印度AI节2027 | AI黑客马拉松\n- SSOJet黑客马拉松印度2027：构建B2B SaaS应用\n- Wellness Vault - 国家健康科技黑客马拉松 | 15万卢比奖金池 + 18个月孵化机会",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1884677"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1884813",
+   "name": "量智AI黑客松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "金融科技"
+   ],
+   "city": "印度，IN",
+   "prize": "¥1,300",
+   "start": "2026-12-25",
+   "deadline": null,
+   "end": "2027-02-23",
+   "signup": "open",
+   "description": "",
+   "detail": "# QuantAI黑客马拉松\n\n## 1. 比赛简介\nQuantAI黑客马拉松是一个结合了人工智能、数学建模和定量金融的竞赛。该比赛由LNM信息科技学院（LNMIIT）主办，旨在通过Finlogue的QuantAI黑客马拉松，在PLINTH 2027活动中，让参与者通过数据、模型和严格的推理探索现实世界的金融挑战。\n\n**背景**：\nQuantAI黑客马拉松旨在桥接人工智能、数学建模和定量金融，汇集了机器学习、应用数学和现代金融。它为印度各高校的本科生和研究生提供了一个平台，让他们应用分析和定量思维来解决金融问题。\n\n**目的**：\n- 促进人工智能、数学建模和定量金融领域的创新。\n- 培养学生的分析和定量思维能力。\n- 解决现实世界的金融挑战。\n\n**主要内容**：\n- 参与者需组成2-4人的团队，跨学院和跨专业团队允许。\n- 比赛分为两轮：Unstop在线资格预选赛和LNMIIT校园决赛。\n- 参赛者将应用机器学习、应用数学和现代金融知识来解决金融问题。\n\n## 2. 时间安排\n- **注册截止日期**：1月20日\n- **在线预选赛**：具体日期待定\n- **决赛**：在PLINTH 2027期间，具体日期待定\n\n## 3. 奖金\n- **奖金池**：15,000卢比\n- **奖励类型**：现金\n\n## 4. 要求\n- **团队规模**：2-4人\n- **资格要求**：印度各高校的本科生和研究生\n- **专业背景**：数据科学、工程、管理、艺术、商业、科学及其他\n\n## 5. 重要细节\n- **跨学院和跨专业团队允许**\n- **参赛者需具备一定的机器学习、应用数学和金融知识**\n- **比赛语言**：英语\n- **比赛平台**：Unstop在线平台\n\n🚀 QuantAI黑客马拉松是一个极具挑战性的比赛，旨在培养和展示学生的创新能力和解决问题的能力。如果你对人工智能、数学建模和定量金融感兴趣，不妨加入这个比赛，展示你的才华！",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1884813"
+    }
+   ]
+  },
+  {
+   "id": "ch-unstop1887398",
+   "name": "VibeX 2.0 – 感应编码黑客松 | 校园谷歌开发者小组",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "DevOps"
+   ],
+   "city": "帕瓦伊工程学院，纳马卡勒，泰米尔纳德邦，印度",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": null,
+   "end": "2027-01-29",
+   "signup": "upcoming",
+   "description": "",
+   "detail": "$14",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1887398"
     }
    ]
   },

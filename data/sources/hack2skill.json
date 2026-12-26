@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-26",
  "source": "hack2skill",
- "count": 7,
+ "count": 6,
  "competitions": [
   {
    "id": "h2s-6991a6b1f55c0f157226ed0b",
@@ -144,29 +144,6 @@
    "deadline": "2027-01-31",
    "end": "2027-01-31",
    "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Individual）。",
-   "sources": [
-    {
-     "name": "Hack2Skill",
-     "url": "https://vision.hack2skill.com/hackathons-listing"
-    }
-   ]
-  },
-  {
-   "id": "h2s-6b16b5bfd8cf5756cebba777",
-   "name": "A&T Ownlython 2027",
-   "organizer": "Hack2Skill 合作企业",
-   "official_url": "https://vision.hack2skill.com/event/atownlython2027",
-   "type": "黑客松",
-   "tags": [
-    "Hack2Skill"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "prize": null,
-   "start": "2026-12-07",
-   "deadline": "2026-12-25",
-   "end": "2026-12-25",
-   "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
    "sources": [
     {
      "name": "Hack2Skill",

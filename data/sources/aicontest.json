@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "aicontest",
- "count": 174,
+ "count": 172,
  "competitions": [
   {
    "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
@@ -335,25 +335,6 @@
    ]
   },
   {
-   "id": "aicontest-arab-ai-developers-excellence-award-2027",
-   "name": "Arab AI Developers Competition and Excellence Award 2027",
-   "official_url": "https://uoitc.edu.iq/2026/launch-of-registration-for-the-5th-arab-ai-developers-competition-and-excellence-award-2027/?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "UoITC",
-   "type": "创意应用赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "交一个做好的 AI 应用，六个方向选一个，高校专家评奖。中国大陆参赛资格：不可以，限阿拉伯国家国籍。提交截止（北京时间）：2026-12-26 04:59。",
-   "prize": "IQD 10,000,000",
-   "end": "2026-12-26",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/arab-ai-developers-excellence-award-2027/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-ascend-operator-challenge-s10",
    "name": "昇腾算子挑战赛 S10 赛季",
    "official_url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e?utm_source=aicontest.info&utm_medium=referral",
@@ -445,25 +426,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/baton-ignite-2027/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-bharat-ai-launchpad-2027",
-   "name": "Bharat AI Launchpad 2027",
-   "official_url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "KJSCE",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "印度学生用 AI 解决本土问题做出原型，决赛向投资人路演。中国大陆参赛资格：不可以，限印度在校生，决赛在孟买。提交截止（北京时间）：2026-12-26 02:29。",
-   "prize": "₹350,000",
-   "end": "2026-12-26",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/bharat-ai-launchpad-2027/"
     }
    ]
   },
@@ -2448,6 +2410,25 @@
    ]
   },
   {
+   "id": "aicontest-opengame-fest-1",
+   "name": "OpenGame Fest #1",
+   "official_url": "https://opengame.io/fest/1?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "OpenGame",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "两周内按开赛时公布的主题做一款网页游戏。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-19 01:00。",
+   "prize": "$11,500",
+   "end": "2027-01-19",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/opengame-fest-1/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-pcbway-9th-project-design-contest",
    "name": "PCBWay 第九届硬件项目设计大赛",
    "official_url": "https://www.pcbway.com/activity/9th-project-design-contest.html?utm_source=aicontest.info&utm_medium=referral",
@@ -2538,7 +2519,7 @@
    ],
    "mode": "待确认",
    "description": "用 AI 代理和 PICO CLI 开发 PICO 空间应用，分 Android 和 Unity 两赛道。中国大陆参赛资格：不可以，只有欧美等地居民能领奖。提交截止（北京时间）：2027-02-02 04:00。",
-   "prize": "$51,000",
+   "prize": "$66,000",
    "end": "2027-02-02",
    "signup": "open",
    "sources": [
@@ -3100,7 +3081,7 @@
    "id": "aicontest-tianchi-532537",
    "name": "国际工程智能大赛：工程图纸矢量重建（PNG2SVG）",
    "official_url": "https://tianchi.aliyun.com/competition/entrance/532537/introduction?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "华建集团",
+   "organizer": "同济大学工程智能研究院",
    "type": "数据算法赛",
    "tags": [
     "天池"
@@ -3121,7 +3102,7 @@
    "id": "aicontest-tianchi-532538",
    "name": "国际工程智能大赛：CAD 图纸 BIM 重建（CAD2BIM）",
    "official_url": "https://tianchi.aliyun.com/competition/entrance/532538/introduction?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "华建集团",
+   "organizer": "同济大学工程智能研究院",
    "type": "数据算法赛",
    "tags": [
     "天池"
@@ -3135,25 +3116,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/tianchi-532538/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-trae-university-2026",
-   "name": "TRAE AI 全国大学生创造力大赛",
-   "official_url": "https://forum.trae.cn/t/topic/604504?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "字节跳动",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "用 TRAE 从零做一个能体验的作品，一个人参赛。中国大陆参赛资格：可以，限国内高校在校生。提交截止（北京时间）：2026-12-25 23:59。",
-   "prize": "¥139,000",
-   "end": "2026-12-25",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/trae-university-2026/"
     }
    ]
   },
