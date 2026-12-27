@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "devfolio",
- "count": 4,
+ "count": 6,
  "competitions": [
   {
    "id": "devfolio-hack-mas",
@@ -20,7 +20,7 @@
    "deadline": "2026-12-30",
    "end": "2026-12-31",
    "signup": "open",
-   "participants": 290,
+   "participants": 366,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -48,7 +48,34 @@
    "deadline": "2027-02-04",
    "end": "2027-02-05",
    "signup": "open",
-   "participants": 863,
+   "participants": 870,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-minefesto2k27",
+   "name": "Minefesto 2K27",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://minefesto2k27.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "Blockchain",
+    "AI"
+   ],
+   "city": "海外线下",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-02-13",
+   "deadline": "2027-02-13",
+   "end": "2027-02-14",
+   "signup": "open",
+   "participants": 633,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -75,7 +102,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 174,
+   "participants": 189,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -103,7 +130,33 @@
    "deadline": "2027-01-15",
    "end": "2027-01-16",
    "signup": "open",
-   "participants": 945,
+   "participants": 1030,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devfolio-uec-buildfest",
+   "name": "UEC BuildFest Hackathon 2027",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://uec-buildfest.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "No Restrictions"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2026-12-24",
+   "deadline": "2026-12-24",
+   "end": "2027-01-03",
+   "signup": "open",
+   "participants": 1,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {

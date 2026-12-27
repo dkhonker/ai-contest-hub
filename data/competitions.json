@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26",
-  "total": 464,
+  "updated": "2026-12-27",
+  "total": 468,
   "sources": [
     {
       "key": "aicontest",
       "name": "全球AI大赛",
-      "count": 172,
-      "updated": "2026-12-26"
+      "count": 174,
+      "updated": "2026-12-27"
     },
     {
       "key": "devpost",
       "name": "Devpost",
-      "count": 67,
-      "updated": "2026-12-26"
+      "count": 65,
+      "updated": "2026-12-27"
     },
     {
       "key": "checkagent",
@@ -47,8 +47,8 @@
     {
       "key": "aibetas",
       "name": "AIBetas",
-      "count": 18,
-      "updated": "2026-12-26"
+      "count": 19,
+      "updated": "2026-12-27"
     },
     {
       "key": "aicomp",
@@ -75,34 +75,34 @@
       "updated": "2026-12-26"
     },
     {
+      "key": "hack2skill",
+      "name": "Hack2Skill",
+      "count": 7,
+      "updated": "2026-12-27"
+    },
+    {
       "key": "tianchi",
       "name": "阿里云天池",
       "count": 7,
-      "updated": "2026-12-26"
-    },
-    {
-      "key": "hack2skill",
-      "name": "Hack2Skill",
-      "count": 6,
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     {
       "key": "devfolio",
       "name": "Devfolio",
-      "count": 4,
-      "updated": "2026-12-26"
+      "count": 6,
+      "updated": "2026-12-27"
     },
     {
       "key": "hackerearth",
       "name": "HackerEarth",
       "count": 4,
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     {
       "key": "aistudio",
       "name": "百度 AI Studio",
       "count": 2,
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     {
       "key": "tencent",
@@ -1228,6 +1228,71 @@
       }
     },
     {
+      "id": "aibetas-721",
+      "name": "LibTV × AI Action 阿里云AI影像创作大赛",
+      "organizer": "阿里云、HappyWan、LibTV",
+      "official_url": "https://resonate.feishu.cn/share/base/form/shrcn3xIBBiIFyFfpP0PVLaM36f",
+      "type": "AI创作赛",
+      "tags": [
+        "AI视频",
+        "AIGC",
+        "AIBetas"
+      ],
+      "city": "线上",
+      "region": "国内",
+      "prize": "现金奖励总额120万元；中长片65万元、短片35万元、赛题4K之选20万元，另有实物与积分奖励",
+      "start": null,
+      "deadline": "2027-01-14",
+      "end": null,
+      "description": "阿里云、HappyWan、LibTV联合主办，面向全球创作者征集AIGC影像作品，设中长片、短片两大赛道及五大赛题，现金奖励120万元。作品征集于2027年1月14日截止。",
+      "detail": "大赛简介\nAI Action阿里云AI影像创作大赛设中长片、短片两大赛道及五大赛题，现金奖励总额120万元。大赛鼓励创作者以HappyWan为主要视频创作模型，结合其他AI工具与传统影视制作方式，探索AI与叙事、影像及声音的融合。作品征集截至2027年1月14日，获奖作品有机会获得柏林电影节展映机会。\n### 组织机构\n联合主办：阿里云、HappyWan、LibTV。\n### 参赛对象\n面向全球创作者征集AIGC影像作品。\n### 主题与赛道\n### 两大赛道\n中长片与短片分别评审、各自设奖：\n赛道 作品时长 HappyWan参与创作占比\n中长片 15分钟以上，含片头及片尾字幕 不低于AIGC创作总时长的55%\n短片 3分钟至15分钟，含片头及片尾字幕 不低于AIGC创作总时长的75%\n### 五大赛题\n每件作品限选一个赛题；赛道由时长决定，赛题由创作者选择：\n- 剧情短片 · AI预演工坊\n- 科学幻想 · 2027\n- 人文叙事 · 档案之外\n- 公益微电影 · 特殊艺术\n- 广告宣传片 · 灵感有形\n### 作品要求\n- 创作时间：2026年12月8日00:00之后创作的作品方可参赛。\n- 创作方式：以HappyWan为主要视频创作模型，参与创作占比须达到对应赛道要求；可结合其他AI工具及传统影视制作方式混合完成。\n- 文件规格：支持MOV、MP4格式，分辨率不低于1080P。\n- 字幕与标识：非中文对白作品须提供简体中文字幕及英文字幕，中文对白作品须提供英文字幕；须含合规AI内容标识。\n- 创作阐述：提交作品时须附完整创作阐述，说明AI工具名称及版本、生成全流程、核心prompt与关键参数配置等。\n### 时间安排\n阶段 时间与安排\n作品创作起算 2026年12月8日00:00之后\n作品征集 2026年12月20日—2027年1月14日，通过LibTV报名\n作品评审 2027年1月15日—1月21日\n获奖公示 2027年1月21日\n颁奖与展映 2027年2月15日，柏林电影节阿里云论坛专区颁奖\n### 报名与投稿\n投稿入口： LibTV征稿通道 。\n- 完成创作并发布至社媒平台。\n- 在LibTV APP或 网页端 上传视频与封面，选择活动及单元命题。\n- 回填平台链接，公开对应画布，提交投稿。\n- 填写报名问卷。\n社媒发布须带 #LibTV、#LibTV创作者成长计划、#阿里云AI影像创作大赛 三个话题，且不得带除LibTV外其他AI创作工具相关tag。\n### 奖项与参赛权益\n现金奖励总额120万元：中长片赛道65万元、短片赛道35万元、赛题4K之选20万元。\n赛道或奖项 名额 每支作品奖励\n中长片金奖 1支 350,000元\n中长片银奖 1支 200,000元\n中长片铜奖 1支 100,000元\n短片金奖 1支 200,000元\n短片银奖 1支 100,000元\n短片铜奖 1支 50,000元\n短片优秀奖 10支 Mac mini 1台\n赛题4K之选 每个赛题1支 40,000元\n赛题之选 每个赛题1支 iPhone Duo 1台\n中长片、短片赛道的金、银、铜奖，各含1位主创柏林电影节门票＋往返机票。\nLibTV专区另有百万积分算力扶持、完片社媒奖励加码40万积分，以及获奖作者积分与全域资源加码。\n### 参赛须知与版权\n- 作品须为原创、无版权纠纷。\n- 一部作品请勿重复提交，以投稿时间最早的平台计入；作品须在大赛规定期限内保持公开可访问，提前删除或关闭访问视为自动弃权。\n### 官方资料\n- 官方活动页\n- 完整活动文档",
+      "sources": [
+        {
+          "name": "AIBetas",
+          "url": "https://www.aibetas.com/aigc_events/libtv-ai-action-aliyun-2027"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 1200000,
+      "prize_tiers": [
+        {
+          "rank": "金奖",
+          "amount": "350,000元",
+          "slots": "1支"
+        },
+        {
+          "rank": "银奖",
+          "amount": "200,000元",
+          "slots": "1支"
+        },
+        {
+          "rank": "铜奖",
+          "amount": "100,000元",
+          "slots": "1支"
+        },
+        {
+          "rank": "金奖",
+          "amount": "200,000元",
+          "slots": "1支"
+        },
+        {
+          "rank": "银奖",
+          "amount": "100,000元",
+          "slots": "1支"
+        },
+        {
+          "rank": "铜奖",
+          "amount": "50,000元",
+          "slots": "1支"
+        }
+      ],
+      "compute": {
+        "status": "low",
+        "label": "云端工具/低算力",
+        "note": "AIGC 视频/绘画创作赛多使用官方或在线生成平台（部分赠送创作积分），通常无需自备本地高端 GPU。"
+      }
+    },
+    {
       "id": "aicomp-3688",
       "name": "2026AIC·基于大模型的多模态视觉理解与推理",
       "organizer": "全球校园人工智能算法精英大赛组委会",
@@ -1687,7 +1752,7 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 446,
+      "participants": 449,
       "description": "使用飞桨深度学习框架，在官方给定的数据集上，训练一个神经网络模型，使其能够具备三类野生动物的目标检测能力。",
       "sources": [
         {
@@ -1721,7 +1786,7 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 223,
+      "participants": 225,
       "description": "本评测重要关注任务型对话系统中的对话共指消解，即预测对话中所有提及同一槽值的指代。",
       "sources": [
         {
@@ -3535,7 +3600,7 @@
       "deadline": "2026-12-30",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 290,
+      "participants": 366,
       "description": "Devfolio 国际黑客松",
       "sources": [
         {
@@ -3571,7 +3636,42 @@
       "deadline": "2027-02-04",
       "end": "2027-02-05",
       "signup": "open",
-      "participants": 863,
+      "participants": 870,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线下",
+      "prize_cny": 0,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
+      "id": "devfolio-minefesto2k27",
+      "name": "Minefesto 2K27",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://minefesto2k27.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "Blockchain",
+        "AI"
+      ],
+      "city": "海外线下",
+      "region": "国际",
+      "prize": null,
+      "start": "2027-02-13",
+      "deadline": "2027-02-13",
+      "end": "2027-02-14",
+      "signup": "open",
+      "participants": 633,
       "description": "Devfolio 国际黑客松",
       "sources": [
         {
@@ -3606,7 +3706,7 @@
       "deadline": "2026-12-15",
       "end": "2027-01-09",
       "signup": "open",
-      "participants": 174,
+      "participants": 189,
       "description": "Devfolio 国际黑客松",
       "sources": [
         {
@@ -3644,7 +3744,7 @@
       "deadline": "2027-01-15",
       "end": "2027-01-16",
       "signup": "open",
-      "participants": 945,
+      "participants": 1030,
       "description": "Devfolio 国际黑客松",
       "sources": [
         {
@@ -3669,6 +3769,40 @@
       ]
     },
     {
+      "id": "devfolio-uec-buildfest",
+      "name": "UEC BuildFest Hackathon 2027",
+      "organizer": "Devfolio 社区",
+      "official_url": "https://uec-buildfest.devfolio.co/",
+      "type": "黑客松",
+      "tags": [
+        "Devfolio",
+        "No Restrictions"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-24",
+      "deadline": "2026-12-24",
+      "end": "2027-01-03",
+      "signup": "open",
+      "participants": 1,
+      "description": "Devfolio 国际黑客松",
+      "sources": [
+        {
+          "name": "Devfolio",
+          "url": "https://devfolio.co/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
       "id": "devpost-29135",
       "name": "Brewing Codes 4.0",
       "organizer": "HARD MODE",
@@ -3687,7 +3821,7 @@
       "deadline": "2028-03-27",
       "end": "2028-03-27",
       "signup": "upcoming",
-      "participants": 132,
+      "participants": 134,
       "description": "Devpost 黑客松，主题：Low/No Code、Machine Learning/AI、Web",
       "sources": [
         {
@@ -3723,7 +3857,7 @@
       "deadline": "2027-01-23",
       "end": "2027-01-23",
       "signup": "upcoming",
-      "participants": 198,
+      "participants": 206,
       "description": "Devpost 黑客松，主题：Education、Fintech、Machine Learning/AI",
       "sources": [
         {
@@ -3807,7 +3941,7 @@
       "deadline": "2027-02-11",
       "end": "2027-02-11",
       "signup": "upcoming",
-      "participants": 1066,
+      "participants": 1119,
       "description": "Devpost 黑客松，主题：Enterprise、IoT、Machine Learning/AI",
       "sources": [
         {
@@ -3922,7 +4056,7 @@
       "deadline": "2027-01-15",
       "end": "2027-01-15",
       "signup": "open",
-      "participants": 1333,
+      "participants": 1349,
       "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Web",
       "sources": [
         {
@@ -3958,7 +4092,7 @@
       "deadline": "2027-01-14",
       "end": "2027-01-14",
       "signup": "open",
-      "participants": 581,
+      "participants": 585,
       "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Robotic Process Automation",
       "sources": [
         {
@@ -3992,7 +4126,7 @@
       "deadline": "2027-03-31",
       "end": "2027-03-31",
       "signup": "upcoming",
-      "participants": 388,
+      "participants": 415,
       "description": "Devpost 黑客松，主题：Machine Learning/AI",
       "sources": [
         {
@@ -4063,7 +4197,7 @@
       "deadline": "2027-01-10",
       "end": "2027-01-10",
       "signup": "upcoming",
-      "participants": 425,
+      "participants": 439,
       "description": "Devpost 黑客松，主题：Gaming、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -4135,7 +4269,7 @@
       "deadline": "2027-01-12",
       "end": "2027-01-12",
       "signup": "open",
-      "participants": 5909,
+      "participants": 6098,
       "description": "Devpost 黑客松，主题：Databases、Gaming、Machine Learning/AI",
       "sources": [
         {
@@ -4216,7 +4350,7 @@
       "deadline": "2027-02-12",
       "end": "2027-02-12",
       "signup": "open",
-      "participants": 113,
+      "participants": 115,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Productivity",
       "sources": [
         {
@@ -4252,7 +4386,7 @@
       "deadline": "2027-02-06",
       "end": "2027-02-06",
       "signup": "upcoming",
-      "participants": 46,
+      "participants": 48,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Web、Enterprise",
       "sources": [
         {
@@ -4288,7 +4422,7 @@
       "deadline": "2027-06-17",
       "end": "2027-06-17",
       "signup": "upcoming",
-      "participants": 97,
+      "participants": 102,
       "description": "Devpost 黑客松，主题：DevOps、Enterprise、Machine Learning/AI",
       "sources": [
         {
@@ -4313,42 +4447,6 @@
       ]
     },
     {
-      "id": "devpost-31787",
-      "name": "GenHacks",
-      "organizer": "Shail & Sharaf",
-      "official_url": "https://genhacks-open.devpost.com/",
-      "type": "黑客松",
-      "tags": [
-        "Devpost",
-        "AI/ML",
-        "Beginner Friendly",
-        "IoT"
-      ],
-      "city": "线上",
-      "region": "国际",
-      "prize": "$CAD 1,050",
-      "start": "2026-11-01",
-      "deadline": "2026-12-26",
-      "end": "2026-12-26",
-      "signup": "open",
-      "participants": 2159,
-      "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
-      "sources": [
-        {
-          "name": "Devpost",
-          "url": "https://devpost.com/hackathons"
-        }
-      ],
-      "mode": "线上",
-      "prize_cny": 7560,
-      "prize_tiers": [],
-      "compute": {
-        "status": "low",
-        "label": "轻量 / API 即可",
-        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
-    },
-    {
       "id": "devpost-31827",
       "name": "AI for Human Impact",
       "organizer": "AI for Human Impact",
@@ -4367,7 +4465,7 @@
       "deadline": "2027-02-13",
       "end": "2027-02-13",
       "signup": "upcoming",
-      "participants": 182,
+      "participants": 190,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -4456,7 +4554,7 @@
       "deadline": "2027-01-11",
       "end": "2027-01-11",
       "signup": "upcoming",
-      "participants": 86,
+      "participants": 89,
       "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -4492,7 +4590,7 @@
       "deadline": "2027-02-01",
       "end": "2027-02-01",
       "signup": "open",
-      "participants": 2096,
+      "participants": 2152,
       "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Web",
       "sources": [
         {
@@ -4538,7 +4636,7 @@
       "deadline": "2027-01-25",
       "end": "2027-01-25",
       "signup": "open",
-      "participants": 8288,
+      "participants": 8622,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Communication、Voice skills",
       "sources": [
         {
@@ -4581,7 +4679,7 @@
       "deadline": "2027-02-15",
       "end": "2027-02-15",
       "signup": "open",
-      "participants": 643,
+      "participants": 664,
       "description": "Devpost 黑客松，主题：Databases、Web、Beginner Friendly",
       "sources": [
         {
@@ -4617,7 +4715,7 @@
       "deadline": "2027-01-31",
       "end": "2027-01-31",
       "signup": "open",
-      "participants": 169,
+      "participants": 174,
       "description": "Devpost 黑客松，主题：DevOps、Machine Learning/AI、Web",
       "sources": [
         {
@@ -4689,7 +4787,7 @@
       "deadline": "2027-01-11",
       "end": "2027-01-11",
       "signup": "open",
-      "participants": 9285,
+      "participants": 9608,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Web、Social Good",
       "sources": [
         {
@@ -4895,7 +4993,7 @@
       "deadline": "2027-09-10",
       "end": "2027-09-10",
       "signup": "upcoming",
-      "participants": 51,
+      "participants": 55,
       "description": "Devpost 黑客松，主题：IoT、Low/No Code、Machine Learning/AI",
       "sources": [
         {
@@ -4938,7 +5036,7 @@
       "deadline": "2027-04-11",
       "end": "2027-04-11",
       "signup": "upcoming",
-      "participants": 41,
+      "participants": 43,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Databases、Machine Learning/AI",
       "sources": [
         {
@@ -5010,7 +5108,7 @@
       "deadline": "2027-04-30",
       "end": "2027-04-30",
       "signup": "upcoming",
-      "participants": 10,
+      "participants": 12,
       "description": "Devpost 黑客松，主题：Cybersecurity、Machine Learning/AI、Web",
       "sources": [
         {
@@ -5046,7 +5144,7 @@
       "deadline": "2027-03-11",
       "end": "2027-03-11",
       "signup": "open",
-      "participants": 2364,
+      "participants": 2573,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Robotic Process Automation",
       "sources": [
         {
@@ -5089,7 +5187,7 @@
       "deadline": "2027-02-01",
       "end": "2027-02-01",
       "signup": "upcoming",
-      "participants": 401,
+      "participants": 427,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
       "sources": [
         {
@@ -5125,7 +5223,7 @@
       "deadline": "2026-12-29",
       "end": "2026-12-29",
       "signup": "open",
-      "participants": 758,
+      "participants": 834,
       "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Open Ended",
       "sources": [
         {
@@ -5161,7 +5259,7 @@
       "deadline": "2027-01-21",
       "end": "2027-01-21",
       "signup": "open",
-      "participants": 843,
+      "participants": 862,
       "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Machine Learning/AI",
       "sources": [
         {
@@ -5197,7 +5295,7 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 1459,
+      "participants": 1504,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Web",
       "sources": [
         {
@@ -5233,7 +5331,7 @@
       "deadline": "2027-02-12",
       "end": "2027-02-12",
       "signup": "upcoming",
-      "participants": 128,
+      "participants": 140,
       "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Open Ended",
       "sources": [
         {
@@ -5269,7 +5367,7 @@
       "deadline": "2026-12-27",
       "end": "2026-12-27",
       "signup": "open",
-      "participants": 144,
+      "participants": 152,
       "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
       "sources": [
         {
@@ -5305,7 +5403,7 @@
       "deadline": "2026-12-28",
       "end": "2026-12-28",
       "signup": "open",
-      "participants": 233,
+      "participants": 248,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -5341,7 +5439,7 @@
       "deadline": "2026-12-27",
       "end": "2026-12-27",
       "signup": "open",
-      "participants": 288,
+      "participants": 315,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
       "sources": [
         {
@@ -5377,7 +5475,7 @@
       "deadline": "2026-12-27",
       "end": "2026-12-27",
       "signup": "open",
-      "participants": 321,
+      "participants": 348,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -5485,7 +5583,7 @@
       "deadline": "2027-01-14",
       "end": "2027-01-14",
       "signup": "open",
-      "participants": 139,
+      "participants": 167,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
       "sources": [
         {
@@ -5521,7 +5619,7 @@
       "deadline": "2027-02-28",
       "end": "2027-02-28",
       "signup": "upcoming",
-      "participants": 21,
+      "participants": 22,
       "description": "Devpost 黑客松，主题：Blockchain、Fintech、Machine Learning/AI",
       "sources": [
         {
@@ -5557,7 +5655,7 @@
       "deadline": "2027-01-17",
       "end": "2027-01-17",
       "signup": "upcoming",
-      "participants": 165,
+      "participants": 184,
       "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Beginner Friendly",
       "sources": [
         {
@@ -5593,7 +5691,7 @@
       "deadline": "2026-12-27",
       "end": "2026-12-27",
       "signup": "open",
-      "participants": 2417,
+      "participants": 2525,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -5669,10 +5767,10 @@
       "region": "国际",
       "prize": null,
       "start": "2026-12-05",
-      "deadline": "2026-12-26",
-      "end": "2026-12-26",
+      "deadline": "2026-12-30",
+      "end": "2026-12-30",
       "signup": "open",
-      "participants": 229,
+      "participants": 238,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Health、Machine Learning/AI",
       "sources": [
         {
@@ -5708,7 +5806,7 @@
       "deadline": "2027-01-10",
       "end": "2027-01-10",
       "signup": "open",
-      "participants": 154,
+      "participants": 164,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
       "sources": [
         {
@@ -5742,7 +5840,7 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 92,
+      "participants": 95,
       "description": "Devpost 黑客松，主题：Machine Learning/AI",
       "sources": [
         {
@@ -5788,7 +5886,7 @@
       "deadline": "2027-01-22",
       "end": "2027-01-22",
       "signup": "upcoming",
-      "participants": 61,
+      "participants": 64,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Web、Machine Learning/AI",
       "sources": [
         {
@@ -5824,7 +5922,7 @@
       "deadline": "2027-02-01",
       "end": "2027-02-01",
       "signup": "upcoming",
-      "participants": 63,
+      "participants": 69,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -5878,42 +5976,6 @@
       }
     },
     {
-      "id": "devpost-32369",
-      "name": "Computational Science Challenge",
-      "organizer": "GlobalInnovationLeague",
-      "official_url": "https://computational-science.devpost.com/",
-      "type": "黑客松",
-      "tags": [
-        "Devpost",
-        "AI/ML",
-        "Beginner Friendly",
-        "Education"
-      ],
-      "city": "线上",
-      "region": "国际",
-      "prize": null,
-      "start": "2026-12-10",
-      "deadline": "2026-12-26",
-      "end": "2026-12-26",
-      "signup": "open",
-      "participants": 151,
-      "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Machine Learning/AI",
-      "sources": [
-        {
-          "name": "Devpost",
-          "url": "https://devpost.com/hackathons"
-        }
-      ],
-      "mode": "线上",
-      "prize_cny": 0,
-      "prize_tiers": [],
-      "compute": {
-        "status": "low",
-        "label": "轻量 / API 即可",
-        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
-    },
-    {
       "id": "devpost-32377",
       "name": "Moss Inference Hackathon（班加罗尔站）",
       "organizer": "Moss",
@@ -5932,7 +5994,7 @@
       "deadline": "2027-01-19",
       "end": "2027-01-19",
       "signup": "upcoming",
-      "participants": 103,
+      "participants": 109,
       "description": "Devpost 黑客松，主题：Databases、Machine Learning/AI、Robotic Process Automation",
       "sources": [
         {
@@ -5978,7 +6040,7 @@
       "deadline": "2026-12-27",
       "end": "2026-12-27",
       "signup": "open",
-      "participants": 165,
+      "participants": 190,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
       "sources": [
         {
@@ -6014,7 +6076,7 @@
       "deadline": "2027-01-04",
       "end": "2027-01-04",
       "signup": "upcoming",
-      "participants": 7,
+      "participants": 9,
       "description": "Devpost 黑客松，主题：Low/No Code、Machine Learning/AI、Serverless",
       "sources": [
         {
@@ -6050,7 +6112,7 @@
       "deadline": "2027-01-25",
       "end": "2027-01-25",
       "signup": "open",
-      "participants": 465,
+      "participants": 527,
       "description": "Devpost 黑客松，主题：AR/VR、Machine Learning/AI、Design",
       "sources": [
         {
@@ -6084,7 +6146,7 @@
       "deadline": "2027-03-15",
       "end": "2027-03-15",
       "signup": "upcoming",
-      "participants": 5,
+      "participants": 8,
       "description": "Devpost 黑客松，主题：Machine Learning/AI",
       "sources": [
         {
@@ -6156,7 +6218,7 @@
       "deadline": "2027-01-19",
       "end": "2027-01-19",
       "signup": "upcoming",
-      "participants": 32,
+      "participants": 50,
       "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
       "sources": [
         {
@@ -6406,6 +6468,37 @@
       }
     },
     {
+      "id": "h2s-6b16b5bfd8cf5756cebba777",
+      "name": "A&T Ownlython 2027",
+      "organizer": "Hack2Skill 合作企业",
+      "official_url": "https://vision.hack2skill.com/event/atownlython2027",
+      "type": "黑客松",
+      "tags": [
+        "Hack2Skill"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-07",
+      "deadline": "2027-02-22",
+      "end": "2027-02-22",
+      "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
+      "sources": [
+        {
+          "name": "Hack2Skill",
+          "url": "https://vision.hack2skill.com/hackathons-listing"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
       "id": "he-contextcon-remember-everything",
       "name": "ContextCon: Remember Everything",
       "organizer": "YugabyteDB",
@@ -6421,7 +6514,7 @@
       "start": "2026-11-07",
       "deadline": "2027-01-17",
       "end": "2027-01-17",
-      "participants": 3662,
+      "participants": 3766,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
       "sources": [
         {
@@ -6464,7 +6557,7 @@
       "start": "2026-12-16",
       "deadline": "2027-02-14",
       "end": "2027-02-14",
-      "participants": 701,
+      "participants": 743,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-4 人）。",
       "sources": [
         {
@@ -6507,7 +6600,7 @@
       "start": "2026-12-23",
       "deadline": "2026-12-31",
       "end": "2026-12-31",
-      "participants": 2678,
+      "participants": 2731,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
       "sources": [
         {
@@ -6540,7 +6633,7 @@
       "start": "2026-12-23",
       "deadline": "2026-12-31",
       "end": "2026-12-31",
-      "participants": 1951,
+      "participants": 2008,
       "description": "HackerEarth 企业/开发者在线黑客松（团队规模 1-1 人）。",
       "sources": [
         {
@@ -8269,7 +8362,7 @@
       "deadline": "2027-05-06",
       "end": "2027-05-06",
       "signup": "open",
-      "participants": 17218,
+      "participants": 17239,
       "description": "蚂蚁金服拥有上亿会员并且业务场景中每天都涉及大量的资金流入和流出，面对如此庞大的用户群，资金管理压力会非常大。在既保证资金流动性风险最小，又满足日常业务运转的情况下，精准地预测资金的流入流出情况变得尤为重要。",
       "sources": [
         {
@@ -8304,7 +8397,7 @@
       "deadline": "2027-05-24",
       "end": "2027-05-25",
       "signup": "open",
-      "participants": 768,
+      "participants": 769,
       "description": "框架语义解析（Frame Semantic Parsing，FSP）是一项基于框架语义学的细粒度语义分析任务，其目标是从句子中提取框架语义结构，实现对句子中事件或情境的深层理解。框架语义解析对阅读理解、文本摘要、关系抽取等下游任务具有重要意义。",
       "sources": [
         {
@@ -8346,7 +8439,7 @@
       "deadline": "2026-12-31",
       "end": "2026-12-31",
       "signup": "open",
-      "participants": 3888,
+      "participants": 3906,
       "description": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取\n题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取\n或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
       "sources": [
         {
@@ -8404,7 +8497,7 @@
       "deadline": "2027-09-30",
       "end": "2027-09-30",
       "signup": "open",
-      "participants": 703,
+      "participants": 704,
       "description": "第十二届中国健康信息处理大会（CHIP 2026）评测-赛后评测",
       "sources": [
         {
@@ -8446,7 +8539,7 @@
       "deadline": "2027-05-31",
       "end": "2027-05-31",
       "signup": "open",
-      "participants": 616,
+      "participants": 632,
       "description": "OpenLET 具身智能挑战赛面向高校实验室、企业研发团队与个人开发者，赛事按赛季组织，围绕真实工业任务开放数据、工具与评测支持。参赛队伍可在赛季内持续提交、改进方案，参与月度揭榜与季度评选。首阶段安排冬季仿真赛、春季仿真与真机赛，优秀队伍可争取全球总决赛参赛资格。",
       "sources": [
         {
@@ -8504,7 +8597,7 @@
       "deadline": "2027-02-15",
       "end": "2027-03-11",
       "signup": "open",
-      "participants": 796,
+      "participants": 824,
       "description": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）。面向工程档案整理与改造设计中的图纸复用需求，参赛团队研发工程图纸矢量重建智能体：以工程图纸PNG图像及配套说明为输入，完成图像解析、图元重建、工程语义标注、文字识别与结果校验，输出可编辑、可检索的SVG矢量图纸，任务涵盖建筑施工图与结构施工图。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
       "sources": [
         {
@@ -8569,7 +8662,7 @@
       "deadline": "2027-02-15",
       "end": "2027-03-11",
       "signup": "open",
-      "participants": 532,
+      "participants": 556,
       "description": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、门、窗与幕墙、楼梯、栏杆八类构件。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
       "sources": [
         {
@@ -8768,16 +8861,12 @@
       "prize": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
       "start": "2026-12-11",
       "deadline": "2027-01-10",
-      "end": "2027-01-10",
+      "end": null,
       "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、26 道真实课题。\n你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。\n选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。",
       "sources": [
         {
           "name": "魔搭社区",
           "url": "https://modelscope.cn/active"
-        },
-        {
-          "name": "全球AI大赛",
-          "url": "https://aicontest.nietzsci.com/contest/modelscope-ai-open-2027/"
         }
       ],
       "mode": "线上",
@@ -8787,13 +8876,7 @@
         "status": "provided",
         "label": "官方提供算力",
         "note": "魔搭社区提供免费 Notebook GPU 算力额度，具体以对应赛题说明为准。"
-      },
-      "aliases": [
-        "魔搭 AI 公开赛 2027"
-      ],
-      "merged_ids": [
-        "aicontest-modelscope-ai-open-2027"
-      ]
+      }
     },
     {
       "id": "modelscope-463",
@@ -10229,7 +10312,7 @@
         "aicontest-kaggle-182291"
       ],
       "organizer": "SiClink",
-      "description": "从小鼠视觉皮层脉冲信号重建 64×64 灰度汉字图像。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-20 18:00。"
+      "description": "从小鼠视觉皮层脉冲信号重建它看到的 64×64 汉字和字形图像。。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-20 18:00。"
     },
     {
       "id": "checkagent-272",
@@ -10642,7 +10725,7 @@
       ],
       "city": "线上",
       "region": "国际",
-      "prize": null,
+      "prize": "$10,000",
       "start": "2026-11-02",
       "deadline": null,
       "end": "2027-03-01",
@@ -10651,17 +10734,29 @@
         {
           "name": "CheckAgent",
           "url": "https://www.checkagent.cn/article/60"
+        },
+        {
+          "name": "全球AI大赛",
+          "url": "https://aicontest.nietzsci.com/contest/icassp-2027-ctg-agent-challenge/"
         }
       ],
       "platform_id": "codabench:18457",
       "mode": "线上",
-      "prize_cny": 0,
+      "prize_cny": 72000,
       "prize_tiers": [],
       "compute": {
         "status": "self",
         "label": "建议自备算力",
         "note": "外部算法建模或大模型微调/评测类赛事一般不统一提供免费 GPU，建议提前准备本地或云端算力。"
-      }
+      },
+      "aliases": [
+        "ICASSP 2027 CTG Agent Challenge"
+      ],
+      "merged_ids": [
+        "aicontest-icassp-2027-ctg-agent-challenge"
+      ],
+      "organizer": "暨南大学",
+      "description": "从胎心监护原始信号做到风险评估和诊断报告的 AI 智能体。中国大陆参赛资格：可以。提交截止（北京时间）：2027-02-16 07:59。"
     },
     {
       "id": "checkagent-61",
@@ -11108,6 +11203,33 @@
       }
     },
     {
+      "id": "aicontest-ai-memory-mini-hackathon-shanghai-2027",
+      "name": "AI Memory Mini Hackathon 上海站",
+      "official_url": "https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral",
+      "organizer": "MemTensor",
+      "type": "黑客松",
+      "tags": [],
+      "mode": "待确认",
+      "description": "把 MemOS 记忆接进项目，让新 Agent 一句话接着干。中国大陆参赛资格：可以，要到上海线下参赛。提交截止（北京时间）：2027-01-09 17:00。",
+      "prize": "¥3,000",
+      "end": "2027-01-09",
+      "signup": "open",
+      "sources": [
+        {
+          "name": "全球AI大赛",
+          "url": "https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-shanghai-2027/"
+        }
+      ],
+      "region": "国际",
+      "prize_cny": 3000,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
       "id": "aicontest-ai-or-behind-2026-2027",
       "name": "AI or Behind 2026-2027",
       "official_url": "https://aiorbehind.vn/the-le?utm_source=aicontest.info&utm_medium=referral",
@@ -11173,6 +11295,33 @@
       ]
     },
     {
+      "id": "aicontest-ai4s-science-agent-post-training-challenge-2026",
+      "name": "AI4S 科学智能体后训练挑战赛",
+      "official_url": "https://science.tencent.com/dayanAI4S/activity/4ifvqt/?utm_source=aicontest.info&utm_medium=referral",
+      "organizer": "情感机器（北京）科技有限公司",
+      "type": "AI Agent赛",
+      "tags": [],
+      "mode": "待确认",
+      "description": "后训练 Qwen3.5-4B，驱动科学智能体在五个赛道打榜。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-16 00:00。",
+      "prize": "¥30,000",
+      "end": "2027-01-16",
+      "signup": "open",
+      "sources": [
+        {
+          "name": "全球AI大赛",
+          "url": "https://aicontest.nietzsci.com/contest/ai4s-science-agent-post-training-challenge-2026/"
+        }
+      ],
+      "region": "国内",
+      "prize_cny": 30000,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
       "id": "aicontest-algonauts-project-2027-challenge",
       "name": "Algonauts Project 2027 Challenge",
       "official_url": "https://algonautsproject.com/2027/?utm_source=aicontest.info&utm_medium=referral",
@@ -11207,9 +11356,9 @@
       "type": "AI Agent赛",
       "tags": [],
       "mode": "待确认",
-      "description": "做一个会自己找漏洞的 AI Agent，放进靶场自动比赛。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-31 23:59。",
+      "description": "做一个会自己找漏洞的 AI Agent，放进靶场自动比赛。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-14 23:59。",
       "prize": "¥1,000,000",
-      "end": "2027-01-31",
+      "end": "2027-01-14",
       "signup": "open",
       "sources": [
         {
@@ -11427,6 +11576,33 @@
       }
     },
     {
+      "id": "aicontest-bluehost-ai-builder-tour-chicago-2027",
+      "name": "Bluehost AI Builder Tour 芝加哥站",
+      "official_url": "https://luma.com/96xf5db4?utm_source=aicontest.info&utm_medium=referral",
+      "organizer": "Bluehost",
+      "type": "AI综合赛",
+      "tags": [],
+      "mode": "待确认",
+      "description": "芝加哥本地小企业交一个 AI 作品，活动当天现场评奖。中国大陆参赛资格：不可以，限芝加哥本地小企业。提交截止（北京时间）：2027-01-05 06:00。",
+      "prize": "$20,000",
+      "end": "2027-01-05",
+      "signup": "open",
+      "sources": [
+        {
+          "name": "全球AI大赛",
+          "url": "https://aicontest.nietzsci.com/contest/bluehost-ai-builder-tour-chicago-2027/"
+        }
+      ],
+      "region": "国际",
+      "prize_cny": 144000,
+      "prize_tiers": [],
+      "compute": {
+        "status": "unknown",
+        "label": "以官方赛制为准",
+        "note": "公开摘要暂未披露算力供给细则，请点击官方页面确认是否提供算力或 API 额度。"
+      }
+    },
+    {
       "id": "aicontest-br41n-io-designers-hackathon-2027",
       "name": "BR41N.IO Designers’ Hackathon 2027",
       "official_url": "https://www.gtec.at/hackathon/2027-spring-school/?utm_source=aicontest.info&utm_medium=referral",
@@ -11478,33 +11654,6 @@
         "status": "low",
         "label": "轻量 / API 即可",
         "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
-    },
-    {
-      "id": "aicontest-byob-iim-ranchi-business-ai-case-2027",
-      "name": "BYOB 1.0 全国商业 AI 案例赛（IIM Ranchi）",
-      "official_url": "https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450?utm_source=aicontest.info&utm_medium=referral",
-      "organizer": "IIM Ranchi",
-      "type": "AI综合赛",
-      "tags": [],
-      "mode": "待确认",
-      "description": "挑一个真实商业问题，用 AI 做出能打开用的原型，限印度高校学生。中国大陆参赛资格：不可以，限印度高校学生，决赛到兰契。提交截止（北京时间）：2027-01-25 02:29。",
-      "prize": "₹200,000",
-      "end": "2027-01-25",
-      "signup": "open",
-      "sources": [
-        {
-          "name": "全球AI大赛",
-          "url": "https://aicontest.nietzsci.com/contest/byob-iim-ranchi-business-ai-case-2027/"
-        }
-      ],
-      "region": "国际",
-      "prize_cny": 0,
-      "prize_tiers": [],
-      "compute": {
-        "status": "unknown",
-        "label": "以官方赛制为准",
-        "note": "公开摘要暂未披露算力供给细则，请点击官方页面确认是否提供算力或 API 额度。"
       }
     },
     {
@@ -11866,7 +12015,7 @@
       "type": "数据算法赛",
       "tags": [],
       "mode": "待确认",
-      "description": "用摄像头画面和毫米波信号，预测无线链路会不会被挡住。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-15 19:59。",
+      "description": "用摄像头画面和毫米波信号，预测无线链路会不会被挡住。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-15 19:59。",
       "prize": "$5,000",
       "end": "2027-01-15",
       "signup": "open",
@@ -12660,7 +12809,7 @@
       "type": "黑客松",
       "tags": [],
       "mode": "待确认",
-      "description": "周末在帝国理工组队，把一个 AI 创业点子做成项目方案。中国大陆参赛资格：不可以，限受邀高校学生，要到伦敦现场。提交截止（北京时间）：2027-02-08 07:59。",
+      "description": "周末在帝国理工组队，把一个 AI 创业点子做成项目方案。中国大陆参赛资格：不可以，面向剑桥学生，要到伦敦现场。提交截止（北京时间）：2027-02-08 07:59。",
       "prize": "£5,000",
       "end": "2027-02-08",
       "signup": "open",
@@ -12677,33 +12826,6 @@
         "status": "low",
         "label": "轻量 / API 即可",
         "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
-    },
-    {
-      "id": "aicontest-india-ai-open-2026",
-      "name": "India AI Open 2026",
-      "official_url": "https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502?utm_source=aicontest.info&utm_medium=referral",
-      "organizer": "AccioJob",
-      "type": "AI综合赛",
-      "tags": [],
-      "mode": "线上",
-      "description": "个人赛，先线上笔试加 AI 面试，再独立做一个 AI 项目。中国大陆参赛资格：没确认，限学生和 5 年内工程师。提交截止（北京时间）：2026-12-27 02:29。",
-      "prize": "₹120,000",
-      "end": "2026-12-27",
-      "signup": "open",
-      "sources": [
-        {
-          "name": "全球AI大赛",
-          "url": "https://aicontest.nietzsci.com/contest/india-ai-open-2026/"
-        }
-      ],
-      "region": "国际",
-      "prize_cny": 0,
-      "prize_tiers": [],
-      "compute": {
-        "status": "unknown",
-        "label": "以官方赛制为准",
-        "note": "公开摘要暂未披露算力供给细则，请点击官方页面确认是否提供算力或 API 额度。"
       }
     },
     {
@@ -13037,36 +13159,6 @@
       }
     },
     {
-      "id": "aicontest-meditwin-extending-the-modalities-of-the-mesogeos-model",
-      "name": "MeDiTwin: Extending the modalities of the MESOGEOS model",
-      "official_url": "https://www.kaggle.com/competitions/mesogeos-plus-one",
-      "organizer": "MeDiTwin",
-      "type": "数据算法赛",
-      "tags": [
-        "Kaggle"
-      ],
-      "mode": "线上",
-      "description": "给固定的 MESOGEOS 野火预测模型只加一个新变量。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-24 05:59。",
-      "prize": "€1,900",
-      "end": "2027-01-24",
-      "signup": "open",
-      "sources": [
-        {
-          "name": "全球AI大赛",
-          "url": "https://aicontest.nietzsci.com/contest/meditwin-extending-the-modalities-of-the-mesogeos-model/"
-        }
-      ],
-      "platform_id": "kaggle:mesogeos-plus-one",
-      "region": "国际",
-      "prize_cny": 14820,
-      "prize_tiers": [],
-      "compute": {
-        "status": "provided",
-        "label": "官方提供算力",
-        "note": "Kaggle 平台提供免费云端 Notebook（每周含 T4×2 / P100 GPU 与 TPU 额度）；冲榜大规模训练可按需补充自备算力。"
-      }
-    },
-    {
       "id": "aicontest-metabolic-liver-disease-ml-competition-part-1",
       "name": "Metabolic Liver Disease ML Competition Part 1",
       "official_url": "https://hub.crunchdao.com/competitions/broad-liver-1?utm_source=aicontest.info&utm_medium=referral",
@@ -13141,7 +13233,7 @@
       "type": "数据算法赛",
       "tags": [],
       "mode": "待确认",
-      "description": "预测商业设施开业后三个月，周边每天会来多少人。中国大陆参赛资格：不可以，限在日本的个人和团队。提交截止（北京时间）：2027-01-12 22:55。",
+      "description": "预测商业设施开业后三个月，周边每天会来多少人。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-12 22:55。",
       "prize": "JP¥90,000",
       "end": "2027-01-12",
       "signup": "open",
@@ -13502,7 +13594,7 @@
       "id": "aicontest-openatom-a3621254e3edc1797e6600f43fe3d07d",
       "name": "Agentic OS 开源贡献赛",
       "official_url": "https://competition.openatom.tech/competitionInfo/a3621254e3edc1797e6600f43fe3d07d?utm_source=aicontest.info&utm_medium=referral",
-      "organizer": "阿里云",
+      "organizer": "开放原子开源基金会",
       "type": "AI综合赛",
       "tags": [],
       "mode": "待确认",
@@ -13533,7 +13625,7 @@
       "type": "创意应用赛",
       "tags": [],
       "mode": "待确认",
-      "description": "用开放盐城 OPC 社区平台的模型做一个 AI 应用原型。中国大陆参赛资格：可以，决赛要到盐城路演。提交截止（北京时间）：2027-01-10 10:00。",
+      "description": "用开放盐城 OPC 社区平台的模型做一个 AI 应用原型。中国大陆参赛资格：可以，决赛要到盐城路演。提交截止（北京时间）：2027-01-10 18:00。",
       "prize": "¥500,000",
       "end": "2027-01-10",
       "signup": "open",
@@ -13907,6 +13999,33 @@
       }
     },
     {
+      "id": "aicontest-seeed-ai-creation-contest-2027",
+      "name": "Seeed AI 造物大赛",
+      "official_url": "https://codecraft.seeed.cc/hub/zh/contest/ai-creation-contest?utm_source=aicontest.info&utm_medium=referral",
+      "organizer": "Seeed Studio",
+      "type": "AI综合赛",
+      "tags": [],
+      "mode": "待确认",
+      "description": "用 AI 编程工具在 Seeed 硬件上做能运行的开源项目。中国大陆参赛资格：可以，限常住内地和港澳台。提交截止（北京时间）：2027-01-25 23:59。",
+      "prize": "¥10,000",
+      "end": "2027-01-25",
+      "signup": "open",
+      "sources": [
+        {
+          "name": "全球AI大赛",
+          "url": "https://aicontest.nietzsci.com/contest/seeed-ai-creation-contest-2027/"
+        }
+      ],
+      "region": "国际",
+      "prize_cny": 10000,
+      "prize_tiers": [],
+      "compute": {
+        "status": "unknown",
+        "label": "以官方赛制为准",
+        "note": "公开摘要暂未披露算力供给细则，请点击官方页面确认是否提供算力或 API 额度。"
+      }
+    },
+    {
       "id": "aicontest-sentry-agent-tracing-challenge",
       "name": "Sentry Agent Tracing Challenge",
       "official_url": "https://dev.to/challenges/sentry-2026-12-02?utm_source=aicontest.info&utm_medium=referral",
@@ -14269,7 +14388,7 @@
       "tags": [],
       "mode": "待确认",
       "description": "从头训练 COCO 检测模型，在速度精度上超过 YOLO27。中国大陆参赛资格：可以。提交截止（北京时间）：2027-04-28 07:59。",
-      "prize": "$100,000 现金加平台额度",
+      "prize": "$30,000（现金加平台额度）",
       "end": "2027-04-28",
       "signup": "open",
       "sources": [
@@ -14279,7 +14398,7 @@
         }
       ],
       "region": "国际",
-      "prize_cny": 720000,
+      "prize_cny": 216000,
       "prize_tiers": [],
       "compute": {
         "status": "self",
@@ -14312,6 +14431,33 @@
         "status": "self",
         "label": "建议自备算力",
         "note": "外部算法建模或大模型微调/评测类赛事一般不统一提供免费 GPU，建议提前准备本地或云端算力。"
+      }
+    },
+    {
+      "id": "aicontest-viam-robot-hackathon-sim-to-real-west-2027",
+      "name": "Robot Hackathon: Sim to Real（West Coast）",
+      "official_url": "https://luma.com/yak07534?utm_source=aicontest.info&utm_medium=referral",
+      "organizer": "Viam",
+      "type": "黑客松",
+      "tags": [],
+      "mode": "线下",
+      "description": "两天线下黑客松，用 Viam 和真机械臂做物理 AI 应用。中国大陆参赛资格：不可以，要到旧金山线下参赛。提交截止（北京时间）：2027-01-16 07:30。",
+      "prize": "SO-101 机械臂套件",
+      "end": "2027-01-16",
+      "signup": "open",
+      "sources": [
+        {
+          "name": "全球AI大赛",
+          "url": "https://aicontest.nietzsci.com/contest/viam-robot-hackathon-sim-to-real-west-2027/"
+        }
+      ],
+      "region": "国际",
+      "prize_cny": 0,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
       }
     },
     {
@@ -15262,6 +15408,78 @@
       }
     },
     {
+      "id": "devpost-31787",
+      "name": "GenHacks",
+      "organizer": "Shail & Sharaf",
+      "official_url": "https://genhacks-open.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "IoT"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": "$CAD 1,050",
+      "start": "2026-11-01",
+      "deadline": "2026-12-26",
+      "end": "2026-12-26",
+      "signup": "open",
+      "participants": 2159,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 7560,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
+      "id": "devpost-32369",
+      "name": "Computational Science Challenge",
+      "organizer": "GlobalInnovationLeague",
+      "official_url": "https://computational-science.devpost.com/",
+      "type": "黑客松",
+      "tags": [
+        "Devpost",
+        "AI/ML",
+        "Beginner Friendly",
+        "Education"
+      ],
+      "city": "线上",
+      "region": "国际",
+      "prize": null,
+      "start": "2026-12-10",
+      "deadline": "2026-12-26",
+      "end": "2026-12-26",
+      "signup": "open",
+      "participants": 151,
+      "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Machine Learning/AI",
+      "sources": [
+        {
+          "name": "Devpost",
+          "url": "https://devpost.com/hackathons"
+        }
+      ],
+      "mode": "线上",
+      "prize_cny": 0,
+      "prize_tiers": [],
+      "compute": {
+        "status": "low",
+        "label": "轻量 / API 即可",
+        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
+      }
+    },
+    {
       "id": "aibetas-671",
       "name": "TRAE AI全国大学生创造力大赛",
       "organizer": "TRAE",
@@ -15377,41 +15595,6 @@
       }
     },
     {
-      "id": "devfolio-minefesto2k27",
-      "name": "Minefesto 2K27",
-      "organizer": "Devfolio 社区",
-      "official_url": "https://minefesto2k27.devfolio.co/",
-      "type": "黑客松",
-      "tags": [
-        "Devfolio",
-        "Blockchain",
-        "AI"
-      ],
-      "city": "海外线下",
-      "region": "国际",
-      "prize": null,
-      "start": "2027-02-13",
-      "deadline": "2027-02-13",
-      "end": "2027-02-14",
-      "signup": "open",
-      "participants": 593,
-      "description": "Devfolio 国际黑客松",
-      "sources": [
-        {
-          "name": "Devfolio",
-          "url": "https://devfolio.co/hackathons"
-        }
-      ],
-      "mode": "线下",
-      "prize_cny": 0,
-      "prize_tiers": [],
-      "compute": {
-        "status": "low",
-        "label": "轻量 / API 即可",
-        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
-    },
-    {
       "id": "devpost-31972",
       "name": "SLAY HACKS",
       "organizer": "cite & slayy",
@@ -15508,37 +15691,6 @@
         {
           "name": "Devpost",
           "url": "https://devpost.com/hackathons"
-        }
-      ],
-      "mode": "线上",
-      "prize_cny": 0,
-      "prize_tiers": [],
-      "compute": {
-        "status": "low",
-        "label": "轻量 / API 即可",
-        "note": "应用开发与 Agent 黑客松以调用大模型 API 与快速原型构建为主，普通笔记本即可参赛，无需重型训练算力。"
-      }
-    },
-    {
-      "id": "h2s-6b16b5bfd8cf5756cebba777",
-      "name": "A&T Ownlython 2027",
-      "organizer": "Hack2Skill 合作企业",
-      "official_url": "https://vision.hack2skill.com/event/atownlython2027",
-      "type": "黑客松",
-      "tags": [
-        "Hack2Skill"
-      ],
-      "city": "线上",
-      "region": "国际",
-      "prize": null,
-      "start": "2026-12-07",
-      "deadline": "2026-12-25",
-      "end": "2026-12-25",
-      "description": "Hack2Skill 企业/开发者黑客松（形式：线上，参赛方式：Team）。",
-      "sources": [
-        {
-          "name": "Hack2Skill",
-          "url": "https://vision.hack2skill.com/hackathons-listing"
         }
       ],
       "mode": "线上",

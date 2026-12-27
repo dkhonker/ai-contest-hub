@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "aicontest",
- "count": 172,
+ "count": 174,
  "competitions": [
   {
    "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
@@ -186,7 +186,7 @@
     "Devpost"
    ],
    "mode": "待确认",
-   "description": "高中生组队用 AI 解决健康、教育、无障碍或可持续领域的真实问题。中国大陆参赛资格：可以，限 13~19 岁高中生，需组队 2~4 人。提交截止（北京时间）：2027-02-13 16:00。",
+   "description": "高中生组队用 AI 解决健康、教育、无障碍或可持续领域的真实问题。中国大陆参赛资格：可以，限高中生，2~4 人一队。提交截止（北京时间）：2027-02-13 16:00。",
    "prize": "$10,200",
    "end": "2027-02-13",
    "signup": "open",
@@ -213,6 +213,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/ai-hardware-creative-challenge/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-ai-memory-mini-hackathon-shanghai-2027",
+   "name": "AI Memory Mini Hackathon 上海站",
+   "official_url": "https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "MemTensor",
+   "type": "黑客松",
+   "tags": [],
+   "mode": "待确认",
+   "description": "把 MemOS 记忆接进项目，让新 Agent 一句话接着干。中国大陆参赛资格：可以，要到上海线下参赛。提交截止（北京时间）：2027-01-09 17:00。",
+   "prize": "¥3,000",
+   "end": "2027-01-09",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-shanghai-2027/"
     }
    ]
   },
@@ -257,6 +276,25 @@
    ]
   },
   {
+   "id": "aicontest-ai4s-science-agent-post-training-challenge-2026",
+   "name": "AI4S 科学智能体后训练挑战赛",
+   "official_url": "https://science.tencent.com/dayanAI4S/activity/4ifvqt/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "情感机器（北京）科技有限公司",
+   "type": "AI Agent赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "后训练 Qwen3.5-4B，驱动科学智能体在五个赛道打榜。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-16 00:00。",
+   "prize": "¥30,000",
+   "end": "2027-01-16",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/ai4s-science-agent-post-training-challenge-2026/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-algonauts-project-2027-challenge",
    "name": "Algonauts Project 2027 Challenge",
    "official_url": "https://algonautsproject.com/2027/?utm_source=aicontest.info&utm_medium=referral",
@@ -283,9 +321,9 @@
    "type": "AI Agent赛",
    "tags": [],
    "mode": "待确认",
-   "description": "做一个会自己找漏洞的 AI Agent，放进靶场自动比赛。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-31 23:59。",
+   "description": "做一个会自己找漏洞的 AI Agent，放进靶场自动比赛。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-14 23:59。",
    "prize": "¥1,000,000",
-   "end": "2027-01-31",
+   "end": "2027-01-14",
    "signup": "open",
    "sources": [
     {
@@ -430,6 +468,25 @@
    ]
   },
   {
+   "id": "aicontest-bluehost-ai-builder-tour-chicago-2027",
+   "name": "Bluehost AI Builder Tour 芝加哥站",
+   "official_url": "https://luma.com/96xf5db4?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "Bluehost",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "芝加哥本地小企业交一个 AI 作品，活动当天现场评奖。中国大陆参赛资格：不可以，限芝加哥本地小企业。提交截止（北京时间）：2027-01-05 06:00。",
+   "prize": "$20,000",
+   "end": "2027-01-05",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/bluehost-ai-builder-tour-chicago-2027/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-br41n-io-designers-hackathon-2027",
    "name": "BR41N.IO Designers’ Hackathon 2027",
    "official_url": "https://www.gtec.at/hackathon/2027-spring-school/?utm_source=aicontest.info&utm_medium=referral",
@@ -504,25 +561,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/build-on-sglang-2027/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-byob-iim-ranchi-business-ai-case-2027",
-   "name": "BYOB 1.0 全国商业 AI 案例赛（IIM Ranchi）",
-   "official_url": "https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "IIM Ranchi",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "挑一个真实商业问题，用 AI 做出能打开用的原型，限印度高校学生。中国大陆参赛资格：不可以，限印度高校学生，决赛到兰契。提交截止（北京时间）：2027-01-25 02:29。",
-   "prize": "₹200,000",
-   "end": "2027-01-25",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/byob-iim-ranchi-business-ai-case-2027/"
     }
    ]
   },
@@ -821,7 +859,7 @@
    "type": "数据算法赛",
    "tags": [],
    "mode": "待确认",
-   "description": "用摄像头画面和毫米波信号，预测无线链路会不会被挡住。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-15 19:59。",
+   "description": "用摄像头画面和毫米波信号，预测无线链路会不会被挡住。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-15 19:59。",
    "prize": "$5,000",
    "end": "2027-01-15",
    "signup": "open",
@@ -1554,6 +1592,27 @@
    ]
   },
   {
+   "id": "aicontest-icassp-2027-ctg-agent-challenge",
+   "name": "ICASSP 2027 CTG Agent Challenge",
+   "official_url": "https://www.codabench.org/competitions/18457/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "暨南大学",
+   "type": "AI Agent赛",
+   "tags": [
+    "Codabench"
+   ],
+   "mode": "线上",
+   "description": "从胎心监护原始信号做到风险评估和诊断报告的 AI 智能体。中国大陆参赛资格：可以。提交截止（北京时间）：2027-02-16 07:59。",
+   "prize": "$10,000",
+   "end": "2027-02-16",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/icassp-2027-ctg-agent-challenge/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-imagine-cup-2027",
    "name": "Imagine Cup 2027",
    "official_url": "https://imaginecup.microsoft.com/en-us?utm_source=aicontest.info&utm_medium=referral",
@@ -1580,7 +1639,7 @@
    "type": "黑客松",
    "tags": [],
    "mode": "待确认",
-   "description": "周末在帝国理工组队，把一个 AI 创业点子做成项目方案。中国大陆参赛资格：不可以，限受邀高校学生，要到伦敦现场。提交截止（北京时间）：2027-02-08 07:59。",
+   "description": "周末在帝国理工组队，把一个 AI 创业点子做成项目方案。中国大陆参赛资格：不可以，面向剑桥学生，要到伦敦现场。提交截止（北京时间）：2027-02-08 07:59。",
    "prize": "£5,000",
    "end": "2027-02-08",
    "signup": "open",
@@ -1588,25 +1647,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/imperial-ai-ventures-hackathon/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-india-ai-open-2026",
-   "name": "India AI Open 2026",
-   "official_url": "https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "AccioJob",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "线上",
-   "description": "个人赛，先线上笔试加 AI 面试，再独立做一个 AI 项目。中国大陆参赛资格：没确认，限学生和 5 年内工程师。提交截止（北京时间）：2026-12-27 02:29。",
-   "prize": "₹120,000",
-   "end": "2026-12-27",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/india-ai-open-2026/"
     }
    ]
   },
@@ -1637,9 +1677,9 @@
    "type": "黑客松",
    "tags": [],
    "mode": "混合",
-   "description": "印度本科生做 AI 等方向原型，三轮选 10 队线下决赛。中国大陆参赛资格：不可以，限印度本科生，决赛到德里线下。提交截止（北京时间）：2027-01-21 02:29。",
+   "description": "印度本科生做 AI 等方向原型，三轮选 10 队线下决赛。中国大陆参赛资格：不可以，限印度本科生，决赛到德里线下。提交截止（北京时间）：2027-01-31 02:29。",
    "prize": "₹65,000",
-   "end": "2027-01-21",
+   "end": "2027-01-31",
    "signup": "open",
    "sources": [
     {
@@ -1715,7 +1755,7 @@
     "Kaggle"
    ],
    "mode": "线上",
-   "description": "从小鼠视觉皮层脉冲信号重建 64×64 灰度汉字图像。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-20 18:00。",
+   "description": "从小鼠视觉皮层脉冲信号重建它看到的 64×64 汉字和字形图像。。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-20 18:00。",
    "prize": "$10,000",
    "end": "2027-01-20",
    "signup": "open",
@@ -1883,27 +1923,6 @@
    ]
   },
   {
-   "id": "aicontest-meditwin-extending-the-modalities-of-the-mesogeos-model",
-   "name": "MeDiTwin: Extending the modalities of the MESOGEOS model",
-   "official_url": "https://www.kaggle.com/competitions/mesogeos-plus-one?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "MeDiTwin",
-   "type": "数据算法赛",
-   "tags": [
-    "Kaggle"
-   ],
-   "mode": "线上",
-   "description": "给固定的 MESOGEOS 野火预测模型只加一个新变量。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-24 05:59。",
-   "prize": "€1,900",
-   "end": "2027-01-24",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/meditwin-extending-the-modalities-of-the-mesogeos-model/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-metabolic-liver-disease-ml-competition-part-1",
    "name": "Metabolic Liver Disease ML Competition Part 1",
    "official_url": "https://hub.crunchdao.com/competitions/broad-liver-1?utm_source=aicontest.info&utm_medium=referral",
@@ -1949,7 +1968,7 @@
    "type": "数据算法赛",
    "tags": [],
    "mode": "待确认",
-   "description": "预测商业设施开业后三个月，周边每天会来多少人。中国大陆参赛资格：不可以，限在日本的个人和团队。提交截止（北京时间）：2027-01-12 22:55。",
+   "description": "预测商业设施开业后三个月，周边每天会来多少人。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-12 22:55。",
    "prize": "JP¥90,000",
    "end": "2027-01-12",
    "signup": "open",
@@ -2014,25 +2033,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/modelscope-466/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-modelscope-ai-open-2027",
-   "name": "魔搭 AI 公开赛 2027",
-   "official_url": "https://www.modelscope.cn/events/455?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "魔搭社区",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "从 19 个开源课题里选一个，三个月做出能复现的作品。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-10 18:00。",
-   "prize": "现金，金额待公布",
-   "end": "2027-01-10",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/modelscope-ai-open-2027/"
     }
    ]
   },
@@ -2375,7 +2375,7 @@
    "id": "aicontest-openatom-a3621254e3edc1797e6600f43fe3d07d",
    "name": "Agentic OS 开源贡献赛",
    "official_url": "https://competition.openatom.tech/competitionInfo/a3621254e3edc1797e6600f43fe3d07d?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "阿里云",
+   "organizer": "开放原子开源基金会",
    "type": "AI综合赛",
    "tags": [],
    "mode": "待确认",
@@ -2398,7 +2398,7 @@
    "type": "创意应用赛",
    "tags": [],
    "mode": "待确认",
-   "description": "用开放盐城 OPC 社区平台的模型做一个 AI 应用原型。中国大陆参赛资格：可以，决赛要到盐城路演。提交截止（北京时间）：2027-01-10 10:00。",
+   "description": "用开放盐城 OPC 社区平台的模型做一个 AI 应用原型。中国大陆参赛资格：可以，决赛要到盐城路演。提交截止（北京时间）：2027-01-10 18:00。",
    "prize": "¥500,000",
    "end": "2027-01-10",
    "signup": "open",
@@ -2762,6 +2762,25 @@
    ]
   },
   {
+   "id": "aicontest-seeed-ai-creation-contest-2027",
+   "name": "Seeed AI 造物大赛",
+   "official_url": "https://codecraft.seeed.cc/hub/zh/contest/ai-creation-contest?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "Seeed Studio",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "用 AI 编程工具在 Seeed 硬件上做能运行的开源项目。中国大陆参赛资格：可以，限常住内地和港澳台。提交截止（北京时间）：2027-01-25 23:59。",
+   "prize": "¥10,000",
+   "end": "2027-01-25",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/seeed-ai-creation-contest-2027/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-sentry-agent-tracing-challenge",
    "name": "Sentry Agent Tracing Challenge",
    "official_url": "https://dev.to/challenges/sentry-2026-12-02?utm_source=aicontest.info&utm_medium=referral",
@@ -3066,9 +3085,9 @@
     "天池"
    ],
    "mode": "待确认",
-   "description": "让机器人完成零件取放、双臂搬箱、小件上料三项工业操作任务。中国大陆参赛资格：可以。提交截止（北京时间）：2027-03-31 23:59。",
+   "description": "用 VLA 模型驱动人形机器人，完成两种机型共 6 项工业操作任务，冬季只比仿真，春季加真机。。中国大陆参赛资格：可以。提交截止（北京时间）：2027-05-31 23:59。",
    "prize": "¥500,000",
-   "end": "2027-03-31",
+   "end": "2027-05-31",
    "signup": "open",
    "sources": [
     {
@@ -3187,7 +3206,7 @@
    "tags": [],
    "mode": "待确认",
    "description": "从头训练 COCO 检测模型，在速度精度上超过 YOLO27。中国大陆参赛资格：可以。提交截止（北京时间）：2027-04-28 07:59。",
-   "prize": "$100,000 现金加平台额度",
+   "prize": "$30,000（现金加平台额度）",
    "end": "2027-04-28",
    "signup": "open",
    "sources": [
@@ -3213,6 +3232,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/vesuvius-challenge-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-viam-robot-hackathon-sim-to-real-west-2027",
+   "name": "Robot Hackathon: Sim to Real（West Coast）",
+   "official_url": "https://luma.com/yak07534?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "Viam",
+   "type": "黑客松",
+   "tags": [],
+   "mode": "线下",
+   "description": "两天线下黑客松，用 Viam 和真机械臂做物理 AI 应用。中国大陆参赛资格：不可以，要到旧金山线下参赛。提交截止（北京时间）：2027-01-16 07:30。",
+   "prize": "SO-101 机械臂套件",
+   "end": "2027-01-16",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/viam-robot-hackathon-sim-to-real-west-2027/"
     }
    ]
   },
