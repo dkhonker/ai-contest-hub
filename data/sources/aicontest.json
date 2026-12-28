@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "aicontest",
- "count": 174,
+ "count": 173,
  "competitions": [
   {
    "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
@@ -1976,25 +1976,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/mlit-geospatial-data-challenge-3/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-modelscope-443",
-   "name": "2026 高德空间智能开发者大赛",
-   "official_url": "https://www.modelscope.cn/events/443?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "高德",
-   "type": "创意应用赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "用高德千舆或高德开放平台能力做一个空间智能 AI 应用。中国大陆参赛资格：可以。提交截止（北京时间）：2026-12-27 23:59。",
-   "prize": "¥20,000",
-   "end": "2026-12-27",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/modelscope-443/"
     }
    ]
   },

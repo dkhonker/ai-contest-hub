@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "source": "competehub",
- "count": 34,
+ "count": 31,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -152,54 +152,6 @@
    ]
   },
   {
-   "id": "ch-devpost32319",
-   "name": "ForgeHacks 2026年12月",
-   "organizer": "FORGEHACKS",
-   "official_url": "https://forgehacks-december-2026.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥237,600",
-   "start": "2026-12-20",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "",
-   "detail": "暂无内容",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost32319"
-    }
-   ]
-  },
-  {
-   "id": "ch-hackculture_hackathons_tech4bharat_gavs_hackathon",
-   "name": "GAVS黑客马拉松",
-   "organizer": "AN INITIATIVE OF KARNATAKA ARYA VYSYA MAHASABHA、HACKCULTURE",
-   "official_url": "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "社会公益",
-    "区块链"
-   ],
-   "city": "班加罗尔宫殿，2026年12月27日",
-   "prize": "¥130,100",
-   "start": "2026-10-12",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "",
-   "detail": "# GAVS Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Tech4Bharat GAVS Hackathon** 是一个由卡纳塔克邦阿约维萨马哈萨巴哈倡议举办的技术黑客马拉松，旨在为印度农村社区、企业家和小企业面临的现实挑战构建解决方案。该活动是2026年全球加速器愿景峰会（GAVS）的一部分，汇集了学生团队，利用代理人工智能和适用人工智能系统开发实用、可扩展的解决方案。\n\n**背景**： \n- 活动由卡纳塔克邦阿约维萨马哈萨巴哈倡议，旨在解决印度农村社区和小企业面临的挑战。\n- 全球加速器愿景峰会（GAVS）旨在促进创业、领导力和包容性增长。\n\n**目的**：\n- 鼓励学生创新者开发实用和可扩展的技术解决方案。\n- 解决印度农村社区和小企业面临的现实挑战。\n\n**主要内容**：\n- 围绕农村商业、农业、金融、就业、住房和物流等领域的问题构建解决方案。\n- 解决方案需适用于低学历、有限连接和低成本手机的人群。\n- 活动将在班加罗尔宫殿举行，决赛将在2026年12月27日进行。\n\n## 2. 时间安排\n📅 **注册和团队组建**： 2026年10月12日 - 2026年11月10日\n📅 **灵感提交**： 2026年10月12日 - 2026年11月15日\n📅 **原型开发**： 2026年11月23日 - 2026年12月15日\n📅 **决赛和展示**： 2026年12月27日\n\n## 3. 奖金\n💳 **奖金池**： 总计150万卢比\n- 冠军：30万卢比\n- 一等奖：10万卢比\n- 二等奖：5万卢比\n\n## 4. 要求\n✅ **团队要求**： 1-4名成员\n✅ **参与者要求**： 来自印度的STEM学生\n✅ **技术要求**： 使用代理人工智能或适用人工智能系统开发解决方案\n\n## 5. 重要细节\n- **地点**： 班加罗尔宫殿\n- **合作伙伴**： GAVS、Karnataka Arya Vysya Mahasabha、RV College of Engineering、JanAI、Lyzr、HackCulture\n- **联系方式**： tech4bharath@rvce.edu.in、support@hackculture.in",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_tech4bharat_gavs_hackathon"
-    }
-   ]
-  },
-  {
    "id": "ch-innocentive8357837bcac442cb9d54c82c8545694b",
    "name": "InoCrowd挑战——提升中高压电缆联合敷设",
    "organizer": null,
@@ -269,30 +221,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma480eabccc4227f9fb82dbe475cba0fb9"
-    }
-   ]
-  },
-  {
-   "id": "ch-luma5bc01b356f7279d9752fe82be8f8ba8f",
-   "name": "被YC拒绝？好。赢得Hackyard House座位",
-   "organizer": "HACKYARD",
-   "official_url": "https://luma.com/m991q792",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-16",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "",
-   "detail": "# 比赛简介\n\n🚀 **Hackyard Hackathon** 是一个专为印度创始人举办的黑客马拉松活动，旨在为那些致力于构建全球人工智能和深度技术公司的创始人提供一个展示自己才华的平台。该活动由Hackyard主办，旨在鼓励创新思维，推动技术发展。\n\n**背景**：随着全球科技行业的快速发展，人工智能和深度技术成为了热门领域。Hackyard Hackathon希望通过这个活动，激发印度创始人的创新潜力，推动他们在全球科技舞台上崭露头角。\n\n**目的**：\n- 鼓励印度创始人探索人工智能和深度技术领域。\n- 为参与者提供一个展示自己才华和项目的平台。\n- 促进全球科技交流与合作。\n\n**主要内容**：\n- 参与者将有机会开发基于人工智能和深度技术的创新项目。\n- 活动将提供丰富的资源和支持，包括技术指导、导师辅导和资金支持。\n- 最终，优秀项目将有机会在Hackyard Demo Day上进行展示，并赢得Hackyard House座位和福利。\n\n# 要求\n\n✅ 参赛者需为印度创始人，致力于构建全球人工智能和深度技术公司。\n✅ 参赛者需在申请截止日期前提交项目提案。\n✅ 参赛者需参加Hackathon活动，并完成项目开发。\n\n# 重要细节\n\n- **申请截止**：12月27日\n- **报名费**：₹30K\n- **奖金**：获奖者将获得Hackyard House座位、Demo Day展示机会和福利。\n- **更多详情**：请访问 [hackyard.org/events](https://hackyard.org/events) 了解更多信息。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma5bc01b356f7279d9752fe82be8f8ba8f"
     }
    ]
   },
