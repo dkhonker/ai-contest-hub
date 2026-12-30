@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "aicontest",
- "count": 170,
+ "count": 171,
  "competitions": [
   {
    "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
@@ -1362,25 +1362,6 @@
    ]
   },
   {
-   "id": "aicontest-guanou-hackathon-kunming-2026",
-   "name": "2026 官鸥黑客松",
-   "official_url": "https://hackathon.sparko.cn/?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "昆明市官渡区",
-   "type": "黑客松",
-   "tags": [],
-   "mode": "混合",
-   "description": "给昆明官渡的企业做 AI 应用，26 小时现场决赛。中国大陆参赛资格：可以，决赛要到昆明线下。提交截止（北京时间）：2026-12-29 12:00。",
-   "prize": "¥142,000",
-   "end": "2026-12-29",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/guanou-hackathon-kunming-2026/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-hack-nation-8th-global-ai-hackathon",
    "name": "Hack-Nation 第 8 届全球 AI 黑客松",
    "official_url": "https://luma.com/9j6zoc6n?utm_source=aicontest.info&utm_medium=referral",
@@ -1474,6 +1455,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/healthcare-challengerobocup-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-hero-dome-tapnow-dinosaur-age-2027",
+   "name": "恐龙纪 DINOSAUR AGE 沉浸式影像艺术家公开召集",
+   "official_url": "https://app.tapnow.ai/event/86?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "TapNow",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "为 99 米三屏巨幕做恐龙主题的沉浸式 AI 影像。中国大陆参赛资格：可以。提交截止（北京时间）：2027-03-12 23:59。",
+   "prize": "¥460,000",
+   "end": "2027-03-12",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/hero-dome-tapnow-dinosaur-age-2027/"
     }
    ]
   },
@@ -2290,6 +2290,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/odisha-energy-innovation-hackathon-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-okou-new-year-challenge-2027",
+   "name": "Okou New Year Challenge 2027",
+   "official_url": "https://www.okou.ai/new-year-challenge?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "Okou",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "用 Okou 把一件手工活做成 AI 工作流，交 90 秒录屏。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-20 15:59。",
+   "prize": "$5,000",
+   "end": "2027-01-20",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/okou-new-year-challenge-2027/"
     }
    ]
   },
