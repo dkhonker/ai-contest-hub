@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "aicontest",
- "count": 171,
+ "count": 177,
  "competitions": [
   {
    "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
@@ -25,7 +25,7 @@
   {
    "id": "aicontest-8th-ict-management-association-student-essay-award",
    "name": "ICT マネジメント研究会懸賞論文アワード 第 8 回",
-   "official_url": "https://compe.japandesign.ne.jp/ict-student-essay-2026/?utm_source=aicontest.info&utm_medium=referral",
+   "official_url": "https://ict-management.my.canva.site/main?utm_source=aicontest.info&utm_medium=referral",
    "organizer": "ICT マネジメント研究会",
    "type": "AI综合赛",
    "tags": [],
@@ -217,6 +217,25 @@
    ]
   },
   {
+   "id": "aicontest-ai-memory-mini-hackathon-beijing-2027",
+   "name": "AI Memory Mini Hackathon 北京站",
+   "official_url": "https://www.tsalon.tech/events/ai-memory-hackathon-beijing/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "MemTensor",
+   "type": "黑客松",
+   "tags": [],
+   "mode": "待确认",
+   "description": "现场 90 分钟，用 MemOS 给 AI 项目加长期记忆。中国大陆参赛资格：可以，要到北京线下参加。提交截止（北京时间）：2027-01-16 17:00。",
+   "prize": "¥3,000",
+   "end": "2027-01-16",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-beijing-2027/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-ai-memory-mini-hackathon-shanghai-2027",
    "name": "AI Memory Mini Hackathon 上海站",
    "official_url": "https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral",
@@ -232,6 +251,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-shanghai-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-ai-memory-mini-hackathon-shenzhen-2027",
+   "name": "AI Memory Mini Hackathon 深圳站",
+   "official_url": "https://www.tsalon.tech/events/ai-memory-hackathon-shenzhen/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "MemTensor",
+   "type": "黑客松",
+   "tags": [],
+   "mode": "待确认",
+   "description": "现场 90 分钟，用 MemOS 给 AI 项目加长期记忆。中国大陆参赛资格：可以，要到深圳线下参加。提交截止（北京时间）：2027-01-23 17:00。",
+   "prize": "¥3,000",
+   "end": "2027-01-23",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-shenzhen-2027/"
     }
    ]
   },
@@ -584,6 +622,25 @@
    ]
   },
   {
+   "id": "aicontest-cellos-neurocore-brain-challenge-2027",
+   "name": "CellOS NeuroCore Brain Challenge",
+   "official_url": "https://huggingface.co/spaces/FINAL-Bench/CellOS-NeuroCore?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "VIDRAFT",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "设计一套教学顺序，教数字神经元学习和适应规则变化。中国大陆参赛资格：可以。提交截止（北京时间）：2027-03-31 22:59。",
+   "prize": "$5,000",
+   "end": "2027-03-31",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/cellos-neurocore-brain-challenge-2027/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-cheonan-ai-basic-society-ideas-2026",
    "name": "2026 天安市 AI 基本社会点子赛",
    "official_url": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR?utm_source=aicontest.info&utm_medium=referral",
@@ -840,7 +897,7 @@
    "type": "创意应用赛",
    "tags": [],
    "mode": "待确认",
-   "description": "用 Meko 上下文引擎做能共享记忆的多 Agent 应用。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-18 15:59。",
+   "description": "用 Meko 上下文引擎做能共享记忆的多 Agent 应用。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-18 01:30。",
    "prize": "$10,000",
    "end": "2027-01-18",
    "signup": "open",
@@ -1299,6 +1356,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/google-verifiable-quantum-circuit-compilation/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-gpm-ai-automation-equipment-award-2027",
+   "name": "第十六届全国大专院校 AI 智动化设备创作奖",
+   "official_url": "https://www.gpmcorp.com.tw/Ai_creation_award.php?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "均豪精密",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "台湾大专学生组队，做 AI 结合自动化设备的实体作品。中国大陆参赛资格：不可以，限台湾大专院校在校生。提交截止（北京时间）：2027-05-10 17:30。",
+   "prize": "NT$680,000",
+   "end": "2027-05-10",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/gpm-ai-automation-equipment-award-2027/"
     }
    ]
   },
@@ -1767,6 +1843,25 @@
    ]
   },
   {
+   "id": "aicontest-kongju-ai-x-solution-local-startup-ir-2026",
+   "name": "2026 AI X Solution 本地创业 IR 大赛",
+   "official_url": "https://www.kongju.ac.kr/KNU/16909/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGS05VJTJGMjEzMiUyRjQzNzEwNCUyRmFydGNsVmlldy5kbyUzRg%3D%3D&utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "韩国国立公州大学",
+   "type": "创意应用赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "为韩国忠清地区的地方问题做创业方案并路演。中国大陆参赛资格：不可以，限公州大学生和忠清圈创业者。提交截止（北京时间）：2027-01-04 17:00。",
+   "prize": "₩1,500,000",
+   "end": "2027-01-04",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/kongju-ai-x-solution-local-startup-ir-2026/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-kunpeng-hpc-challenge-s3",
    "name": "鲲鹏高性能计算全球挑战赛 S3 赛季",
    "official_url": "https://www.hikunpeng.com/developer/contests/details/7dd2a94d2ce4489d95b295af4594e45a?utm_source=aicontest.info&utm_medium=referral",
@@ -1820,6 +1915,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/lee-family-ai-prize-competition/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-lingjian-future-ai-app-contest-2027",
+   "name": "百度搭子「领见未来」AI 应用创新大赛",
+   "official_url": "https://mp.weixin.qq.com/s?__biz=MzA5NTQ5MzE5OQ==&mid=2653161776&idx=4&sn=83bc2399746b1ca673b00b041583365d",
+   "organizer": "百度",
+   "type": "创意应用赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "在百度搭子里做一个 AI 应用，想拿奖要赶在 1 月 15 日前交。中国大陆参赛资格：可以。提交截止（北京时间）：2027-02-14 23:59。",
+   "prize": "¥12,600",
+   "end": "2027-02-14",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/lingjian-future-ai-app-contest-2027/"
     }
    ]
   },
@@ -1881,6 +1995,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/maekyung-aladdinx-ai-startup-contest/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-mathworks-global-student-challenge-2026",
+   "name": "MathWorks Global Student Challenge 2026",
+   "official_url": "https://www.mathworks.com/academia/students/competitions/student-challenge.html?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "MathWorks",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "用 MATLAB、Simulink 和生成式 AI 解决一个工程问题。中国大陆参赛资格：可以，限在读本科生和研究生。提交截止（北京时间）：2027-03-06 07:59。",
+   "prize": "$5,000",
+   "end": "2027-03-06",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/mathworks-global-student-challenge-2026/"
     }
    ]
   },
@@ -1957,6 +2090,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/minicpm-spark-s2-hardware/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-mit-battlecode-2027",
+   "name": "MIT Battlecode 2027",
+   "official_url": "https://battlecode.org/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "MIT Battlecode",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "写一个程序指挥机器人军团，和全球队伍的程序对战。中国大陆参赛资格：可以，决赛奖金限全日制学生。提交截止（北京时间）：2027-01-18 12:59。",
+   "prize": "$40,000",
+   "end": "2027-01-18",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/mit-battlecode-2027/"
     }
    ]
   },
@@ -2568,25 +2720,6 @@
    ]
   },
   {
-   "id": "aicontest-quackathon-coding-agent-2026",
-   "name": "Quackathon 24 小时 Coding Agent 黑客松",
-   "official_url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "Produck",
-   "type": "黑客松",
-   "tags": [],
-   "mode": "待确认",
-   "description": "用编程 Agent 在 24 小时内从零做出一个软件。中国大陆参赛资格：不可以，限人在印度，满 18 岁。提交截止（北京时间）：2026-12-30 22:30。",
-   "prize": "₹50,000",
-   "end": "2026-12-30",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/quackathon-coding-agent-2026/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-quectel-developer-2027",
    "name": "2027 移远开发者大赛",
    "official_url": "https://www.quectel.com.cn/qdc?utm_source=aicontest.info&utm_medium=referral",
@@ -2777,25 +2910,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/shanghai-opc-super-individual-2027/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-singapore-embodied-ai-challenge",
-   "name": "Singapore Embodied AI Challenge",
-   "official_url": "https://nrp.gov.sg/SGEAIchallenge?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "NTU",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "在仿真里训练双臂机器人做半导体设备维护，决赛上真机。中国大陆参赛资格：不可以，决赛要到新加坡线下。提交截止（北京时间）：2026-12-30 12:00。",
-   "prize": "S$88,000",
-   "end": "2026-12-30",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/singapore-embodied-ai-challenge/"
     }
    ]
   },
@@ -3196,6 +3310,25 @@
    ]
   },
   {
+   "id": "aicontest-vidraft-backpropagation-free-challenge-2027",
+   "name": "Backpropagation-Free Challenge",
+   "official_url": "https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "VIDRAFT",
+   "type": "AI综合赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "做一份训练数据，主办方用同一个引擎从头训模型比分。中国大陆参赛资格：可以。提交截止（北京时间）：2027-03-31 22:59。",
+   "prize": "$65,000",
+   "end": "2027-03-31",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/vidraft-backpropagation-free-challenge-2027/"
+    }
+   ]
+  },
+  {
    "id": "aicontest-where-the-wild-features-are",
    "name": "Where the Wild Features Are",
    "official_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/?utm_source=aicontest.info&utm_medium=referral",
@@ -3289,25 +3422,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/wsdm-cup-2027-agentic-search/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-xgen-ai-hackathon-2026",
-   "name": "XGEN AI 工程黑客松",
-   "official_url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "Xiarch",
-   "type": "黑客松",
-   "tags": [],
-   "mode": "线上",
-   "description": "先线上比编程，入围后到现场限时做一个能演示的 AI 方案。中国大陆参赛资格：不可以，限应届和在职，决赛线下。提交截止（北京时间）：2026-12-31 02:30。",
-   "prize": "₹70,000",
-   "end": "2026-12-31",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/xgen-ai-hackathon-2026/"
     }
    ]
   },

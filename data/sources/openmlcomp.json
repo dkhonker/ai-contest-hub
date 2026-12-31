@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "openmlcomp",
- "count": 55,
+ "count": 54,
  "competitions": [
   {
    "id": "openmlcomp-09ccb59196fe69c21e1c",
@@ -516,26 +516,6 @@
    "region": "国际",
    "end": "2027-02-28",
    "prize": "$50,000",
-   "sources": [
-    {
-     "name": "Open ML Competitions",
-     "url": "https://alexchilton.github.io/ml-competitions/"
-    }
-   ]
-  },
-  {
-   "id": "openmlcomp-8d60c2115530fd573fc8",
-   "name": "Structural Break: 42AD Winter Competition",
-   "official_url": "https://hub.crunchdao.com/competitions/structural-break-42ad",
-   "type": "数据算法赛",
-   "tags": [
-    "CrunchDAO",
-    "time series / forecasting"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "end": "2026-12-31",
-   "prize": "Up to 3,500 AED in vouchers\n+ Certificate",
    "sources": [
     {
      "name": "Open ML Competitions",

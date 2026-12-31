@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "source": "modelscope",
- "count": 7,
+ "count": 5,
  "competitions": [
   {
    "id": "modelscope-342",
@@ -20,30 +20,6 @@
    "deadline": "2026-12-31",
    "end": null,
    "description": "由众智FlagOS社区主办的一项多赛季、综合性赛事。大赛鼓励开发者基于统一AI系统软件栈FlagOS的能力进行创作实战和创新探索，促进AI开发者能力提升，推动开放计算生态的蓬勃发展。",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-418",
-   "name": "组队【测试专用】",
-   "organizer": "魔搭社区",
-   "official_url": "https://modelscope.cn/events/418",
-   "type": "创意应用赛",
-   "tags": [
-    "魔搭",
-    "application"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": null,
-   "start": "2026-11-06",
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "方便大家组队\n比赛官网：https://modelscope.cn/active/AIstudio",
    "sources": [
     {
      "name": "魔搭社区",
@@ -140,30 +116,6 @@
    "deadline": "2027-01-15",
    "end": null,
    "description": "VentureD黑客松2027上海站正式开启招募！",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-468",
-   "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-   "organizer": "智谷未来",
-   "official_url": "https://modelscope.cn/events/468",
-   "type": "创意应用赛",
-   "tags": [
-    "魔搭",
-    "application"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": null,
-   "start": "2026-12-22",
-   "deadline": "2027-01-01",
-   "end": null,
-   "description": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
    "sources": [
     {
      "name": "魔搭社区",
