@@ -1,34 +1,8 @@
 {
- "updated": "2026-12-20",
+ "updated": "2027-01-01",
  "source": "mlcontests",
- "count": 12,
+ "count": 11,
  "competitions": [
-  {
-   "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
-   "name": "Predict Cross-sectional Equity Returns",
-   "organizer": "Crunch Capital",
-   "official_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
-   "type": "数据算法赛",
-   "tags": [
-    "CrunchDAO",
-    "supervised",
-    "tabular",
-    "timeseries"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "prize": "$52,000",
-   "start": "2026-01-05",
-   "deadline": "2026-12-31",
-   "end": "2026-12-31",
-   "description": "CrunchDAO 平台赛事",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
   {
    "id": "mlc-www-aphp-data-challenges-org-en-myocardia",
    "name": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",

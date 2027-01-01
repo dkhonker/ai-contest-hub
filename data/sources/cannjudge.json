@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "cannjudge",
  "count": 43,
  "competitions": [
@@ -681,7 +681,7 @@
     "CANNJudge",
     "Ascend C",
     "华为ICT大赛",
-    "21道算子题"
+    "22道算子题"
    ],
    "city": "线上",
    "region": "国内",
@@ -693,7 +693,7 @@
    "featured": true,
    "keep_season": true,
    "description": "昇腾AI算子开发赛道决赛火热进行中！🚀本赛道依托昇腾异构计算架构 CANN 设立，主要考察 Ascend C 算子开发、调试与优化能力。三级赛制：资格赛 (2026.07.24~2026.10.26)→决赛 (2026.11~2027.03)→全球总决赛 (2027.05)。免费双认证 + 专属算力 + 丰厚奖品，等你来战！",
-   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ictcompetition`)\n- 算子题目数：21 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n昇腾AI算子开发赛道决赛火热进行中！🚀本赛道依托昇腾异构计算架构 CANN 设立，主要考察 Ascend C 算子开发、调试与优化能力。三级赛制：资格赛 (2026.07.24~2026.10.26)→决赛 (2026.11~2027.03)→全球总决赛 (2027.05)。免费双认证 + 专属算力 + 丰厚奖品，等你来战！",
+   "detail": "### 赛场概况\n- 评测平台：华为昇腾 CANNJudge (`https://cannjudge.cn/contests/ictcompetition`)\n- 算子题目数：22 道\n- 赛季属性：赛季限时挑战\n\n### 赛事简介\n昇腾AI算子开发赛道决赛火热进行中！🚀本赛道依托昇腾异构计算架构 CANN 设立，主要考察 Ascend C 算子开发、调试与优化能力。三级赛制：资格赛 (2026.07.24~2026.10.26)→决赛 (2026.11~2027.03)→全球总决赛 (2027.05)。免费双认证 + 专属算力 + 丰厚奖品，等你来战！",
    "compute": {
     "status": "provided",
     "label": "官方提供算力",
@@ -808,7 +808,7 @@
    "start": "2026-12-04",
    "deadline": "2026-12-31",
    "end": "2026-12-31",
-   "signup": "open",
+   "signup": "ended",
    "featured": true,
    "keep_season": true,
    "description": "CANN 算子天梯赛，是面向全社会 AI 算子工程师的长期算子性能极限挑战赛，基于昇腾平台对算子进行长期优化打榜，按月度结算奖励性能榜首，为每一位算子开发者提供绝佳的实践平台。 报名地址：https://competition.gitcode.com/competition/2057085957316272129",

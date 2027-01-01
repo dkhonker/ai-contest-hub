@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "source": "checkagent",
  "count": 60,
  "competitions": [
@@ -43,7 +43,7 @@
    "start": "2026-10-01",
    "deadline": "2026-12-31",
    "end": "2026-12-31",
-   "signup": "open",
+   "signup": "closed",
    "sources": [
     {
      "name": "CheckAgent",
@@ -90,7 +90,7 @@
    "start": "2027-01-10",
    "deadline": "2026-12-31",
    "end": "2027-01-31",
-   "signup": "open",
+   "signup": "closed",
    "sources": [
     {
      "name": "CheckAgent",
@@ -749,7 +749,7 @@
    "start": "2026-09-24",
    "deadline": "2026-12-31",
    "end": "2026-12-31",
-   "signup": "open",
+   "signup": "closed",
    "sources": [
     {
      "name": "CheckAgent",
@@ -1405,7 +1405,7 @@
    "organizer": "CheckAgent",
    "type": "数据算法赛",
    "city": "线上",
-   "end": "2027-03-31",
+   "end": null,
    "signup": null,
    "sources": [
     {

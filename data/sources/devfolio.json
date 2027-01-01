@@ -1,8 +1,34 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "source": "devfolio",
  "count": 3,
  "competitions": [
+  {
+   "id": "devfolio-curex-2k27",
+   "name": "CUREX 2K27  National-Level Hackathon",
+   "organizer": "Devfolio 社区",
+   "official_url": "https://curex-2k27.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "Devfolio",
+    "No Restrictions"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "prize": null,
+   "start": "2027-03-25",
+   "deadline": "2027-03-25",
+   "end": "2027-03-27",
+   "signup": "open",
+   "participants": 9,
+   "description": "Devfolio 国际黑客松",
+   "sources": [
+    {
+     "name": "Devfolio",
+     "url": "https://devfolio.co/hackathons"
+    }
+   ]
+  },
   {
    "id": "devfolio-skyvex",
    "name": "SKYVEX'27",
@@ -21,35 +47,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 243,
-   "description": "Devfolio 国际黑客松",
-   "sources": [
-    {
-     "name": "Devfolio",
-     "url": "https://devfolio.co/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devfolio-techacks05",
-   "name": "Techacks 5.0",
-   "organizer": "Devfolio 社区",
-   "official_url": "https://techacks05.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "Devfolio",
-    "AI",
-    "HealthTech",
-    "Hardware"
-   ],
-   "city": "海外线下",
-   "region": "国际",
-   "prize": null,
-   "start": "2027-01-15",
-   "deadline": "2027-01-15",
-   "end": "2027-01-16",
-   "signup": "open",
-   "participants": 1290,
+   "participants": 296,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -75,7 +73,7 @@
    "deadline": "2026-12-24",
    "end": "2027-01-15",
    "signup": "open",
-   "participants": 29,
+   "participants": 63,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {

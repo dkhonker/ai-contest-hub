@@ -1,32 +1,8 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "modelscope",
- "count": 5,
+ "count": 4,
  "competitions": [
-  {
-   "id": "modelscope-342",
-   "name": "FlagOS开放计算全球挑战赛S2",
-   "organizer": "众智FlagOS社区",
-   "official_url": "https://modelscope.cn/events/342",
-   "type": "算子优化赛",
-   "tags": [
-    "魔搭",
-    "llm"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "prize": "200w",
-   "start": "2026-07-19",
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "由众智FlagOS社区主办的一项多赛季、综合性赛事。大赛鼓励开发者基于统一AI系统软件栈FlagOS的能力进行创作实战和创新探索，促进AI开发者能力提升，推动开放计算生态的蓬勃发展。",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
   {
    "id": "modelscope-451",
    "name": "Build on SGLang 线上黑客松",

@@ -1,27 +1,8 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "aicontest",
- "count": 177,
+ "count": 175,
  "competitions": [
-  {
-   "id": "aicontest-3rd-golden-seed-cup-college-student-entrepreneurship-competition",
-   "name": "第三届「金种子杯」大学生创业大赛",
-   "official_url": "https://hnjzz.hunan-data.com/?utm_source=aicontest.info&utm_medium=referral#/competition/seed",
-   "organizer": "湖南省人民政府",
-   "type": "创意应用赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "大学生带创业项目参赛，6 个赛道里有人工智能与信息技术。中国大陆参赛资格：可以，限创业的在校和毕业五年内学生。提交截止（北京时间）：2026-12-31 23:59。",
-   "prize": "¥3,420,000",
-   "end": "2026-12-31",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/3rd-golden-seed-cup-college-student-entrepreneurship-competition/"
-    }
-   ]
-  },
   {
    "id": "aicontest-8th-ict-management-association-student-essay-award",
    "name": "ICT マネジメント研究会懸賞論文アワード 第 8 回",
@@ -776,25 +757,6 @@
    ]
   },
   {
-   "id": "aicontest-contest-7acdfa66",
-   "name": "AI 온이음 DREAM 챌린지",
-   "official_url": "https://dream-challenge.baze.cloud/?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "韩国教育部",
-   "type": "AI Agent赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "韩国 AI 온이음 高中生用 BAZE 做智能体或网页应用。中国大陆参赛资格：不可以，限 AI 온이음 项目高中生。提交截止（北京时间）：2026-12-31 22:59。",
-   "prize": "₩30,000,000",
-   "end": "2026-12-31",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/contest-7acdfa66/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-contest-9b83716d",
    "name": "SCHARE 数字孪生与合成人群建模大挑战",
    "official_url": "https://www.nimhd.nih.gov/resources/schare/grand-challenges/digital-twins-and-synthetic-data-population-modeling?utm_source=aicontest.info&utm_medium=referral",
@@ -829,25 +791,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/contest-b667c1bc/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-contest-bac828f0",
-   "name": "Kstory.ai AI 绘本创作大赛",
-   "official_url": "https://kstory.ai/event/challenge?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "TILONSOFT",
-   "type": "AI综合赛",
-   "tags": [],
-   "mode": "待确认",
-   "description": "在 Kstory.ai 用 AI 做一本年末温暖故事绘本。中国大陆参赛资格：不可以，要韩国手机本人认证。提交截止（北京时间）：2026-12-31 22:59。",
-   "prize": "HP 笔记本电脑",
-   "end": "2026-12-31",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/contest-bac828f0/"
     }
    ]
   },
@@ -1076,7 +1019,7 @@
    "type": "黑客松",
    "tags": [],
    "mode": "线下",
-   "description": "印度 SVNIT 的 30 小时线下黑客松，现场做作品，题目待公布。中国大陆参赛资格：不可以，限印度在校生，要到苏拉特线下。提交截止（北京时间）：2027-02-22 00:37。",
+   "description": "印度 SVNIT 的 30 小时线下黑客松，现场做作品，题目待公布。中国大陆参赛资格：不可以，限印度在校生，要到苏拉特线下。提交截止（北京时间）：2027-02-22 00:30。",
    "prize": "₹125,000",
    "end": "2027-02-22",
    "signup": "open",
@@ -1723,6 +1666,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/imperial-ai-ventures-hackathon/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-inovance-cup-4th-2027",
+   "name": "第四届「汇川杯」全国智能自动化创新大赛",
+   "official_url": "https://inocup.inovance.com/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "汇川技术",
+   "type": "AI Agent赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "高校师生围绕工业智能体、AI 视觉与机器人、数字孪生开发应用。中国大陆参赛资格：可以，限国内高校师生。提交截止（北京时间）：2027-03-31 23:59。",
+   "prize": "¥10,000/队",
+   "end": "2027-03-31",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/inovance-cup-4th-2027/"
     }
    ]
   },
@@ -3110,27 +3072,6 @@
    ]
   },
   {
-   "id": "aicontest-tianchi-532510",
-   "name": "知乎知学堂大模型挑战赛",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "知乎知学堂",
-   "type": "AI大模型赛",
-   "tags": [
-    "天池"
-   ],
-   "mode": "待确认",
-   "description": "用通义千问识别复杂表格，完成结构恢复、提取或推理计算。中国大陆参赛资格：可以。提交截止（北京时间）：2026-12-31 12:00。",
-   "prize": "¥20,000",
-   "end": "2026-12-31",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/tianchi-532510/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-tianchi-532515",
    "name": "OpenLET 具身智能挑战赛",
    "official_url": "https://tianchi.aliyun.com/competition/entrance/532515/introduction?utm_source=aicontest.info&utm_medium=referral",
@@ -3441,6 +3382,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/xiaohuanxiong-opc-ai-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-xjtlu-global-dream-chasers-2027",
+   "name": "第五届西浦全球创业梦想家大赛",
+   "official_url": "https://www.xjtlu.edu.cn/zh/study/departments/entrepreneurship-and-enterprise-hub/dream-chasers/2025-2026-2?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "西交利物浦大学",
+   "type": "创意应用赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "全球大学生组队提交早期创业构想，包含人工智能与机器人方向。中国大陆参赛资格：可以，限在校大学生。提交截止（北京时间）：2027-01-24 23:59。",
+   "prize": "¥316,000",
+   "end": "2027-01-24",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/xjtlu-global-dream-chasers-2027/"
     }
    ]
   }

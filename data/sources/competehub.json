@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "source": "competehub",
- "count": 30,
+ "count": 29,
  "competitions": [
   {
    "id": "ch-baidu778",
@@ -221,30 +221,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma480eabccc4227f9fb82dbe475cba0fb9"
-    }
-   ]
-  },
-  {
-   "id": "ch-lumaecfaff6e3b05381d96e4a6c2820a52bb",
-   "name": "黑客园速跑启动：公开成长，赢得一席之地",
-   "organizer": "HACKYARD",
-   "official_url": "https://luma.com/g2hrbx8v",
-   "type": "数据算法赛",
-   "tags": [
-    "机器学习/AI"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-21",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "",
-   "detail": "$14",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaecfaff6e3b05381d96e4a6c2820a52bb"
     }
    ]
   },
