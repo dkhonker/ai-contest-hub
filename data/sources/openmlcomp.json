@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "source": "openmlcomp",
- "count": 54,
+ "count": 51,
  "competitions": [
   {
    "id": "openmlcomp-09ccb59196fe69c21e1c",
@@ -304,26 +304,6 @@
    ]
   },
   {
-   "id": "openmlcomp-7475eadc9170e034d192",
-   "name": "DataCrunch #2",
-   "official_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
-   "type": "数据算法赛",
-   "tags": [
-    "CrunchDAO",
-    "finance / quant"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "end": "2026-12-31",
-   "prize": "1,000 $USDC/week",
-   "sources": [
-    {
-     "name": "Open ML Competitions",
-     "url": "https://alexchilton.github.io/ml-competitions/"
-    }
-   ]
-  },
-  {
    "id": "openmlcomp-76c06dc605d2b66d518c",
    "name": "SynthRAD2023",
    "official_url": "https://synthrad2023.grand-challenge.org",
@@ -356,26 +336,6 @@
    "region": "国际",
    "end": "2028-01-28",
    "prize": "$500,000",
-   "sources": [
-    {
-     "name": "Open ML Competitions",
-     "url": "https://alexchilton.github.io/ml-competitions/"
-    }
-   ]
-  },
-  {
-   "id": "openmlcomp-7d8d45493b2a7dd82e0a",
-   "name": "TopBrain Segmentation Challenge Version 2",
-   "official_url": "https://topbrain2026.grand-challenge.org",
-   "type": "数据算法赛",
-   "tags": [
-    "Grand Challenge",
-    "medical"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "end": "2026-12-31",
-   "prize": null,
    "sources": [
     {
      "name": "Open ML Competitions",
@@ -616,6 +576,26 @@
    "region": "国际",
    "end": "2028-09-30",
    "prize": null,
+   "sources": [
+    {
+     "name": "Open ML Competitions",
+     "url": "https://alexchilton.github.io/ml-competitions/"
+    }
+   ]
+  },
+  {
+   "id": "openmlcomp-b1ac1f59620af9816256",
+   "name": "Predict Rental Price",
+   "official_url": "https://www.kaggle.com/competitions/playground-predict-rental-price",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "tabular"
+   ],
+   "city": "线上",
+   "region": "国际",
+   "end": "2027-01-31",
+   "prize": "Swag",
    "sources": [
     {
      "name": "Open ML Competitions",
@@ -915,46 +895,6 @@
    "city": "线上",
    "region": "国际",
    "end": null,
-   "prize": null,
-   "sources": [
-    {
-     "name": "Open ML Competitions",
-     "url": "https://alexchilton.github.io/ml-competitions/"
-    }
-   ]
-  },
-  {
-   "id": "openmlcomp-e8293a945ded7be3114e",
-   "name": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532510",
-   "type": "数据算法赛",
-   "tags": [
-    "Tianchi",
-    "NLP / LLM"
-   ],
-   "city": "线上",
-   "region": "国内",
-   "end": "2026-12-31",
-   "prize": "¥20,000",
-   "sources": [
-    {
-     "name": "Open ML Competitions",
-     "url": "https://alexchilton.github.io/ml-competitions/"
-    }
-   ]
-  },
-  {
-   "id": "openmlcomp-e97a24a26d8604ef4329",
-   "name": "Ischemic Stroke Lesion Segmentation Challenge 2024",
-   "official_url": "https://isles-24.grand-challenge.org",
-   "type": "数据算法赛",
-   "tags": [
-    "Grand Challenge",
-    "medical"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "end": "2026-12-31",
    "prize": null,
    "sources": [
     {

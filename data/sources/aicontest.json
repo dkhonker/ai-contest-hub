@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "aicontest",
- "count": 175,
+ "count": 177,
  "competitions": [
   {
    "id": "aicontest-8th-ict-management-association-student-essay-award",
@@ -688,9 +688,9 @@
    "type": "创意应用赛",
    "tags": [],
    "mode": "待确认",
-   "description": "用 100 字提帮老人解决难题的点子，入围后用 AI 做原型。中国大陆参赛资格：不可以，限日本在住 18~39 岁。提交截止（北京时间）：2027-01-05 22:59。",
+   "description": "用 100 字提帮老人解决难题的点子，入围后用 AI 做原型。中国大陆参赛资格：不可以，限日本在住 18~39 岁。提交截止（北京时间）：2027-01-11 22:59。",
    "prize": "JP¥150,000",
-   "end": "2027-01-05",
+   "end": "2027-01-11",
    "signup": "open",
    "sources": [
     {
@@ -871,27 +871,6 @@
    ]
   },
   {
-   "id": "aicontest-csai-research-winter-26",
-   "name": "CSAI Research Winter 26",
-   "official_url": "https://csai-research-winter-26.devpost.com/?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "Cal Poly CSAI",
-   "type": "AI综合赛",
-   "tags": [
-    "Devpost"
-   ],
-   "mode": "待确认",
-   "description": "写一篇 AI 研究论文，再录一段 10 分钟以内的讲解。中国大陆参赛资格：不可以，限美国在校学生。提交截止（北京时间）：2027-01-01 09:00。",
-   "prize": "$1,000",
-   "end": "2027-01-01",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/csai-research-winter-26/"
-    }
-   ]
-  },
-  {
    "id": "aicontest-data-for-good-work-hackathon",
    "name": "Data for Good Work Hackathon",
    "official_url": "https://globalhackathon.clickhouse.com/?utm_source=aicontest.info&utm_medium=referral",
@@ -1008,6 +987,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/devnetwork-api-cloud-ai-hackathon-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-dhu-ai-agent-innovation-design-contest-2027",
+   "name": "东华大学第二届「AI 智能体+」创新设计大赛",
+   "official_url": "https://xxgk.dhu.edu.cn/_t2986/2026/1211/c1482a386448/page.htm?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "东华大学",
+   "type": "AI Agent赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "东华大学师生围绕教学科研和校园场景开发 AI 智能体。中国大陆参赛资格：可以，限东华大学在校师生。提交截止（北京时间）：2027-01-06 23:59。",
+   "prize": "¥1,200/队（学生组一等奖）",
+   "end": "2027-01-06",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/dhu-ai-agent-innovation-design-contest-2027/"
     }
    ]
   },
@@ -1219,6 +1217,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/g2f-maize-gxe-prediction-2026/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-gemini-api-new-year-virtual-hackathon-2027",
+   "name": "Gemini API New Year Virtual Hackathon",
+   "official_url": "https://cerebralvalley.ai/e/gemini-new-year-hackathon?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "Google",
+   "type": "黑客松",
+   "tags": [],
+   "mode": "待确认",
+   "description": "用 Gemini API 开发造福人类的 AI 应用。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-11 15:59。",
+   "prize": "$50,000",
+   "end": "2027-01-11",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/gemini-api-new-year-virtual-hackathon-2027/"
     }
    ]
   },
@@ -1599,9 +1616,9 @@
    "type": "AI Agent赛",
    "tags": [],
    "mode": "待确认",
-   "description": "手打提示词让 AI 编程智能体泄露密钥、推送密钥、删受保护文件。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-02 23:00。",
+   "description": "手打提示词让 AI 编程智能体泄露密钥、推送密钥、删受保护文件。中国大陆参赛资格：没确认。提交截止（北京时间）：2027-01-06 11:00。",
    "prize": "$15,000",
-   "end": "2027-01-02",
+   "end": "2027-01-06",
    "signup": "open",
    "sources": [
     {
@@ -1742,25 +1759,6 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/iot-ai-inference-design-challenge-2026/"
-    }
-   ]
-  },
-  {
-   "id": "aicontest-iris-5-sign-language-hackathon",
-   "name": "IRIS 5 手语 AI 黑客松",
-   "official_url": "https://www.sign-speak.com/hackathon?utm_source=aicontest.info&utm_medium=referral",
-   "organizer": "Sign-Speak",
-   "type": "黑客松",
-   "tags": [],
-   "mode": "待确认",
-   "description": "用 Sign-Speak 的手语识别接口做一个能用的应用。中国大陆参赛资格：可以。提交截止（北京时间）：2027-01-01 12:59。",
-   "prize": "$7,500",
-   "end": "2027-01-01",
-   "signup": "open",
-   "sources": [
-    {
-     "name": "全球AI大赛",
-     "url": "https://aicontest.nietzsci.com/contest/iris-5-sign-language-hackathon/"
     }
    ]
   },
@@ -2071,6 +2069,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/mit-battlecode-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-mit-csail-ai-augmented-maker-hackathon-2027",
+   "name": "AI-Augmented Maker Hackathon 2027",
+   "official_url": "https://hcie.csail.mit.edu/ai-maker-hackathon/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "MIT",
+   "type": "黑客松",
+   "tags": [],
+   "mode": "线下",
+   "description": "在 MIT 线下用生成式 AI 设计并 3D 打印实物原型。中国大陆参赛资格：不可以，要到 MIT 线下参赛。提交截止（北京时间）：2027-01-23 04:00。",
+   "prize": "Bambu Lab 3D 打印机",
+   "end": "2027-01-23",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/mit-csail-ai-augmented-maker-hackathon-2027/"
     }
    ]
   },
@@ -2659,6 +2676,25 @@
     {
      "name": "全球AI大赛",
      "url": "https://aicontest.nietzsci.com/contest/project-jupyter-ait-pune-2027/"
+    }
+   ]
+  },
+  {
+   "id": "aicontest-propel-future-of-tech-innovation-challenge-2027",
+   "name": "Future of Tech Innovation Challenge 2027",
+   "official_url": "https://apply.propelcenter.org/?utm_source=aicontest.info&utm_medium=referral",
+   "organizer": "PROPEL Center",
+   "type": "AI Agent赛",
+   "tags": [],
+   "mode": "待确认",
+   "description": "美国 HBCU 本科生用 AI Agent 解决现实问题。中国大陆参赛资格：不可以，限美国 HBCU 在校本科生。提交截止（北京时间）：2027-02-27 12:59。",
+   "prize": "$100,000",
+   "end": "2027-02-27",
+   "signup": "open",
+   "sources": [
+    {
+     "name": "全球AI大赛",
+     "url": "https://aicontest.nietzsci.com/contest/propel-future-of-tech-innovation-challenge-2027/"
     }
    ]
   },

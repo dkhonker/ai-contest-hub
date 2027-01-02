@@ -1,34 +1,8 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "devfolio",
- "count": 3,
+ "count": 2,
  "competitions": [
-  {
-   "id": "devfolio-curex-2k27",
-   "name": "CUREX 2K27  National-Level Hackathon",
-   "organizer": "Devfolio 社区",
-   "official_url": "https://curex-2k27.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "Devfolio",
-    "No Restrictions"
-   ],
-   "city": "线上",
-   "region": "国际",
-   "prize": null,
-   "start": "2027-03-25",
-   "deadline": "2027-03-25",
-   "end": "2027-03-27",
-   "signup": "open",
-   "participants": 9,
-   "description": "Devfolio 国际黑客松",
-   "sources": [
-    {
-     "name": "Devfolio",
-     "url": "https://devfolio.co/hackathons"
-    }
-   ]
-  },
   {
    "id": "devfolio-skyvex",
    "name": "SKYVEX'27",
@@ -47,7 +21,7 @@
    "deadline": "2026-12-15",
    "end": "2027-01-09",
    "signup": "open",
-   "participants": 296,
+   "participants": 318,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
@@ -71,9 +45,9 @@
    "prize": null,
    "start": "2026-12-24",
    "deadline": "2026-12-24",
-   "end": "2027-01-15",
+   "end": "2027-01-20",
    "signup": "open",
-   "participants": 63,
+   "participants": 69,
    "description": "Devfolio 国际黑客松",
    "sources": [
     {
